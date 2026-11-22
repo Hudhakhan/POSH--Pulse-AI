@@ -33,13 +33,13 @@ recorded 2, with 0 disposed.
 
 | File | What it is |
 |---|---|
-| `POSH_Pulse_Project_Synopsis.docx` | Project synopsis — problem, objectives, methodology, timeline, references |
-| `POSH_Pulse_Report.docx` | Full project report, 20 sections |
-| `data/Telangana_LC_Finder_Dataset.csv` | The 33-district dataset — one row per district: office address, date constituted, file number, chairperson, members listed, office phone and email as published |
-| `data/Telangana_LC_Members_Public.csv` | The 177 named members — district, name, role, organisation, committee office address |
-| `data/Telangana_LC_Constitution_Dates.csv` | Constitution date and file number for each of the 33 committees |
-| `data/Comparison_TSheBox_vs_WCDW.xlsx` | The department's list set against the SHe-Box portal export |
-| `resources/SOURCES.md` | Every source used, with its date and link |
+| `Project_Synopsis.docx` | Project synopsis — problem, objectives, methodology, timeline, references |
+| `POSH_Pulse_Report_UPDATED.docx` | Full project report, 20 sections |
+| `Telangana_LC_Finder_Dataset.csv` | The 33-district dataset — one row per district: office address, date constituted, file number, chairperson, members listed, office phone and email as published |
+| `Telangana_LC_Members_Public.csv` | The 177 named members — district, name, role, organisation, committee office address |
+| `Telangana_LC_Constitution_Dates.csv` | Constitution date and file number for each of the 33 committees |
+| `Comparison_TSheBox_vs_WCDW.xlsx` | The department's list set against the SHe-Box portal export |
+| `SOURCES.md` | Every source used, with its date and link |
 
 ## Sources
 
