@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find the POSH Act Local Committee of any of the 33 districts of Telangana: committee office, date constituted, members listed, and what the public record leaves unpublished.">
+<title>Local Committee Finder &amp; Tracker — Telangana</title>
+<style>
+  :root{
+    --ink:#0f1a2b; --ink2:#26324a; --muted:#68738a;
+    --line:#e3e8f1; --line2:#eef1f8;
+    --bg:#f6f8fc; --card:#ffffff;
+    --accent:#1b3a8b; --accent2:#0e7490; --accent-soft:#eef2fb;
+    --warn:#a25a08; --warnbg:#fdf4e6; --warnline:#f0d9b5;
+    --ok:#0c6b45; --okbg:#e7f5ee;
+    --shadow-sm:0 1px 2px rgba(16,24,40,.05), 0 1px 3px rgba(16,24,40,.03);
+    --shadow:0 16px 36px -18px rgba(16,24,40,.28), 0 2px 8px rgba(16,24,40,.05);
+    --radius:16px;
+    --sans:"Inter","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--sans);color:var(--ink);line-height:1.55;
+    background:radial-gradient(1200px 600px at 15% -10%,#eef2fb 0%,rgba(246,248,252,0) 60%),var(--bg);
+    -webkit-font-smoothing:antialiased}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* ---------- top strip ---------- */
+  .topbar{background:#0a1424;color:#a9b9d4;font-size:.76rem;letter-spacing:.02em}
+  .topbar-in{max-width:1120px;margin:0 auto;padding:9px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:nowrap}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:600;color:#fff;letter-spacing:.01em;white-space:nowrap;flex:0 0 auto}
+  .mark{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font-size:.6rem;font-weight:800;
+    background:linear-gradient(135deg,#4a7de0,#0e7490);color:#fff;letter-spacing:.02em}
+  .topbar-meta{opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+
+  /* ---------- hero ---------- */
+  .hero{max-width:1120px;margin:0 auto;padding:22px 20px 0}
+  .hero-card{position:relative;overflow:hidden;border-radius:24px;padding:36px 34px 30px;color:#fff;
+    background:
+      radial-gradient(120% 150% at 88% -20%,rgba(74,125,224,.50) 0%,rgba(10,20,36,0) 58%),
+      radial-gradient(90% 130% at -5% 115%,rgba(14,116,144,.42) 0%,rgba(10,20,36,0) 62%),
+      linear-gradient(158deg,#13243f 0%,#0a1424 72%);
+    box-shadow:0 26px 60px -30px rgba(10,20,36,.65)}
+  .hero-card::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(rgba(255,255,255,.11) 1px,transparent 1px);background-size:24px 24px;
+    -webkit-mask-image:linear-gradient(175deg,rgba(0,0,0,.55),transparent 68%);
+    mask-image:linear-gradient(175deg,rgba(0,0,0,.55),transparent 68%)}
+  .hero-card > *{position:relative;z-index:1}
+  .hero-top{display:flex;align-items:flex-start;justify-content:space-between;gap:28px}
+  .eyebrow{margin:0 0 12px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#93aad0;font-weight:600}
+  h1{font-family:var(--serif);font-weight:600;margin:0;font-size:clamp(1.95rem,4.2vw,3.05rem);line-height:1.06;letter-spacing:-.015em}
+  h1 .thin{color:#a6bfe6;font-weight:400;font-style:italic}
+  .sub{margin:14px 0 0;color:#c2cee2;font-size:.95rem;max-width:64ch}
+  .seal{flex:0 0 auto;text-align:center;border:1px solid rgba(255,255,255,.16);border-radius:18px;
+    padding:14px 20px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+  .seal b{display:block;font-family:var(--serif);font-size:2rem;line-height:1}
+  .seal span{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#9db3d6;margin-top:6px}
+  .searchbox{margin-top:26px;position:relative}
+  .searchbox input{width:100%;padding:15px 18px;font-size:1rem;font-family:inherit;color:var(--ink);
+    border:1px solid rgba(255,255,255,.55);border-radius:12px;background:#fff;
+    box-shadow:0 10px 24px -14px rgba(0,0,0,.55)}
+  .searchbox input::placeholder{color:#8b96ab}
+  .searchbox input:focus{outline:2px solid #7fa9f0;outline-offset:2px}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .pills.p2{margin-top:8px;opacity:.92}
+  .pill{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:#dae4f4;
+    border-radius:999px;padding:5px 13px;font-size:.76rem;letter-spacing:.01em;white-space:nowrap}
+  .pills.p2 .pill{background:rgba(255,255,255,.04);color:#b8c8e2;border-color:rgba(255,255,255,.12)}
+
+  /* ---------- page ---------- */
+  .page{max-width:1120px;margin:0 auto;padding:20px 20px 0;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+  .page > *{min-width:0}
+  section.chat,section.dash,main{min-width:0}
+
+  /* ---------- chat ---------- */
+  .chat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow-sm);overflow:hidden}
+  .panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;
+    padding:16px 20px;border-bottom:1px solid var(--line2);background:linear-gradient(#fff,#fbfcff)}
+  .panel-head h2{font-family:var(--serif);font-size:1.08rem;margin:0;letter-spacing:-.01em;font-weight:600}
+  .panel-sub{margin:3px 0 0;font-size:.78rem;color:var(--muted)}
+  .live{display:inline-flex;align-items:center;gap:7px;font-size:.66rem;font-weight:700;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--ok);background:var(--okbg);border:1px solid #cfe9dc;
+    padding:5px 11px;border-radius:999px;white-space:nowrap}
+  .live i{width:6px;height:6px;border-radius:50%;background:#11a06a;box-shadow:0 0 0 3px rgba(17,160,106,.16)}
+  .msgs{padding:20px;max-height:380px;overflow-y:auto;font-size:.92rem;background:#fcfdff}
+  .msg{margin:0 0 14px;display:flex}
+  .msg.user{justify-content:flex-end}
+  .msg.user span{background:linear-gradient(135deg,#2b53b4,#1b3a8b);color:#fff;
+    border-radius:14px 14px 3px 14px;padding:9px 14px;max-width:82%;box-shadow:0 6px 16px -10px rgba(27,58,139,.8)}
+  .msg.bot span{background:#fff;border:1px solid var(--line);border-radius:14px 14px 14px 3px;
+    padding:11px 15px;max-width:94%;box-shadow:var(--shadow-sm);color:var(--ink2)}
+  .src{font-size:.72rem;color:var(--muted);margin-top:7px;padding-left:11px;border-left:2px solid var(--line);line-height:1.45}
+  .msg.bot .src{max-width:94%}
+  .chips{padding:0 20px 12px;display:flex;flex-wrap:wrap;gap:7px;background:#fcfdff}
+  .chips button{font-size:.78rem;padding:6px 12px;border-radius:999px;background:#fff;color:var(--ink2);
+    border:1px solid var(--line);box-shadow:none;transition:all .15s ease}
+  .chips button:hover{border-color:#c3d0ea;color:var(--accent);background:var(--accent-soft);transform:translateY(-1px)}
+  .ask{display:flex;gap:9px;padding:0 20px 18px;background:#fcfdff}
+  .ask input{flex:1;padding:12px 14px;font-size:.94rem;font-family:inherit;color:var(--ink);
+    border:1px solid var(--line);border-radius:10px;background:#fff}
+  .ask input:focus{outline:2px solid #b9c8e8;outline-offset:1px;border-color:#c3d0ea}
+
+  /* ---------- buttons ---------- */
+  button{font:inherit;font-size:.86rem;padding:9px 15px;border-radius:9px;border:1px solid var(--line);
+    background:#fff;color:var(--ink);cursor:pointer;font-weight:500;transition:all .15s ease}
+  button:hover{border-color:#c7d2e6;background:#fafbff}
+  button.primary{background:linear-gradient(135deg,#274aa3,#1b3a8b);border-color:#1b3a8b;color:#fff;
+    font-weight:600;padding:12px 20px;box-shadow:0 8px 18px -12px rgba(27,58,139,.9)}
+  button.primary:hover{background:linear-gradient(135deg,#2f56b8,#20429b);border-color:#20429b}
+  button:focus-visible{outline:2px solid #7fa9f0;outline-offset:2px}
+
+  /* ---------- dashboard ---------- */
+  .dash{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow-sm);padding:24px 22px 20px}
+  .shead{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+  .dash h2{font-family:var(--serif);font-size:1.28rem;margin:0;letter-spacing:-.015em;font-weight:600}
+  .kicker{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .dash .sub2{color:var(--muted);font-size:.84rem;margin:0 0 18px;max-width:78ch}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+  .kpi{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:12px;
+    padding:15px 15px 14px 18px;background:linear-gradient(180deg,#fff,#fcfcfe)}
+  .kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(180deg,#e9a83f,#c07a0d)}
+  .kpi b{display:block;font-family:var(--serif);font-size:1.9rem;line-height:1.05;letter-spacing:-.02em;color:var(--ink)}
+  .kpi.warn b{color:var(--warn)}
+  .kpi b small{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:0}
+  .kpi p{margin:7px 0 0;font-size:.76rem;color:var(--muted);line-height:1.42}
+  .tablewrap{overflow:auto;max-width:100%;max-height:min(580px,72vh);border:1px solid var(--line);border-radius:12px;background:#fff;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+  table.ctable{border-collapse:separate;border-spacing:0;width:100%;min-width:720px;font-size:.84rem}
+  table.ctable th,table.ctable td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line2);white-space:nowrap}
+  table.ctable thead th{position:sticky;top:0;z-index:2;background:#f7f9fd;font-size:.68rem;text-transform:uppercase;
+    letter-spacing:.07em;color:var(--muted);cursor:default;user-select:none;font-weight:700;
+    box-shadow:inset 0 -1px 0 var(--line)}
+  table.ctable thead th.num,table.ctable td.num{text-align:right;font-variant-numeric:tabular-nums}
+  table.ctable thead th[data-sort]{cursor:pointer}
+  table.ctable thead th[data-sort]:hover{color:var(--ink);background:#f1f5fd}
+  table.ctable thead th.sorted{color:var(--accent)}
+  table.ctable thead th .ar{color:var(--accent);margin-left:4px;font-size:.66rem}
+  table.ctable tbody tr{cursor:pointer;transition:background .12s ease}
+  table.ctable tbody tr:last-child td{border-bottom:0}
+  table.ctable tbody tr:hover td{background:#f6f9ff}
+  table.ctable td.dcol{font-weight:600;color:var(--ink)}
+  table.ctable tr.over td.dcol{box-shadow:inset 3px 0 0 #e0a44a}
+  table.ctable td.np{color:#98a2b6}
+  .dnote{font-size:.78rem;color:var(--muted);margin:14px 0 0;line-height:1.55;border-top:1px dashed var(--line);
+    padding-top:12px}
+  .dnote strong{color:var(--ink2)}
+
+  /* ---------- district cards ---------- */
+  #list{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    box-shadow:var(--shadow-sm);transition:box-shadow .18s ease,border-color .18s ease,transform .18s ease}
+  .card:hover{box-shadow:var(--shadow);border-color:#d3dced;transform:translateY(-1px)}
+  .card.open{border-color:#c2d0ec;box-shadow:var(--shadow)}
+  .head{cursor:pointer;padding:15px 18px;display:flex;align-items:center;gap:12px;justify-content:space-between}
+  .dname{font-weight:650;font-size:.97rem;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .dmeta{font-size:.7rem;color:var(--muted);white-space:nowrap;letter-spacing:.06em;text-transform:uppercase;margin-left:auto}
+  .head::after{content:"+";flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+    border:1px solid var(--line);color:var(--muted);font-size:.9rem;line-height:1;transition:all .18s ease}
+  .card:hover .head::after{border-color:#c3d0ea;color:var(--accent)}
+  .card.open .head::after{content:"–";background:var(--accent);border-color:var(--accent);color:#fff}
+  .badge{font-size:.7rem;font-weight:600;border-radius:6px;padding:2px 8px;display:inline-block;letter-spacing:.01em}
+  .badge.ok{color:var(--ok);background:var(--okbg);border:1px solid #cfe9dc}
+  .badge.no,.badge.flag{color:var(--warn);background:var(--warnbg);border:1px solid var(--warnline)}
+  .badge.none{color:var(--muted);background:#f2f4f9;border:1px solid var(--line)}
+  .body{border-top:1px solid var(--line2);padding:0 18px 18px;display:none;background:linear-gradient(180deg,#fdfdff,#fff)}
+  .card.open .body{display:block}
+  dl{margin:0;display:grid;grid-template-columns:160px 1fr;gap:0;font-size:.9rem;padding-top:8px}
+  dt,dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line2)}
+  dt{color:var(--muted);font-size:.78rem;letter-spacing:.02em}
+  dd{color:var(--ink2)}
+  .pending{color:var(--warn);background:var(--warnbg);border:1px solid var(--warnline);border-radius:6px;
+    padding:2px 8px;font-size:.78rem;display:inline-block}
+  .logbox{margin-top:16px;border-top:1px dashed var(--line);padding-top:14px}
+  .logbox h3{font-size:.82rem;margin:0 0 10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .row{display:grid;grid-template-columns:150px 1fr 160px;gap:8px;margin-bottom:8px}
+  .row select,.row input{padding:9px 10px;font-size:.86rem;font-family:inherit;color:var(--ink);
+    border:1px solid var(--line);border-radius:8px;width:100%;background:#fff}
+  .row select:focus,.row input:focus{outline:2px solid #b9c8e8;outline-offset:1px}
+  .entries{margin-top:12px;font-size:.85rem}
+  .entry{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line2);align-items:center}
+  .entry .out{color:var(--muted)}
+  .entry button{padding:4px 9px;font-size:.76rem}
+
+  /* ---------- footer ---------- */
+  footer{max-width:1120px;margin:0 auto;padding:22px 20px 56px}
+  .foot-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+    box-shadow:var(--shadow-sm);font-size:.82rem;color:var(--muted);line-height:1.6}
+  .foot-card p{margin:0 0 11px}
+  .foot-card strong{color:var(--ink2);font-weight:650}
+  .foot-card .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line2)}
+  .foot-note{text-align:center;font-size:.74rem;color:#8b95a8;padding-top:14px}
+
+  @media (max-width:900px){
+    .kpis{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:560px){ .topbar-meta{display:none} }
+  @media (max-width:720px){
+    .seal{display:none}
+    .hero-card{padding:28px 22px 24px;border-radius:20px}
+    .hero{padding:14px 14px 0}
+    .page{padding:14px 14px 0}
+    footer{padding:18px 14px 44px}
+    .dash{padding:20px 16px 16px}
+    .msgs{padding:16px;max-height:320px}
+    .panel-head,.chips,.ask{padding-left:16px;padding-right:16px}
+    dl{grid-template-columns:1fr}
+    dt{padding-bottom:0;border-bottom:0;margin-top:8px}
+    dd{padding-top:2px}
+    .row{grid-template-columns:1fr}
+    .head{flex-wrap:wrap}
+    .dmeta{margin-left:0}
+  }
+
+  /* ---------- language switch ---------- */
+  .langbtn{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);color:#dbe5f5;
+    font-size:.72rem;padding:4px 11px;border-radius:999px;white-space:nowrap;flex:0 0 auto}
+  .langbtn:hover{background:rgba(255,255,255,.2);color:#fff;border-color:rgba(255,255,255,.4)}
+
+  /* ---------- concern pill ---------- */
+  .cpill{display:inline-block;min-width:44px;padding:2px 9px;border-radius:999px;font-size:.72rem;
+    font-weight:700;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+  .cpill.c0{background:#e7f5ee;color:#0c6b45;border:1px solid #cfe9dc}
+  .cpill.c1{background:#fdf4e6;color:#8a5a06;border:1px solid #f0d9b5}
+  .cpill.c2{background:#fdece4;color:#9a3412;border:1px solid #f6d5c4}
+  .cpill.c3{background:#fde8ea;color:#9f1239;border:1px solid #f5c8ce}
+
+  /* ---------- map ---------- */
+  .mapsec{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow-sm);padding:24px 22px 20px}
+  .mapgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px;align-items:start}
+  .mapgrid > div{min-width:0}
+  .mapsvg{width:100%;height:auto;display:block;max-width:460px;margin:0 auto}
+  .mapsvg path{stroke:#fff;stroke-width:.9;cursor:pointer;transition:opacity .15s ease,stroke .15s ease}
+  .mapsvg path:hover{opacity:.78}
+  .mapsvg path.sel{stroke:#0a1424;stroke-width:1.9}
+  .legend{display:grid;gap:8px;margin:14px 0 0}
+  .legend div{display:flex;align-items:center;gap:9px;font-size:.8rem;color:var(--ink2)}
+  .sw{width:15px;height:15px;border-radius:4px;flex:0 0 auto;border:1px solid rgba(10,20,36,.14)}
+  .maphint{font-size:.76rem;color:var(--muted);margin:12px 0 0;text-align:center}
+  .mapinfo{font-size:.82rem;color:var(--muted);margin-top:16px;border-top:1px dashed var(--line);
+    padding-top:13px;line-height:1.6;min-height:2.2em}
+  .mapinfo b{color:var(--ink);font-size:.95rem}
+  .mapinfo .mrow{margin-top:4px}
+
+  /* ---------- one-page guide ---------- */
+  .guidewrap{display:none;max-width:1120px;margin:18px auto 0;padding:0 20px}
+  .guidewrap.show{display:block}
+  .guidecard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 34px;
+    box-shadow:var(--shadow-sm)}
+  .guidecard h2{font-family:var(--serif);font-size:1.5rem;margin:2px 0 6px;letter-spacing:-.015em}
+  .gkicker{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    font-weight:700;margin:0}
+  .gsub{font-size:.82rem;color:var(--muted);margin:0 0 18px}
+  .guidecard ol{margin:0;padding-left:22px}
+  .guidecard li{margin:0 0 14px;font-size:.95rem;line-height:1.6;color:var(--ink2)}
+  .guidecard li b{color:var(--ink)}
+  .gnote{font-size:.78rem;color:var(--muted);border-top:1px solid var(--line2);padding-top:14px;
+    margin:18px 0 0;line-height:1.58}
+  .gfoot{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .gtag{font-size:.76rem;border:1px solid var(--line);background:#f7f9fd;border-radius:999px;padding:4px 11px;color:var(--ink2)}
+  .gprint{margin-top:18px}
+
+  html[data-lang="en"] .te, html[data-lang="en"] .hi{display:none}
+  html[data-lang="te"] .en, html[data-lang="te"] .hi{display:none}
+  html[data-lang="hi"] .en, html[data-lang="hi"] .te{display:none}
+  html:not([data-lang]) .te, html:not([data-lang]) .hi{display:none}
+
+  @media (max-width:820px){
+    .mapgrid{grid-template-columns:1fr}
+    .guidecard{padding:22px 18px}
+  }
+
+
+  /* ---------- contact tracker, csv, tested panel ---------- */
+  .csvrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+  .csvrow button{padding:7px 12px;font-size:.8rem}
+  .cardtools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0}
+  .cardtools button{padding:6px 11px;font-size:.78rem}
+  .logbox{margin-top:14px}
+  .logbox .row{grid-template-columns:130px 150px 1fr;gap:7px}
+  .logbox .ln{width:100%;padding:9px 10px;font-size:.84rem;font-family:inherit;color:var(--ink);
+    border:1px solid var(--line);border-radius:8px;background:#fff;margin-top:7px}
+  .logbox .ln:focus{outline:2px solid #b9c8e8;outline-offset:1px}
+  .loghint{font-size:.74rem;color:var(--muted);margin:0 0 9px;line-height:1.5}
+  .entry .eout{font-weight:600;color:var(--ink2)}
+  .entry .edate{color:var(--muted);font-variant-numeric:tabular-nums}
+  .entry .enote{color:var(--muted);font-size:.78rem}
+  .entry .del{padding:3px 8px;font-size:.72rem}
+  .verified{color:var(--ok);font-weight:600}
+  .tested{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow-sm);padding:0 22px}
+  .tested summary{cursor:pointer;padding:15px 0;font-weight:650;font-size:.9rem;list-style:none;
+    display:flex;gap:10px;align-items:center;color:var(--ink)}
+  .tested summary::-webkit-details-marker{display:none}
+  .tested summary::before{content:"+";width:20px;height:20px;border-radius:50%;border:1px solid var(--line);
+    display:grid;place-items:center;font-size:.8rem;color:var(--muted);flex:0 0 auto}
+  .tested[open] summary::before{content:"–"}
+  .tested .tbody{padding:0 0 18px;font-size:.84rem;color:var(--ink2);line-height:1.62;max-width:86ch}
+  .tested p{margin:0 0 11px}
+  .tested .tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--ok);background:var(--okbg);border:1px solid #cfe9dc;border-radius:999px;padding:3px 10px;margin-bottom:10px}
+  @media (max-width:720px){ .tested{padding:0 16px} .logbox .row{grid-template-columns:1fr} }
+
+  /* ---------- start here: the routes that work ---------- */
+  .starthere{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow-sm);padding:22px 26px;margin:0 0 22px}
+  .starthere h2{font-family:var(--serif);font-size:1.32rem;margin:2px 0 12px;letter-spacing:-.015em}
+  .starthere ol{margin:0;padding-left:22px}
+  .starthere li{margin:0 0 11px;font-size:.94rem;line-height:1.6;color:var(--ink2)}
+  .starthere li b{color:var(--ink)}
+  .starthere li:last-child{margin-bottom:0}
+  .starthere .gnote{margin:14px 0 0}
+  @media (max-width:720px){ .starthere{padding:18px 16px} }
+
+  @media print{
+    body{background:#fff}
+    .guidewrap{display:block !important;padding:0;margin:0}
+    body *{visibility:hidden}
+    #guide,#guide *{visibility:visible}
+    #guide{position:absolute;left:0;top:0;width:100%;border:0;box-shadow:none;padding:0;
+      border-radius:0;font-size:11.5pt}
+    #guide h2{font-size:16pt}
+    #guide li{font-size:11pt;margin-bottom:10px}
+    .gprint,.no-print{display:none !important}
+    @page{margin:14mm}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="topbar-in">
+  <span class="brand"><span class="mark">PP</span> POSH-Pulse AI</span>
+  <span class="topbar-meta" data-i18n="top.meta">Telangana &nbsp;·&nbsp; 33 districts &nbsp;·&nbsp; POSH Act, 2013</span>
+  <button class="langbtn" id="lang" type="button" aria-label="Switch language">తెలుగు</button>
+</div></div>
+
+<header class="hero">
+  <div class="hero-card">
+    <div class="hero-top">
+      <div>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Section 4 — Local Committees</p>
+        <h1><span data-i18n="hero.h1a">Local Committee Finder</span> <span class="thin" data-i18n="hero.h1b">&amp; Tracker</span></h1>
+        <p class="sub" data-i18n="hero.sub">All 33 districts of Telangana in one place. Ask a question in English, Telugu or Hindi, or open a district to see its committee office, the date it was constituted, and what the public record leaves unanswered.</p>
+      </div>
+      <div class="seal"><b>33</b><span data-i18n="hero.seal">districts</span></div>
+    </div>
+    <div class="searchbox">
+      <input type="search" id="q" placeholder="Search a district, then press Enter — Khammam, ఖమ్మం, Hyderabad…" aria-label="Search district" data-i18n-ph="hero.searchph">
+    </div>
+    <div class="pills">
+      <span class="pill" id="stat-districts">33 of 33 with an official office contact</span>
+      <span class="pill" id="stat-attempts">Official numbers checked 25 Nov 2026</span>
+      <span class="pill" id="stat-count"></span>
+    </div>
+    <div class="pills p2" aria-label="What the published records show">
+      <span class="pill" id="au-office">—</span>
+      <span class="pill" id="au-tenure">—</span>
+      <span class="pill" id="au-short">—</span>
+      <span class="pill" id="au-chair">—</span>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+
+  <section class="chat">
+    <div class="panel-head">
+      <div>
+        <h2 data-i18n="chat.h2">Ask the finder</h2>
+        <p class="panel-sub" data-i18n="chat.sub">Fixed rules over the two government lists — no language model, so nothing is invented.</p>
+      </div>
+      <span class="live"><i></i> <span data-i18n="chat.live">Ready</span></span>
+    </div>
+    <div class="msgs" id="msgs"></div>
+    <div class="chips" id="chips"></div>
+    <div class="ask">
+      <input type="text" id="ask" placeholder="e.g. Khammam or ఖమ్మం, or: what is a Local Committee?" aria-label="Ask a question" data-i18n-ph="chat.ph">
+      <button class="primary" id="send" data-i18n="chat.btn">Ask</button>
+    </div>
+  </section>
+
+
+  <section class="mapsec" id="mapsec">
+    <div class="shead">
+      <div>
+        <p class="kicker" style="margin:0 0 5px" data-i18n="map.kicker">Map</p>
+        <h2 data-i18n="map.title">Telangana by district — how many published concerns</h2>
+      </div>
+    </div>
+    <div class="mapgrid">
+      <div>
+        <svg class="mapsvg" id="mapsvg" role="img" aria-label="Map of the 33 districts of Telangana"></svg>
+        <p class="maphint" data-i18n="map.hint">Tap a district to open its record. Outlines are approximate, drawn from public district boundary data.</p>
+      </div>
+      <div>
+        <p class="sub2" data-i18n="map.sub">Each district is coloured by how many of three published checks it fails: a term past three years, fewer than five members listed, and a chairperson who holds a government post.</p>
+        <div class="legend">
+          <div><span class="sw" style="background:#c9ebdb"></span><span data-i18n="map.l0">0 of 3 — nothing fails on the published record</span></div>
+          <div><span class="sw" style="background:#fae6c0"></span><span data-i18n="map.l1">1 of 3</span></div>
+          <div><span class="sw" style="background:#fbd0bf"></span><span data-i18n="map.l2">2 of 3</span></div>
+          <div><span class="sw" style="background:#f3c0c9"></span><span data-i18n="map.l3">3 of 3 — every check fails</span></div>
+        </div>
+        <div class="mapinfo" id="mapinfo"><span data-i18n="map.pick">Pick a district on the map.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dash" id="dash">
+    <div class="shead">
+      <div>
+        <p class="kicker" style="margin:0 0 5px" data-i18n="dash.kicker">Compliance overview</p>
+        <h2 data-i18n="dash.h2">All 33 districts at a glance</h2>
+      </div>
+    </div>
+    <p class="sub2" data-i18n="dash.sub">What the two published records show as at 14 November 2026. Click a column heading to sort; click a row to open that district.</p>
+    <div class="kpis">
+      <div class="kpi warn"><b id="k-tenure">—</b><p data-i18n="kpi.tenure">past the three-year term under Section 7(2), with no reconstitution published</p></div>
+      <div class="kpi warn"><b id="k-short">—</b><p data-i18n="kpi.short">list only four members, one short of the five Section 7 requires</p></div>
+      <div class="kpi warn"><b id="k-chair">—</b><p data-i18n="kpi.chair">chairperson is a serving government officer, not an independent woman in social work</p></div>
+      <div class="kpi warn"><b id="k-phone">—</b><p data-i18n="kpi.phone">committee publishes no telephone line of its own — the office route below is the one that exists</p></div>
+    </div>
+    <div class="csvrow">
+      <button id="dl-all" type="button" data-i18n="dl.all">Download all 33 districts (CSV)</button>
+      <span class="loghint" data-i18n="dl.hint">One row per district: office, date constituted, file number, members, the three published checks, and the official phone and email.</span>
+    </div>
+    <div class="tablewrap">
+      <table class="ctable" id="dashtable">
+        <thead><tr>
+          <th data-sort="district" data-i18n="th.district">District</th>
+          <th data-sort="constituted" data-i18n="th.constituted">Constituted</th>
+          <th data-sort="years" class="num" data-i18n="th.years">Years since</th>
+          <th data-sort="members" class="num" data-i18n="th.members">Members</th>
+          <th data-sort="chair" data-i18n="th.chair">Chairperson in the list</th>
+          <th data-sort="grade" class="num" data-i18n="th.concerns">Concerns</th>
+          <th data-i18n="th.phone">Collectorate phone (official)</th>
+          <th data-i18n="th.email">Government email (official)</th>
+        </tr></thead>
+        <tbody id="dashrows"></tbody>
+      </table>
+    </div>
+    <p class="dnote" data-i18n-html="dnote"><strong>The amber bar marks a committee past its term.</strong> The <em>Concerns</em> column counts how many of the three published checks a district fails — term past three years, fewer than five members, and a chairperson holding a government post — so 0 of 3 means the published record shows none of them. The last two columns are the office each committee sits in, not a committee line of its own: the department’s list prints individuals’ personal mobile numbers and the SHe-Box portal prints one shared personal-domain Gmail address per district, and this page reproduces neither. The Collectorate landline and the <code>@telangana.gov.in</code> address are the official numbers that do exist — taken from the district’s own government page or the Telangana State Portal on 25 November 2026. They are published numbers; on 1 December 2026 each district's route was called once, and that district's own result is printed on its card. The chairperson column records only what the list itself says.</p>
+  </section>
+
+  <details class="tested" id="tested">
+    <summary data-i18n="test.summary">How this page was tested — and what it still cannot do</summary>
+    <div class="tbody">
+      <div class="en">
+        <p><span class="tag">Tested 30 November 2026</span></p>
+        <p><strong>29 scripted checks</strong> were run against the published page: the language switch in all three languages, district map clicks, sorting every table column, opening and closing a district, all four question chips, the Ask button, the search box including the Enter key, the printable guide, and every download. All of them passed, with no errors in the browser console.</p>
+        <p><strong>Three problems were found and fixed the same day:</strong> changing the language closed the district you had open; the printable guide kept the previous language's date; and two table headings looked clickable when they were not.</p>
+        <p><span class="tag">Calls &middot; 1 December 2026</span></p>
+        <p><strong>32 of the 33 Collectorates were telephoned on 1 December 2026, and the result sits on every district card.</strong> In 22 districts the line did not connect, or the office said the POSH committee was not its desk. In six the phone was answered but nobody there had heard of the Local Committee. Four rang unanswered. In one &mdash; Bhadradri Kothagudem &mdash; a second call confirmed that the committee exists. Rajanna Sircilla was not called.</p>
+        <p>That is why every number here is labelled <em>published</em>: it is the number the district itself published, and telephoning it is the only way to learn what it does. This page does not claim that these numbers reach a Local Committee.</p>
+        <p><strong>What is not tested:</strong> this page has not been opened on a phone or sent to a real printer, and the addresses have not been visited. A contact test you record yourself stays in your own browser and is shown as your entry, not as ours.</p>
+      </div>
+      <div class="te">
+        <p><span class="tag">30 నవంబర్ 2026న పరీక్షించబడింది</span></p>
+        <p>ప్రచురిత పేజీపై <strong>29 స్క్రిప్టెడ్ పరీక్షలు</strong> నడిపాము: మూడు భాషల్లో భాషా మార్పు, మ్యాప్‌లో జిల్లాల నొక్కులు, ప్రతి పట్టిక కాలమ్ క్రమబద్ధీకరణ, జిల్లా తెరవడం-మూసివేయడం, నాలుగు ప్రశ్నల చిప్‌లు, Ask బటన్, Enter తో సహా వెతకడం, ముద్రించదగిన మార్గదర్శిని, మరియు ప్రతి డౌన్‌లోడ్. అన్నీ ఉత్తీర్ణమయ్యాయి; బ్రౌజర్ కన్సోల్‌లో ఎటువంటి లోపం రాలేదు.</p>
+        <p><strong>మూడు సమస్యలు కనుగొని అదే రోజు సరిచేశాము:</strong> భాష మార్చినప్పుడు తెరిచిన జిల్లా మూసుకుపోయేది; ముద్రించదగిన మార్గదర్శినిలో మునుపటి భాషలోని తేదీ ఉండేది; నొక్కగలిగినట్టు కనిపించిన రెండు పట్టిక శీర్షికలు నిజంగా నొక్కగలిగినవి కావు.</p>
+        <p><span class="tag">కాల్స్ &middot; 1 డిసెంబర్ 2026</span></p>
+        <p><strong>1 డిసెంబర్ 2026న 33 కలెక్టరేట్లలో 32కు ఫోన్ చేశాం; ఫలితం ప్రతి జిల్లా కార్డులో ఉంది.</strong> 22 జిల్లాల్లో లైన్ కలవలేదు, లేదా ఇది తమ విభాగం కాదని కార్యాలయం చెప్పింది. ఆరు జిల్లాల్లో ఫోన్ ఎత్తారు కానీ స్థానిక కమిటీ గురించి వారికి తెలియదు. నాలుగు చోట్ల రింగ్ అయింది, ఎవరూ ఎత్తలేదు. ఒక జిల్లాలో &mdash; భద్రాద్రి కొత్తగూడెం &mdash; రెండో కాల్‌లో కమిటీ ఉన్నట్టు నిర్ధారణ అయింది. రాజన్న సిరిసిల్లకు కాల్ చేయలేదు.</p>
+        <p>అందుకే ఇక్కడ ప్రతి నంబర్ <em>ప్రచురితం</em> అని ఉంది: అది జిల్లా తనే ప్రచురించిన నంబర్; దానికి ఫోన్ చేస్తేనే అది ఏమి చేస్తుందో తెలుస్తుంది. ఈ నంబర్లు స్థానిక కమిటీకి చేరుతాయని ఈ పేజీ చెప్పదు.</p>
+        <p><strong>పరీక్షించనిది:</strong> ఈ పేజీని ఇంకా ఫోన్‌లో తెరిచి చూడలేదు, నిజమైన ప్రింటర్‌కు పంపలేదు, చిరునామాలకు వెళ్లి చూడలేదు. మీరు స్వయంగా నమోదు చేసే సంప్రదింపు పరీక్ష మీ బ్రౌజర్‌లోనే ఉంటుంది, మా నమోదుగా కాదు.</p>
+      </div>
+      <div class="hi">
+        <p><span class="tag">30 नवंबर 2026 को जाँचा गया</span></p>
+        <p>प्रकाशित पेज पर <strong>29 स्क्रिप्टेड जाँचें</strong> चलाई गईं: तीनों भाषाओं में भाषा बदलना, मैप पर ज़िलों को क्लिक करना, तालिका के हर कॉलम को क्रम में लगाना, ज़िला खोलना और बंद करना, चारों सवाल वाले चिप, Ask बटन, Enter सहित खोज, छपने वाली गाइड, और हर डाउनलोड। सभी पास हुईं; ब्राउज़र कंसोल में कोई गड़बड़ी नहीं आई।</p>
+        <p><strong>तीन समस्याएँ मिलीं और उसी दिन ठीक की गईं:</strong> भाषा बदलने पर खुला हुआ ज़िला बंद हो जाता था; छपने वाली गाइड में पिछली भाषा की तारीख़ रह जाती थी; दो तालिका शीर्षक क्लिक करने योग्य दिखते थे पर थे नहीं।</p>
+        <p><span class="tag">कॉल &middot; 1 दिसंबर 2026</span></p>
+        <p><strong>1 दिसंबर 2026 को 33 कलेक्ट्रेट में से 32 को फ़ोन किया गया, और नतीजा हर ज़िले के कार्ड पर है।</strong> 22 ज़िलों में लाइन नहीं जुड़ी, या दफ़्तर ने कहा कि POSH समिति उनका विभाग नहीं है। छह ज़िलों में फ़ोन उठा, पर वहाँ किसी को स्थानीय समिति की जानकारी नहीं थी। चार जगह घंटी बजी, कोई नहीं उठा। एक ज़िले में &mdash; भद्राद्री कोठागुडेम &mdash; दूसरी कॉल पर समिति होने की पुष्टि हुई। राजन्ना सिरसिल्ला को कॉल नहीं किया गया।</p>
+        <p>इसीलिए यहाँ हर नंबर <em>प्रकाशित</em> लिखा है: यह वही नंबर है जो ज़िले ने ख़ुद प्रकाशित किया, और फ़ोन करने पर ही पता चलता है कि वह क्या करता है। यह पेज यह दावा नहीं करता कि ये नंबर स्थानीय समिति तक पहुँचाते हैं।</p>
+        <p><strong>जो नहीं जाँचा गया:</strong> यह पेज अभी किसी फ़ोन पर नहीं खोला गया, किसी असली प्रिंटर पर नहीं भेजा गया, और पतों पर जाकर नहीं देखा गया। आप जो संपर्क जाँच ख़ुद दर्ज करते हैं वह आपके ब्राउज़र में रहती है, हमारी नहीं बनती।</p>
+      </div>
+    </div>
+  </details>
+
+  <section class="starthere" id="starthere">
+    <p class="gkicker en">If you need help now</p>
+    <p class="gkicker te">మీకు ఇప్పుడే సహాయం కావాలంటే</p>
+    <p class="gkicker hi">अगर आपको अभी मदद चाहिए</p>
+    <h2 class="en">Start here &mdash; the routes that work when the phone does not</h2>
+    <h2 class="te">ఇక్కడ నుంచి మొదలుపెట్టండి &mdash; ఫోన్ కలవనప్పుడు పనిచేసే మార్గాలు</h2>
+    <h2 class="hi">यहाँ से शुरू करें &mdash; जब फ़ोन न लगे तो काम आने वाले रास्ते</h2>
+    <div class="en"><ol>
+      <li><b>Helpline 181</b> &mdash; the Telangana Women Helpline. 24 hours, free, and it does not depend on any number on this page.</li>
+      <li><b>Your district's DLSA</b> (District Legal Services Authority) &mdash; free legal aid and a lawyer for anyone who cannot pay.</li>
+      <li><b>Write, do not only call.</b> Every district card carries the Collector's <code>@telangana.gov.in</code> address. An email keeps a date and a copy; a phone call does not.</li>
+      <li><b>Ask at the Collectorate for the WCD&amp;SC wing.</b> The Local Committee is serviced from the District Welfare Officer's office, not from the general enquiry desk. In Rangareddy the officer told us to come to Room 6, the WCD wing, and said there is no number to connect to it.</li>
+      <li><b>No answer at all?</b> File an RTI request with the Collectorate's Public Information Officer for the Local Committee's contact details. The department must reply within 30 days.</li>
+    </ol>
+    <p class="gnote">This is not a complaint line. It records what each district published, and what happened when those published numbers were telephoned on 1 December 2026.</p></div>
+    <div class="te"><ol>
+      <li><b>హెల్ప్‌లైన్ 181</b> &mdash; తెలంగాణ మహిళా హెల్ప్‌లైన్. 24 గంటలు, ఉచితం; ఈ పేజీలోని ఏ నంబర్‌పైనా ఆధారపడదు.</li>
+      <li><b>మీ జిల్లా DLSA</b> (జిల్లా న్యాయ సేవల ప్రాధికార సంస్థ) &mdash; చెల్లించలేని వారికి ఉచిత న్యాయ సహాయం, న్యాయవాది.</li>
+      <li><b>ఫోన్ మాత్రమే కాదు, రాయండి.</b> ప్రతి జిల్లా కార్డులో కలెక్టర్ <code>@telangana.gov.in</code> చిరునామా ఉంటుంది. ఇమెయిల్‌లో తేదీ, నకలు ఉంటాయి; ఫోన్ కాల్‌లో ఉండవు.</li>
+      <li><b>కలెక్టరేట్‌లో WCD&amp;SC విభాగాన్ని అడగండి.</b> స్థానిక కమిటీ పని జిల్లా సంక్షేమ అధికారి (DWO) కార్యాలయం నుంచి జరుగుతుంది, సాధారణ సమాచార డెస్క్ నుంచి కాదు. రంగారెడ్డిలో అధికారి మమ్మల్ని రూమ్ నం. 6, WCD విభాగానికి రమ్మన్నారు; దానికి కనెక్ట్ అయ్యే నంబర్ లేదని కూడా చెప్పారు.</li>
+      <li><b>ఏ జవాబూ లేదా?</b> స్థానిక కమిటీ సంప్రదింపు వివరాల కోసం కలెక్టరేట్ ప్రజా సమాచార అధికారికి RTI దరఖాస్తు ఇవ్వండి. 30 రోజుల్లోగా జవాబు ఇవ్వాలి.</li>
+    </ol>
+    <p class="gnote">ఇది ఫిర్యాదు లైన్ కాదు. ప్రతి జిల్లా ప్రచురించినది, మరియు 1 డిసెంబర్ 2026న ఆ నంబర్లకు ఫోన్ చేసినప్పుడు జరిగినది &mdash; అంతే.</p></div>
+    <div class="hi"><ol>
+      <li><b>हेल्पलाइन 181</b> &mdash; तेलंगाना महिला हेल्पलाइन। 24 घंटे, मुफ़्त, और यह इस पेज के किसी नंबर पर निर्भर नहीं है।</li>
+      <li><b>आपके ज़िले का DLSA</b> (ज़िला विधिक सेवा प्राधिकरण) &mdash; जो फ़ीस नहीं दे सकते उनके लिए मुफ़्त कानूनी सहायता और वकील।</li>
+      <li><b>सिर्फ़ फ़ोन नहीं, लिखें भी।</b> हर ज़िले के कार्ड पर कलेक्टर का <code>@telangana.gov.in</code> पता है। ईमेल में तारीख़ और प्रति रहती है; फ़ोन कॉल में नहीं।</li>
+      <li><b>कलेक्ट्रेट में WCD&amp;SC शाखा के लिए पूछें।</b> स्थानीय समिति का काम ज़िला कल्याण अधिकारी (DWO) के दफ़्तर से चलता है, आम पूछताछ डेस्क से नहीं। रंगारेड्डी में अधिकारी ने हमें कमरा नं. 6, WCD शाखा आने को कहा, और कहा कि उससे जोड़ने का कोई नंबर नहीं है।</li>
+      <li><b>कोई जवाब नहीं?</b> स्थानीय समिति के संपर्क विवरण के लिए कलेक्ट्रेट के लोक सूचना अधिकारी को RTI आवेदन दें। 30 दिन में जवाब देना ज़रूरी है।</li>
+    </ol>
+    <p class="gnote">यह शिकायत लाइन नहीं है। यह दर्ज है कि हर ज़िले ने क्या प्रकाशित किया, और 1 दिसंबर 2026 को उन नंबरों पर फ़ोन करने पर क्या हुआ।</p></div>
+  </section>
+
+  <main id="list"></main>
+
+</div>
+
+
+<section class="guidewrap" id="guidewrap">
+  <div class="guidecard" id="guide">
+    <p class="gkicker en">One page · keep it with you</p>
+    <p class="gkicker te">ఒక పేజీ · మీ దగ్గర ఉంచుకోండి</p>
+    <h2 class="en">If your workplace has no committee — four steps</h2>
+    <h2 class="te">మీ కార్యాలయంలో కమిటీ లేకపోతే — నాలుగు అడుగులు</h2>
+    <p class="gsub en">POSH Act, 2013 · Telangana · printed from POSH-Pulse AI, Local Committee Finder &amp; Tracker · <span class="gdate"></span></p>
+    <p class="gsub te">POSH చట్టం, 2013 · తెలంగాణ · POSH-Pulse AI, స్థానిక కమిటీ ఫైండర్ &amp; ట్రాకర్ నుండి ముద్రించబడింది · <span class="gdate"></span></p>
+    <p class="gkicker hi">एक पेज · अपने पास रखें</p>
+    <h2 class="hi">अगर आपके दफ़्तर में समिति नहीं है — चार कदम</h2>
+    <p class="gsub hi">POSH अधिनियम, 2013 · तेलंगाना · POSH-Pulse AI, स्थानीय समिति खोजें और ट्रैक करें से प्रिंट किया गया · <span class="gdate"></span></p>
+
+    <div class="en"><ol>
+      <li><b>Count the people you work with.</b> Ten or more employees means the workplace must have an Internal Committee (IC). Ask for its contact details in writing.</li>
+      <li><b>Fewer than ten, or the complaint is against the employer?</b> It goes to the <b>Local Committee</b> of your district. Find your district on the page above — the office address, the Collectorate phone and the government email are on its card.</li>
+      <li><b>Nobody responds?</b> Write to the <b>District Officer</b> (the District Collector) on the same number or email. Note the date, and keep a copy of what you sent.</li>
+      <li><b>Free help.</b> Call <b>Helpline 181</b> (24 hours), or ask the <b>District Legal Services Authority</b> (DLSA) in your district for free legal aid.</li>
+    </ol>
+    <p class="gnote">The Act gives a nodal officer seven days to forward a complaint to the Local Committee (Section 6(2)). It sets no deadline for the committee itself to reply. This page does not take complaints, does not record anything you type, and is general information, not legal advice.</p></div>
+
+    <div class="te"><ol>
+      <li><b>మీతో కలిసి పని చేసే వారిని లెక్కించండి.</b> పది మంది లేదా ఎక్కువ మంది ఉద్యోగులు ఉంటే, ఆ కార్యాలయంలో అంతర్గత కమిటీ (IC) ఉండాలి. దాని సంప్రదింపు వివరాలను లిఖితంగా అడగండి.</li>
+      <li><b>పది కంటే తక్కువ మంది ఉన్నారా, లేదా ఫిర్యాదు యజమాని మీదేనా?</b> అది మీ జిల్లా <b>స్థానిక కమిటీ</b>కి వెళ్తుంది. పైన ఉన్న పేజీలో మీ జిల్లాను వెతకండి — కార్యాలయ చిరునామా, కలెక్టరేట్ ఫోన్, ప్రభుత్వ ఇమెయిల్ ఆ కార్డులో ఉంటాయి.</li>
+      <li><b>ఎవరూ స్పందించలేదా?</b> అదే నంబర్ లేదా ఇమెయిల్‌లో <b>జిల్లా అధికారి</b> (జిల్లా కలెక్టర్)కు రాయండి. తేదీ నమోదు చేసుకోండి, పంపిన దాని నకలు ఉంచుకోండి.</li>
+      <li><b>ఉచిత సహాయం.</b> <b>హెల్ప్‌లైన్ 181</b>కు కాల్ చేయండి (24 గంటలు), లేదా ఉచిత న్యాయ సహాయం కోసం మీ జిల్లా <b>న్యాయ సేవల ప్రాధికార సంస్థ</b> (DLSA)ను సంప్రదించండి.</li>
+    </ol>
+    <p class="gnote">చట్టం ప్రకారం నోడల్ అధికారి ఫిర్యాదును ఏడు రోజుల్లోగా స్థానిక కమిటీకి పంపాలి (సెక్షన్ 6(2)). కమిటీ ఎంతకాలంలో సమాధానం ఇవ్వాలనే గడువు చట్టంలో లేదు. ఈ పేజీ ఫిర్యాదులు స్వీకరించదు, మీరు టైప్ చేసేది ఏదీ నిల్వ చేయదు. ఇది సాధారణ సమాచారం, చట్టపరమైన సలహా కాదు.</p></div>
+
+    <div class="hi"><ol>
+      <li><b>अपने साथ काम करने वाले लोगों को गिनें।</b> दस या अधिक कर्मचारी हों तो दफ़्तर में आंतरिक समिति (IC) होनी चाहिए। उसका संपर्क लिखित में माँगें।</li>
+      <li><b>दस से कम, या शिकायत नियोक्ता के ख़िलाफ़?</b> तो वह आपके ज़िले की <b>स्थानीय समिति</b> के पास जाती है। ऊपर पेज पर अपना ज़िला खोजें — दफ़्तर का पता, कलेक्ट्रेट फ़ोन और सरकारी ईमेल उसके कार्ड पर हैं।</li>
+      <li><b>कोई जवाब नहीं?</b> उसी नंबर या ईमेल पर <b>ज़िला अधिकारी</b> (ज़िला कलेक्टर) को लिखें। तारीख़ नोट करें, और जो भेजा उसकी प्रति रखें।</li>
+      <li><b>मुफ़्त मदद।</b> <b>हेल्पलाइन 181</b> पर कॉल करें (24 घंटे), या मुफ़्त कानूनी सहायता के लिए अपने ज़िले के <b>ज़िला विधिक सेवा प्राधिकरण</b> (DLSA) से पूछें।</li>
+    </ol>
+    <p class="gnote">अधिनियम नोडल अधिकारी को शिकायत सात दिनों के भीतर स्थानीय समिति तक भेजने का समय देता है (धारा 6(2))। समिति को जवाब देने की कोई समय-सीमा नहीं दी गई है। यह पेज शिकायतें नहीं लेता, आप जो लिखते हैं उसे दर्ज नहीं करता, और यह सामान्य जानकारी है, कानूनी सलाह नहीं।</p></div>
+
+    <div class="gfoot">
+      <span class="gtag">Helpline 181</span>
+      <span class="gtag">District Officer = District Collector</span>
+      <span class="gtag">DLSA — free legal aid</span>
+      <span class="gtag">POSH Act, 2013 · s.6(2)</span>
+    </div>
+    <p class="gprint no-print"><button class="primary" id="printguide" data-i18n="guide.print">Print this page</button>
+      <button id="closeguide" data-i18n="guide.close">Close</button></p>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-card">
+    <p><strong>Sources.</strong> Committee office and members: Women Development &amp; Child Welfare Department, “LCC list of 33 districts” (177 entries). Date constituted and file number: Women Safety Wing, Telangana Police, “Details of Members of Local Committee” (2024).</p>
+    <p><strong>No AI model is used here.</strong> The answers are assembled from the 33 records by fixed rules, so the assistant cannot invent an address or a phone number. When a district is outside the dataset or a question is outside its scope, it says so instead of guessing.</p>
+    <p><strong>Nothing you type is stored.</strong> Questions are not logged, not sent to any server, and not used to train anything. There is no account and no database behind this page.</p>
+    <p><strong>Contacts.</strong> Every district shows the Collectorate landline and the <code>@telangana.gov.in</code> address of the office the committee sits in, taken from the district's own government page or the Telangana State Portal on 25 November 2026. All 33 were telephoned on 1 December 2026; what each one did is on its district card.</p>
+    <p><strong>Privacy.</strong> No personal mobile numbers or personal email addresses appear on this page. Names are shown as printed in the government list, with role only.</p>
+    <div class="tools no-print">
+      <button id="openguide" data-i18n="guide.open">Open the one-page guide (printable)</button>
+      <button id="dl-all2" data-i18n="dl.all">Download all 33 districts (CSV)</button>
+      <button id="dl-log2" data-i18n="dl.log">Download the contact log (CSV)</button>
+    </div>
+  </div>
+  <p class="foot-note">POSH-Pulse AI · Local Committee Finder &amp; Tracker · Telangana</p>
+</footer>
+
+<script>
+/* ============ bilingual chrome, district map, published-concern grade ============ */
+var LANG = "en";
+var I18N = { en: {"top.meta": "Telangana · 33 districts · POSH Act, 2013", "hero.eyebrow": "Section 4 — Local Committees", "hero.h1a": "Local Committee Finder", "hero.h1b": "& Tracker", "hero.sub": "All 33 districts of Telangana in one place. Ask a question in English, Telugu or Hindi, or open a district to see its committee office, the date it was constituted, and what the public record leaves unanswered.", "hero.seal": "districts", "hero.searchph": "Search a district, then press Enter — Khammam, ఖమ్మం, Hyderabad…", "chat.h2": "Ask the finder", "chat.sub": "Fixed rules over the two government lists — no language model, so nothing is invented.", "chat.live": "Ready", "chat.ph": "e.g. Khammam or ఖమ్మం, or: what is a Local Committee?", "chat.btn": "Ask", "map.kicker": "Map", "map.title": "Telangana by district — how many published concerns", "map.hint": "Tap a district to open its record. Outlines are approximate, drawn from public district boundary data.", "map.sub": "Each district is coloured by how many of three published checks it fails: a term past three years, fewer than five members listed, and a chairperson who holds a government post.", "map.l0": "0 of 3 — nothing fails on the published record", "map.l1": "1 of 3", "map.l2": "2 of 3", "map.l3": "3 of 3 — every check fails", "map.pick": "Pick a district on the map.", "map.members": "members listed", "map.concerns": "concerns", "dash.kicker": "Compliance overview", "dash.h2": "All 33 districts at a glance", "dash.sub": "What the two published records show as at 14 November 2026. Click a column heading to sort; click a row to open that district.", "kpi.tenure": "past the three-year term under Section 7(2), with no reconstitution published", "kpi.short": "list only four members, one short of the five Section 7 requires", "kpi.chair": "chairperson is a serving government officer, not an independent woman in social work", "kpi.phone": "committee publishes no telephone line of its own — the office route below is the one that exists", "th.district": "District", "th.constituted": "Constituted", "th.years": "Years since", "th.members": "Members", "th.chair": "Chairperson in the list", "th.concerns": "Concerns", "th.phone": "Collectorate phone (official)", "th.email": "Government email (official)", "th.nophone": "no official line found", "th.noemail": "none found", "badge.govt": "government post", "badge.nonofficial": "non-official", "badge.officeonly": "only an office address", "badge.short": "short", "card.shortflag": "4 members listed — the Act requires five", "card.contactbadge": "official office contact, published 25 Nov 2026", "card.concerns": "Concerns:", "card.office": "Committee office", "card.date": "Date constituted", "card.file": "File number", "card.chair": "Chairperson", "card.members": "Members listed", "card.phone": "Collectorate phone", "card.email": "Government email", "card.checked": "Contact checked", "card.notcalled": "— published, not telephoned", "call.none": "not called yet", "call.wrong": "no connection, or the office said POSH is not its desk", "call.unconfirmed": "the office had never heard of the committee", "call.noanswer": "rang, nobody picked up", "call.answered": "the office confirmed the committee exists", "pill.office": "{n} of {t} list a committee office", "pill.tenure": "{n} of {t} constituted over 3 years ago", "pill.tenure.title": "Section 7(2) caps a Local Committee's term at three years from appointment. Measured against 14 Nov 2026; neither source records a reconstitution.", "pill.short": "{n} districts list 4 members (Act requires 5)", "pill.chair": "{n} chairpersons also hold a government post", "pill.districts": "{n} of 33 with an official office contact", "pill.checked": "33 calls · 32 of 33 districts · 1 December 2026", "pill.count": "{n} of {m} districts", "dl.all": "Download all 33 districts (CSV)",
+ "dl.log": "Download the contact log (CSV)",
+ "dl.hint": "One row per district: office, date constituted, file number, members, the three published checks, and the official phone and email.",
+ "log.h": "Contact test log — kept only in this browser",
+ "log.hint": "Record what happened when you tried the official route. Nothing is sent anywhere, and no personal number is stored.",
+ "log.method": "How you tried",
+ "log.date": "Date",
+ "log.outcome": "What happened",
+ "log.note": "Optional note — role, not a personal name",
+ "log.add": "Add to the log",
+ "log.none": "No contact test recorded for this district yet.",
+ "log.remove": "Remove",
+ "log.copy": "Copy link to send",
+ "log.copied": "Link copied",
+ "log.empty": "No contact tests logged yet.",
+ "method.call": "Telephone",
+ "method.email": "Email",
+ "method.visit": "In person",
+ "out.answered": "Reached — the office confirmed the committee",
+ "out.email reply": "Replied by email and confirmed",
+ "out.noanswer": "Rang, no answer",
+ "out.wrong": "Wrong number or wrong office",
+ "out.bounced": "Email bounced or no reply",
+ "out.unconfirmed": "Office could not confirm the committee",
+ "card.reached": "reached: {d}",
+ "card.attempted": "attempted {d} — not reached",
+ "stat.tested": "{v} of 33 reached · {n} tests logged",
+ "test.summary": "How this page was tested — and what it still cannot do",
+ "guide.open": "Open the one-page guide (printable)", "guide.print": "Print this page", "guide.close": "Close", "intro": "Ask me about any district — Khammam, Hyderabad, Adilabad — or ask what a Local Committee is. You can type the district name in English, Telugu (ఖమ్మం) or Hindi (हैदराबाद). I answer only from the two government lists behind this page, and I will say when something is not verified.", "dnote": "<strong>The amber bar marks a committee past its term.</strong> The <em>Concerns</em> column counts how many of the three published checks a district fails — term past three years, fewer than five members, and a chairperson holding a government post — so 0 of 3 means the published record shows none of them. The last two columns are the office each committee sits in, not a committee line of its own: the department’s list prints individuals’ personal mobile numbers and the SHe-Box portal prints one shared personal-domain Gmail address per district, and this page reproduces neither. The Collectorate landline and the <code>@telangana.gov.in</code> address are the official numbers that do exist — taken from the district’s own government page or the Telangana State Portal on 25 November 2026. They are published numbers; on 1 December 2026 each district's route was called once, and that district's own result is printed on its card. The chairperson column records only what the list itself says."}, te: {"top.meta": "తెలంగాణ · 33 జిల్లాలు · POSH చట్టం, 2013", "hero.eyebrow": "సెక్షన్ 4 — స్థానిక కమిటీలు", "hero.h1a": "స్థానిక కమిటీ ఫైండర్", "hero.h1b": "& ట్రాకర్", "hero.sub": "తెలంగాణలోని 33 జిల్లాలూ ఒకే చోట. ఇంగ్లీషులో లేదా తెలుగులో ప్రశ్న అడగండి, లేదా జిల్లాను తెరిచి కమిటీ కార్యాలయం, ఏర్పాటు తేదీ, మరియు ప్రభుత్వ రికార్డులో లేని విషయాలు చూడండి.", "hero.seal": "జిల్లాలు", "hero.searchph": "జిల్లా పేరు వెతకండి, తర్వాత Enter నొక్కండి — ఖమ్మం, హైదరాబాద్…", "chat.h2": "ఫైండర్‌ను అడగండి", "chat.sub": "రెండు ప్రభుత్వ జాబితాలపై స్థిర నియమాలు — భాషా నమూనా లేదు, కాబట్టి ఏదీ కల్పించబడదు.", "chat.live": "సిద్ధం", "chat.ph": "ఉదా. ఖమ్మం, లేదా: స్థానిక కమిటీ అంటే ఏమిటి?", "chat.btn": "అడగండి", "map.kicker": "మ్యాప్", "map.title": "జిల్లా వారీగా — ఎన్ని ప్రచురిత గమనికలు", "map.hint": "జిల్లాను తాకి దాని రికార్డు తెరవండి. సరిహద్దు గీతలు స్థూలంగా, ప్రజా జిల్లా సరిహద్దు డేటా నుండి గీయబడ్డాయి.", "map.sub": "ప్రతి జిల్లా రంగు, మూడు ప్రచురిత పరిశీలనల్లో ఎన్ని విఫలమయ్యాయో చూపిస్తుంది: మూడు సంవత్సరాల కాలం దాటడం, ఐదుగురు కంటే తక్కువ సభ్యులు, మరియు ప్రభుత్వ పదవిలో ఉన్న అధ్యక్షుడు.", "map.l0": "3లో 0 — ప్రచురిత రికార్డులో ఏదీ విఫలం కాలేదు", "map.l1": "3లో 1", "map.l2": "3లో 2", "map.l3": "3లో 3 — అన్నీ విఫలం", "map.pick": "మ్యాప్‌లో ఒక జిల్లాను ఎంచుకోండి.", "map.members": "సభ్యులు", "map.concerns": "గమనికలు", "dash.kicker": "చట్టబద్ధత అవలోకనం", "dash.h2": "33 జిల్లాలూ ఒక్క చూపులో", "dash.sub": "రెండు ప్రభుత్వ రికార్డులు 14 నవంబర్ 2026 నాటికి చూపేది. కాలమ్ శీర్షికను నొక్కి క్రమబద్ధీకరించండి; వరుసను నొక్కి ఆ జిల్లాను తెరవండి.", "kpi.tenure": "సెక్షన్ 7(2) ప్రకారం మూడేళ్ల కాలం దాటింది, తిరిగి ఏర్పాటు గురించి ప్రచురణ లేదు", "kpi.short": "నలుగురు సభ్యులే చూపుతున్నాయి — సెక్షన్ 7 కోరే ఐదుకు ఒకరు తక్కువ", "kpi.chair": "అధ్యక్షత ప్రభుత్వ అధికారి వద్ద ఉంది, స్వతంత్ర సామాజిక కార్యకర్త వద్ద కాదు", "kpi.phone": "కమిటీకి సొంత ఫోన్ లైన్ లేదు — క్రింద ఉన్న కార్యాలయ మార్గమే ఉన్నది", "th.district": "జిల్లా", "th.constituted": "ఏర్పాటు తేదీ", "th.years": "గడిచిన సంవత్సరాలు", "th.members": "సభ్యులు", "th.chair": "జాబితాలో అధ్యక్షత", "th.concerns": "గమనికలు", "th.phone": "కలెక్టరేట్ ఫోన్ (అధికారిక)", "th.email": "ప్రభుత్వ ఇమెయిల్ (అధికారిక)", "th.nophone": "అధికారిక నంబర్ కనుగొనబడలేదు", "th.noemail": "కనుగొనబడలేదు", "badge.govt": "ప్రభుత్వ పదవి", "badge.nonofficial": "ప్రభుత్వేతర వ్యక్తి", "badge.officeonly": "కార్యాలయ చిరునామా మాత్రమే", "badge.short": "తక్కువ", "card.shortflag": "4 సభ్యులే — చట్టం ఐదుగురిని కోరుతుంది", "card.contactbadge": "అధికారిక కార్యాలయ సంప్రదింపు, 25 నవంబర్ 2026న ప్రచురితం", "card.concerns": "గమనికలు:", "card.office": "కమిటీ కార్యాలయం", "card.date": "ఏర్పాటు తేదీ", "card.file": "ఫైల్ నంబర్", "card.chair": "అధ్యక్షత", "card.members": "జాబితాలో సభ్యులు", "card.phone": "కలెక్టరేట్ ఫోన్", "card.email": "ప్రభుత్వ ఇమెయిల్", "card.checked": "సంప్రదింపు తనిఖీ", "card.notcalled": "— ప్రచురితం, ఫోన్ చేసి పరీక్షించినది కాదు", "call.none": "ఇంకా కాల్ చేయలేదు", "call.wrong": "కనెక్షన్ కాలేదు, లేదా ఇది తమ విభాగం కాదని కార్యాలయం చెప్పింది", "call.unconfirmed": "కార్యాలయానికి కమిటీ గురించి తెలియదు", "call.noanswer": "రింగ్ అయింది, ఎవరూ ఎత్తలేదు", "call.answered": "కమిటీ ఉన్నట్టు కార్యాలయం నిర్ధారించింది", "pill.office": "{t}లో {n} జిల్లాల్లో కమిటీ కార్యాలయం ఉంది", "pill.tenure": "{t}లో {n} జిల్లాలు మూడేళ్ల క్రితం ఏర్పాటయ్యాయి", "pill.tenure.title": "సెక్షన్ 7(2) ప్రకారం స్థానిక కమిటీ కాలం మూడేళ్లు. 14 నవంబర్ 2026 నాటికి లెక్కించబడింది; తిరిగి ఏర్పాటు ఎక్కడా ప్రచురించబడలేదు.", "pill.short": "{n} జిల్లాల్లో 4 సభ్యులే (చట్టం 5 కోరుతుంది)", "pill.chair": "{n} అధ్యక్షులు ప్రభుత్వ పదవిలో కూడా ఉన్నారు", "pill.districts": "33లో {n} జిల్లాలకు అధికారిక కార్యాలయ సంప్రదింపు ఉంది", "pill.checked": "33 కాల్స్ · 33లో 32 జిల్లాలు · 1 డిసెంబర్ 2026", "pill.count": "{m}లో {n} జిల్లాలు", "dl.all": "33 జిల్లాలన్నీ డౌన్‌లోడ్ చేయండి (CSV)",
+ "dl.log": "సంప్రదింపు నమోదును డౌన్‌లోడ్ చేయండి (CSV)",
+ "dl.hint": "జిల్లాకు ఒక వరుస: కార్యాలయం, ఏర్పాటు తేదీ, ఫైల్ నంబర్, సభ్యులు, మూడు ప్రచురిత పరిశీలనలు, అధికారిక ఫోన్ మరియు ఇమెయిల్.",
+ "log.h": "సంప్రదింపు పరీక్షల నమోదు — ఈ బ్రౌజర్‌లో మాత్రమే",
+ "log.hint": "అధికారిక మార్గాన్ని ప్రయత్నించినప్పుడు ఏమి జరిగిందో నమోదు చేయండి. ఇది ఎక్కడికీ పంపబడదు, వ్యక్తిగత నంబర్ నిల్వ చేయబడదు.",
+ "log.method": "ఎలా ప్రయత్నించారు",
+ "log.date": "తేదీ",
+ "log.outcome": "ఏమి జరిగింది",
+ "log.note": "ఐచ్ఛిక గమనిక — పదవి, వ్యక్తిగత పేరు కాదు",
+ "log.add": "నమోదుకు జోడించండి",
+ "log.none": "ఈ జిల్లాకు ఇంకా సంప్రదింపు పరీక్ష నమోదు కాలేదు.",
+ "log.remove": "తొలగించండి",
+ "log.copy": "పంపడానికి లింక్ కాపీ చేయండి",
+ "log.copied": "లింక్ కాపీ అయింది",
+ "log.empty": "ఇంకా సంప్రదింపు పరీక్షలు నమోదు కాలేదు.",
+ "method.call": "ఫోన్",
+ "method.email": "ఇమెయిల్",
+ "method.visit": "ప్రత్యక్షంగా",
+ "out.answered": "సంప్రదించబడింది — కార్యాలయం కమిటీని నిర్ధారించింది",
+ "out.email reply": "ఇమెయిల్ ద్వారా సమాధానం, నిర్ధారణ",
+ "out.noanswer": "రింగ్ అయింది, సమాధానం లేదు",
+ "out.wrong": "తప్పు నంబర్ లేదా తప్పు కార్యాలయం",
+ "out.bounced": "ఇమెయిల్ తిరిగి వచ్చింది లేదా సమాధానం లేదు",
+ "out.unconfirmed": "కార్యాలయం కమిటీని నిర్ధారించలేకపోయింది",
+ "card.reached": "సంప్రదించబడింది: {d}",
+ "card.attempted": "{d}న ప్రయత్నించారు — సంప్రదింపు కాలేదు",
+ "stat.tested": "33లో {v} సంప్రదించబడ్డాయి · {n} పరీక్షలు నమోదు",
+ "test.summary": "ఈ పేజీని ఎలా పరీక్షించాము — ఇంకా ఏమి చేయలేము",
+ "guide.open": "ఒక పేజీ మార్గదర్శిని తెరవండి (ముద్రించదగినది)", "guide.print": "ఈ పేజీని ముద్రించండి", "guide.close": "మూసివేయండి", "intro": "ఏ జిల్లా గురించైనా అడగండి — ఖమ్మం, హైదరాబాద్, ఆదిలాబాద్ — లేదా స్థానిక కమిటీ అంటే ఏమిటో అడగండి. జిల్లా పేరును ఇంగ్లీషులో లేదా తెలుగులో టైప్ చేయవచ్చు. ఈ పేజీ వెనుక ఉన్న రెండు ప్రభుత్వ జాబితాల నుండి మాత్రమే సమాధానం ఇస్తాను, ధృవీకరించనిది ధృవీకరించలేదని చెబుతాను.", "dnote": "<strong>అంబర్ గీత ఉన్న వరుస — కాలం దాటిన కమిటీ.</strong> <em>గమనికలు</em> కాలమ్, మూడు ప్రచురిత పరిశీలనల్లో జిల్లా ఎన్నింటిలో విఫలమైందో చూపిస్తుంది — మూడేళ్ల కాలం దాటడం, ఐదుగురు కంటే తక్కువ సభ్యులు, ప్రభుత్వ పదవిలో అధ్యక్షత. 3లో 0 అంటే ప్రచురిత రికార్డులో ఇవేవీ కనిపించవు. చివరి రెండు కాలమ్‌లు కమిటీ ఉన్న కార్యాలయానివి, కమిటీ సొంత లైన్ కాదు: శాఖ జాబితా వ్యక్తుల వ్యక్తిగత మొబైల్ నంబర్లను ముద్రిస్తుంది, SHe-Box పోర్టల్ జిల్లాకు ఒకే వ్యక్తిగత Gmail చిరునామా ఇస్తుంది; ఈ పేజీ రెండింటినీ చూపదు. కలెక్టరేట్ ల్యాండ్‌లైన్ మరియు <code>@telangana.gov.in</code> చిరునామా నిజంగా ఉన్న అధికారిక నంబర్లు — 25 నవంబర్ 2026న జిల్లా ప్రభుత్వ పేజీ లేదా తెలంగాణ రాష్ట్ర పోర్టల్ నుండి తీసుకోబడ్డాయి. ఇవి ప్రచురిత నంబర్లు; 1 డిసెంబర్ 2026న ప్రతి జిల్లా మార్గానికి ఒకసారి కాల్ చేయబడింది, ఫలితం ఆ జిల్లా కార్డులో ఉంది; అధ్యక్షత కాలమ్ జాబితా చెప్పేది మాత్రమే నమోదు చేస్తుంది."} };
+I18N.hi = {"top.meta": "तेलंगाना · 33 ज़िले · POSH अधिनियम, 2013", "hero.eyebrow": "धारा 4 — स्थानीय समितियाँ", "hero.h1a": "स्थानीय समिति खोजें", "hero.h1b": "और ट्रैकर", "hero.sub": "तेलंगाना के सभी 33 ज़िले एक ही जगह। अंग्रेज़ी, हिन्दी या तेलुगु में सवाल पूछें, या किसी ज़िले को खोलकर उसकी समिति का दफ़्तर, गठन की तारीख़ और सार्वजनिक रिकॉर्ड में जो नहीं है वह देखें।", "hero.seal": "ज़िले", "hero.searchph": "ज़िले का नाम खोजें, फिर Enter दबाएँ — खम्मम, हैदराबाद…", "chat.h2": "खोज से पूछें", "chat.sub": "दो सरकारी सूचियों पर तय नियम — कोई भाषा मॉडल नहीं, इसलिए कुछ गढ़ा नहीं जाता।", "chat.live": "तैयार", "chat.ph": "जैसे खम्मम, या: स्थानीय समिति क्या है?", "chat.btn": "पूछें", "map.kicker": "नक़्शा", "map.title": "ज़िले के हिसाब से तेलंगाना — कितनी प्रकाशित चिंताएँ", "map.hint": "किसी ज़िले को दबाकर उसका रिकॉर्ड खोलें। सीमाएँ मोटे तौर पर, सार्वजनिक ज़िला सीमा डेटा से बनाई गई हैं।", "map.sub": "हर ज़िले का रंग बताता है कि तीन प्रकाशित जाँचों में से कितनी में वह विफल है: तीन साल से अधिक कार्यकाल, पाँच से कम सदस्य, और सरकारी पद पर बैठा अध्यक्ष।", "map.l0": "3 में से 0 — प्रकाशित रिकॉर्ड में कुछ भी विफल नहीं", "map.l1": "3 में से 1", "map.l2": "3 में से 2", "map.l3": "3 में से 3 — हर जाँच विफल", "map.pick": "नक़्शे पर कोई ज़िला चुनें।", "map.members": "सदस्य", "map.concerns": "चिंताएँ", "dash.kicker": "अनुपालन एक नज़र में", "dash.h2": "सभी 33 ज़िले एक नज़र में", "dash.sub": "दो प्रकाशित रिकॉर्ड 14 नवंबर 2026 तक क्या दिखाते हैं। कॉलम शीर्षक दबाकर क्रम बदलें; पंक्ति दबाकर वह ज़िला खोलें।", "kpi.tenure": "धारा 7(2) के तहत तीन साल का कार्यकाल पार, पुनर्गठन का कोई प्रकाशन नहीं", "kpi.short": "केवल चार सदस्य — धारा 7 के पाँच में से एक कम", "kpi.chair": "अध्यक्ष सेवारत सरकारी अधिकारी है, स्वतंत्र सामाजिक कार्यकर्ता महिला नहीं", "kpi.phone": "समिति अपना कोई टेलीफ़ोन नंबर प्रकाशित नहीं करती — नीचे दिया दफ़्तर का रास्ता ही मौजूद है", "th.district": "ज़िला", "th.constituted": "गठन", "th.years": "कितने साल", "th.members": "सदस्य", "th.chair": "सूची में अध्यक्ष", "th.concerns": "चिंताएँ", "th.phone": "कलेक्ट्रेट फ़ोन (सरकारी)", "th.email": "सरकारी ईमेल (सरकारी)", "th.nophone": "कोई सरकारी नंबर नहीं मिला", "th.noemail": "कोई नहीं मिला", "badge.govt": "सरकारी पद", "badge.nonofficial": "ग़ैर-सरकारी", "badge.officeonly": "केवल दफ़्तर का पता", "badge.short": "कम", "card.shortflag": "सूची में 4 सदस्य — अधिनियम पाँच माँगता है", "card.contactbadge": "सरकारी दफ़्तर संपर्क, 25 नवंबर 2026 को प्रकाशित", "card.concerns": "चिंताएँ:", "card.office": "समिति का दफ़्तर", "card.date": "गठन की तारीख़", "card.file": "फ़ाइल नंबर", "card.chair": "अध्यक्ष", "card.members": "सूची में सदस्य", "card.phone": "कलेक्ट्रेट फ़ोन", "card.email": "सरकारी ईमेल", "card.checked": "संपर्क जाँचा गया", "card.notcalled": "— प्रकाशित, फ़ोन से जाँचा नहीं", "call.none": "अभी कॉल नहीं किया", "call.wrong": "कनेक्शन नहीं हुआ, या दफ़्तर ने कहा यह उनका विभाग नहीं है", "call.unconfirmed": "दफ़्तर को समिति की जानकारी नहीं थी", "call.noanswer": "घंटी बजी, किसी ने नहीं उठाया", "call.answered": "दफ़्तर ने समिति होने की पुष्टि की", "pill.office": "{t} में से {n} ज़िलों में समिति का दफ़्तर है", "pill.tenure": "{t} में से {n} ज़िले तीन साल से पहले गठित", "pill.tenure.title": "धारा 7(2) स्थानीय समिति का कार्यकाल नियुक्ति से तीन साल तक सीमित करती है। 14 नवंबर 2026 के हिसाब से मापा गया; किसी स्रोत में पुनर्गठन दर्ज नहीं है।", "pill.short": "{n} ज़िलों में केवल 4 सदस्य (अधिनियम 5 माँगता है)", "pill.chair": "{n} अध्यक्ष सरकारी पद पर भी हैं", "pill.districts": "33 में से {n} ज़िलों के पास सरकारी दफ़्तर संपर्क", "pill.checked": "33 कॉल · 33 में से 32 ज़िले · 1 दिसंबर 2026", "pill.count": "{m} में से {n} ज़िले", "dl.all": "सभी 33 ज़िले डाउनलोड करें (CSV)",
+ "dl.log": "संपर्क जाँच का लॉग डाउनलोड करें (CSV)",
+ "dl.hint": "हर ज़िले के लिए एक पंक्ति: दफ़्तर, गठन की तारीख़, फ़ाइल नंबर, सदस्य, तीनों प्रकाशित जाँचें, और सरकारी फ़ोन व ईमेल।",
+ "log.h": "संपर्क जाँच लॉग — केवल इसी ब्राउज़र में",
+ "log.hint": "सरकारी रास्ते पर कोशिश करने पर क्या हुआ, यह दर्ज करें। कुछ भी कहीं नहीं भेजा जाता, और कोई निजी नंबर नहीं रखा जाता।",
+ "log.method": "कैसे कोशिश की",
+ "log.date": "तारीख़",
+ "log.outcome": "क्या हुआ",
+ "log.note": "वैकल्पिक टिप्पणी — पद, निजी नाम नहीं",
+ "log.add": "लॉग में जोड़ें",
+ "log.none": "इस ज़िले के लिए अभी कोई संपर्क जाँच दर्ज नहीं है।",
+ "log.remove": "हटाएँ",
+ "log.copy": "भेजने के लिए लिंक कॉपी करें",
+ "log.copied": "लिंक कॉपी हो गया",
+ "log.empty": "अभी कोई संपर्क जाँच दर्ज नहीं है।",
+ "method.call": "फ़ोन",
+ "method.email": "ईमेल",
+ "method.visit": "खुद जाकर",
+ "out.answered": "संपर्क हुआ — दफ़्तर ने समिति की पुष्टि की",
+ "out.email reply": "ईमेल से जवाब और पुष्टि",
+ "out.noanswer": "घंटी बजी, कोई जवाब नहीं",
+ "out.wrong": "ग़लत नंबर या ग़लत दफ़्तर",
+ "out.bounced": "ईमेल लौट आया या जवाब नहीं",
+ "out.unconfirmed": "दफ़्तर समिति की पुष्टि नहीं कर सका",
+ "card.reached": "संपर्क हुआ: {d}",
+ "card.attempted": "{d} को कोशिश — संपर्क नहीं हुआ",
+ "stat.tested": "33 में से {v} तक संपर्क · {n} जाँचें दर्ज",
+ "test.summary": "यह पेज कैसे जाँचा गया — और क्या अभी नहीं जाँचा गया",
+ "guide.open": "एक पेज की मार्गदर्शिका खोलें (प्रिंट करने योग्य)", "guide.print": "यह पेज प्रिंट करें", "guide.close": "बंद करें", "intro": "किसी भी ज़िले के बारे में पूछें — खम्मम, हैदराबाद, आदिलाबाद — या पूछें कि स्थानीय समिति क्या है। ज़िले का नाम अंग्रेज़ी, हिन्दी (हैदराबाद) या तेलुगु (ఖమ్మం) में लिख सकते हैं। मैं केवल इस पेज के पीछे की दो सरकारी सूचियों से जवाब देता हूँ, और जो सत्यापित नहीं है वह साफ़ कहता हूँ।", "dnote": "<strong>अंबर पट्टी उस समिति पर है जिसका कार्यकाल पार हो गया।</strong> <em>चिंताएँ</em> कॉलम बताता है कि ज़िला तीन प्रकाशित जाँचों में से कितनी में विफल है — तीन साल से अधिक कार्यकाल, पाँच से कम सदस्य, और सरकारी पद पर अध्यक्ष — यानी 3 में से 0 का अर्थ है कि प्रकाशित रिकॉर्ड में इनमें से कुछ नहीं दिखता। आख़िरी दो कॉलम वे दफ़्तर हैं जहाँ समिति बैठती है, समिति की अपनी लाइन नहीं: विभाग की सूची व्यक्तियों के निजी मोबाइल नंबर छापती है और SHe-Box पोर्टल हर ज़िले के लिए एक साझा निजी-डोमेन Gmail पता छापता है, और यह पेज दोनों में से कुछ नहीं दिखाता। कलेक्ट्रेट लैंडलाइन और <code>@telangana.gov.in</code> पता वही सरकारी नंबर हैं जो मौजूद हैं — ज़िले के अपने सरकारी पेज या तेलंगाना राज्य पोर्टल से 25 नवंबर 2026 को लिए गए। ये प्रकाशित नंबर हैं, जाँचे गए नहीं, और अध्यक्ष कॉलम केवल वही दर्ज करता है जो सूची कहती है।"};
+var CHIPS = { en: ["Khammam", "What is a Local Committee?", "What if the committee does not respond?", "Which districts are verified?"], te: ["ఖమ్మం", "స్థానిక కమిటీ అంటే ఏమిటి?", "కమిటీ స్పందించకపోతే ఏం చేయాలి?", "ఏ జిల్లాలు ధృవీకరించబడ్డాయి?"], hi: ["खम्मम", "स्थानीय समिति क्या है?", "अगर समिति जवाब न दे तो क्या करें?", "कौन से ज़िले सत्यापित हैं?"] };
+var MAPS = {"vb": [604.0, 633.2], "paths": {"Adilabad": "M253.8 60.8L252.6 63.9L253.6 65.8L257.3 67.4L250.4 71.8L247.0 70.0L244.2 74.4L239.5 74.1L234.8 83.3L233.1 83.5L239.7 86.3L239.7 100.1L239.9 100.2L239.6 100.2L239.0 101.8L238.9 102.6L234.6 105.0L233.5 108.9L231.7 110.1L225.7 100.2L220.0 97.4L220.3 92.7L213.4 94.3L204.6 102.8L200.6 98.7L198.0 98.9L190.8 104.5L189.1 110.0L181.3 108.1L180.1 115.5L171.3 116.0L168.5 115.0L167.5 112.3L160.8 109.8L158.2 103.1L154.7 102.1L153.4 99.2L148.0 95.5L143.2 95.4L142.4 92.8L140.1 91.4L139.5 87.6L141.8 82.2L140.1 79.5L142.9 80.4L145.3 77.0L150.2 77.0L154.0 72.7L156.4 73.9L158.9 72.7L159.7 68.9L157.3 59.4L154.5 57.7L154.6 56.3L157.4 56.9L158.8 55.3L159.1 49.4L156.9 43.5L152.8 40.5L154.8 36.3L160.0 36.5L161.1 34.3L164.6 33.1L164.4 29.6L167.8 22.7L166.9 19.3L163.3 17.4L163.6 13.8L158.3 13.3L156.1 11.0L159.3 2.1L162.8 2.0L161.9 5.1L163.5 6.8L170.2 7.3L170.9 12.6L173.0 14.4L177.7 17.4L183.6 17.0L186.2 20.8L188.7 20.1L189.9 16.8L195.3 16.0L216.0 21.1L219.8 24.9L222.9 22.3L225.3 23.9L229.1 23.0L232.0 26.4L237.7 25.6L240.5 36.7L239.4 41.5L244.4 42.1L247.0 39.8L254.6 41.9L254.6 50.5L257.1 53.3L251.9 56.4L251.7 58.3L251.6 58.3L251.7 58.4Z", "Hyderabad": "M184.1 380.1L185.5 381.3L188.4 379.4L187.7 377.1L191.0 377.2L190.3 383.7L194.9 384.2L191.5 386.5L192.7 389.2L191.0 389.6L191.7 394.0L191.8 394.0L192.0 394.3L193.6 394.3L192.4 398.3L188.5 397.8L188.7 402.5L184.3 402.7L182.4 405.0L181.0 402.9L180.6 401.7L176.4 399.1L177.0 397.5L179.2 397.8L176.9 396.1L177.1 394.2L168.5 393.4L172.2 392.1L171.9 389.7L173.6 388.8L172.2 386.4L174.4 384.6L174.0 384.0L174.4 383.5L176.1 382.8L180.9 383.1L184.1 377.6L184.3 377.5Z", "Jagtial": "M270.8 135.5L273.7 139.5L277.7 152.4L287.9 163.4L296.0 165.1L300.9 169.6L302.0 170.1L302.4 170.4L303.2 170.6L305.4 171.4L304.6 173.8L302.6 174.6L300.9 176.6L300.8 177.2L294.9 181.8L285.0 180.8L283.2 185.5L280.2 188.0L277.6 187.8L279.5 191.9L276.2 197.2L270.6 196.6L269.9 194.7L268.4 197.6L266.4 197.9L263.7 196.5L262.0 193.2L260.9 193.4L259.2 194.5L256.3 203.4L259.5 208.5L258.6 209.7L255.3 208.5L254.8 208.4L252.1 207.3L250.6 210.0L248.5 209.2L246.8 212.6L245.4 205.3L239.2 206.6L230.5 201.6L225.9 201.9L225.0 200.1L217.8 198.5L212.6 201.2L207.0 192.9L208.2 186.3L204.5 184.8L199.7 185.9L198.1 183.5L195.4 182.8L197.0 177.2L195.1 171.9L193.8 171.6L194.0 164.7L193.0 161.0L189.7 159.7L191.7 152.4L193.1 151.5L192.8 151.2L194.5 151.5L196.0 146.6L200.7 142.3L203.3 145.3L207.7 146.5L214.9 139.0L216.2 138.2L226.2 141.4L228.6 137.3L234.8 135.5L238.3 132.3L248.5 138.4L253.4 131.9L264.4 131.5Z", "Jangaon": "M299.8 299.9L300.9 300.7L300.4 304.7L308.7 306.0L311.4 309.5L318.2 312.7L319.0 311.6L322.8 313.5L326.2 311.1L327.0 316.0L328.5 316.7L331.3 314.7L331.8 314.0L335.0 318.3L333.2 325.0L336.6 325.3L336.6 332.2L335.3 336.2L333.1 335.3L331.7 336.7L335.1 339.9L331.7 342.9L333.1 344.3L331.8 347.6L333.0 349.4L337.8 349.7L338.1 354.0L340.5 353.3L343.9 356.3L345.2 355.8L342.5 359.5L340.0 359.0L336.1 361.1L336.9 365.3L339.4 365.8L339.5 370.0L340.3 370.9L337.7 375.4L330.5 372.3L324.3 372.0L321.7 374.8L317.4 372.7L314.4 374.4L314.9 376.7L315.4 377.2L313.8 377.2L309.3 382.1L303.0 379.3L304.2 376.6L301.4 374.9L298.6 378.9L298.4 378.7L294.8 375.0L296.7 374.3L295.2 370.2L290.1 371.3L288.1 369.9L288.3 368.2L286.4 368.0L285.7 362.9L283.3 361.1L284.2 355.7L280.9 352.5L280.2 348.0L275.7 347.1L271.2 340.7L267.9 339.6L266.6 342.2L264.8 341.7L260.5 335.8L261.3 332.8L259.7 329.2L253.5 330.1L247.5 326.3L246.3 327.5L241.5 326.7L241.6 324.4L244.8 321.8L249.7 322.6L249.5 318.2L250.5 316.7L251.5 316.4L255.0 317.3L260.9 321.3L264.1 316.5L266.8 317.1L267.5 318.8L270.6 316.9L274.6 317.0L279.4 312.5L276.1 310.6L280.4 305.6L282.2 302.6L281.5 300.8L283.6 298.6L291.0 297.8L294.7 298.7Z", "Mulugu": "M384.8 276.9L387.2 274.2L385.1 273.0L383.9 268.7L387.8 266.1L385.1 264.3L386.4 257.3L391.7 253.4L390.6 251.2L392.3 248.5L399.8 248.3L401.2 245.0L393.2 240.1L392.0 235.8L396.6 234.7L406.5 237.8L414.2 235.0L418.8 237.5L424.5 236.8L433.3 243.5L439.8 237.3L442.1 211.6L447.3 206.4L459.8 205.6L462.8 203.0L465.0 205.5L474.7 200.1L479.5 199.9L483.6 201.9L486.5 206.6L501.6 216.8L501.5 219.5L504.2 224.0L511.6 229.6L510.2 232.0L513.5 234.2L515.9 233.7L513.6 237.0L517.9 249.8L524.6 257.3L516.2 263.1L516.2 270.1L519.0 270.9L519.0 271.2L518.8 271.2L518.8 286.0L512.9 277.9L510.6 277.8L508.2 274.6L510.2 273.0L508.1 271.8L505.1 277.2L500.8 275.4L499.5 277.4L502.4 278.1L501.2 280.5L498.5 279.1L496.4 284.6L494.1 287.0L491.8 288.9L490.8 288.7L487.6 279.5L479.4 286.0L476.3 283.4L475.0 288.1L473.3 287.0L471.3 288.1L465.5 284.8L458.9 291.7L458.1 295.2L454.4 298.0L453.5 301.2L451.2 302.9L448.4 302.6L447.7 306.1L447.6 305.5L443.2 298.6L439.6 298.2L440.3 296.4L438.7 293.7L440.3 290.3L429.9 284.5L429.3 282.7L419.6 286.5L412.2 279.5L410.4 279.6L406.8 280.8L404.9 280.1L401.8 283.6L398.6 284.5L391.0 284.1L391.4 282.3L380.7 283.2L381.5 279.9L384.4 276.8Z", "Jogulamba Gadwal": "M81.2 558.6L101.4 573.1L104.2 576.1L106.5 587.6L118.5 596.7L124.4 603.7L134.2 606.5L135.7 610.3L137.4 613.5L146.7 614.6L151.1 609.8L151.2 615.9L141.3 619.9L140.6 621.1L142.1 622.5L140.0 627.8L134.1 628.4L133.9 631.2L126.5 630.5L124.7 627.3L121.1 625.2L120.8 620.7L118.9 620.2L115.5 627.3L110.6 623.9L104.9 623.9L97.8 620.4L93.4 623.9L85.4 625.3L73.7 622.0L69.1 623.9L64.2 623.6L57.2 618.6L54.5 619.5L42.7 617.2L42.9 604.7L39.9 600.2L41.8 593.7L39.8 592.6L41.0 589.6L42.7 589.3L39.3 587.5L38.8 580.8L41.0 571.7L43.1 570.8L39.7 570.6L39.3 566.6L41.5 563.4L44.0 563.1L46.2 564.8L47.4 561.0L50.1 559.4L55.1 560.7L53.8 554.4L61.7 550.0L61.9 549.9L66.5 550.2L67.4 551.2Z", "Kamareddy": "M79.2 216.3L78.5 219.9L81.7 219.4L83.3 220.7L94.4 219.0L98.0 221.4L105.1 221.6L110.5 224.8L111.5 226.5L110.5 228.5L117.5 230.1L119.8 225.7L120.0 217.5L124.5 219.0L125.4 218.0L129.4 219.6L129.8 221.5L137.7 223.7L142.4 218.9L150.9 222.3L152.4 227.6L159.4 227.3L162.6 225.4L170.4 227.4L172.8 223.0L176.6 224.1L179.6 222.8L183.1 228.6L186.5 229.9L192.1 225.6L194.0 226.5L195.6 230.9L193.8 233.7L197.2 237.1L192.3 237.6L192.6 241.8L194.9 245.5L193.1 248.4L193.7 251.1L190.8 254.4L195.5 257.6L197.6 263.0L196.7 265.4L197.8 269.6L192.2 268.9L191.5 269.1L190.0 271.7L188.0 270.3L185.3 274.5L186.4 276.9L184.7 278.0L181.5 278.8L179.1 277.3L179.7 275.0L177.8 272.3L174.7 277.2L170.7 278.3L169.2 275.1L167.6 274.7L166.8 270.9L160.2 266.2L160.3 269.8L155.0 275.3L151.9 275.9L147.6 270.3L146.0 270.3L146.1 266.4L144.6 263.9L140.8 265.9L139.0 271.6L140.6 282.4L136.9 284.1L135.2 286.8L131.4 286.2L129.9 283.0L128.0 286.8L125.1 286.2L124.7 288.2L120.7 285.1L120.9 286.9L119.3 287.5L118.5 284.5L116.0 283.5L116.3 285.7L114.9 283.9L114.3 284.8L113.5 280.9L110.6 279.7L104.7 281.2L103.9 282.2L99.3 283.2L100.4 281.1L103.5 281.3L103.9 279.5L100.9 278.2L103.0 277.6L102.3 276.3L104.8 274.4L103.7 273.4L101.7 275.6L99.9 275.1L98.7 273.2L100.1 267.7L94.9 268.2L92.8 265.4L88.8 267.5L84.3 265.8L80.4 268.4L78.7 265.8L76.3 265.8L76.6 262.8L74.3 261.4L73.5 257.5L68.3 257.3L65.0 253.6L61.6 253.3L55.6 254.8L56.3 254.0L51.5 252.1L49.9 253.4L48.3 252.4L51.1 248.3L44.6 244.6L43.7 242.3L44.5 239.9L48.4 237.4L49.1 232.7L44.9 231.2L44.8 229.2L50.2 229.9L53.3 228.5L53.1 227.0L48.3 226.4L47.9 225.1L51.5 224.9L52.0 222.3L55.9 223.8L56.2 220.8L53.4 219.7L55.5 216.8L54.1 216.2L54.9 212.7L57.3 213.4L59.8 212.0L60.5 213.5L61.9 211.8L63.5 215.5L70.4 211.8L75.8 211.5Z", "Karimnagar": "M254.8 208.4L255.3 208.5L258.6 209.7L259.5 208.5L256.3 203.4L259.2 194.5L260.9 193.4L262.0 193.2L263.7 196.5L266.4 197.9L268.4 197.6L269.9 194.7L270.6 196.6L276.2 197.2L277.3 195.5L277.8 199.7L277.4 201.4L282.8 200.5L286.9 196.5L288.3 203.2L291.1 205.6L291.3 208.3L294.8 209.9L292.7 214.9L292.8 221.5L295.9 228.3L302.5 223.3L306.1 223.3L315.9 230.2L332.4 237.8L341.4 234.5L342.7 233.3L344.4 232.0L346.4 233.6L346.2 243.6L345.8 249.7L343.3 251.1L343.8 256.8L342.4 256.2L342.1 256.7L341.9 259.2L339.6 261.1L339.2 261.0L330.7 261.9L328.9 272.0L326.8 272.8L319.7 271.8L319.4 274.6L316.8 273.2L314.8 275.8L309.2 274.5L305.4 277.3L303.8 274.1L297.9 273.6L297.0 269.0L292.1 270.4L292.3 272.5L288.7 271.1L285.0 273.1L282.5 271.0L281.3 265.6L277.0 263.2L277.0 260.8L279.2 259.9L278.8 258.0L280.7 255.5L278.0 252.6L271.7 253.4L270.0 252.1L271.7 248.6L269.9 244.6L266.6 244.3L263.9 248.5L262.8 244.1L264.7 240.9L261.9 237.7L263.8 235.7L260.6 235.7L257.3 231.4L257.9 229.2L259.9 229.3L259.2 226.1L253.4 228.9L249.7 224.0L254.3 218.3L255.3 214.7L253.6 211.9Z", "Khammam": "M455.5 365.1L462.1 364.1L460.3 369.7L458.4 369.1L457.9 371.1L458.9 376.8L460.9 376.7L461.0 374.4L466.3 370.2L471.3 374.9L463.2 387.4L467.6 386.7L473.5 388.3L478.0 392.3L476.4 394.5L481.6 395.1L486.5 392.4L487.3 396.0L489.6 394.9L489.7 399.0L493.5 396.6L495.0 392.7L497.0 392.7L498.9 394.3L497.5 396.7L498.3 398.8L500.3 399.4L501.1 395.7L502.9 396.1L502.8 398.2L507.8 399.6L508.3 405.9L509.7 407.1L514.1 404.6L517.9 406.7L519.7 403.2L521.9 404.1L522.4 399.6L527.3 399.7L530.1 395.6L534.2 395.4L536.7 410.8L535.0 415.3L542.9 417.7L543.7 427.3L537.1 426.8L535.4 432.7L536.7 435.4L535.4 439.3L536.8 440.8L532.1 445.5L516.5 439.4L510.7 438.7L506.9 441.4L504.0 441.1L504.5 437.9L506.4 436.0L502.2 433.8L502.7 432.6L498.8 431.8L493.1 428.1L490.7 431.1L483.5 432.9L482.2 441.1L480.1 443.8L477.2 443.9L476.3 447.1L472.4 445.9L469.2 440.3L469.5 437.4L464.9 440.7L467.8 449.2L464.9 450.2L461.3 455.3L474.0 458.6L480.4 462.9L481.3 458.4L485.3 459.7L486.5 457.6L496.4 464.2L494.2 466.5L495.5 469.5L491.5 471.8L490.6 477.4L498.0 483.5L495.6 483.7L491.7 487.4L476.2 483.2L476.1 479.4L470.9 476.6L470.8 474.9L464.4 472.4L463.5 474.5L467.9 475.1L467.3 477.6L463.8 479.8L462.9 474.4L458.0 473.3L458.5 471.0L455.2 470.2L455.5 466.1L453.7 464.5L454.5 459.6L452.8 458.8L453.0 455.7L450.6 454.6L451.1 452.2L449.5 450.5L446.9 452.1L441.2 449.3L439.0 450.1L436.9 444.9L435.5 448.6L430.5 450.6L428.6 453.1L421.9 453.1L421.4 456.6L416.1 456.1L417.1 450.2L413.4 447.9L413.8 443.8L407.5 440.0L400.1 430.9L396.0 431.7L395.1 428.7L390.5 424.9L389.9 421.8L391.3 419.4L393.5 419.0L393.4 412.5L384.5 408.6L383.1 410.0L378.8 403.5L379.2 401.5L383.2 399.8L389.7 400.7L390.2 397.1L392.6 396.7L393.8 393.7L397.8 395.2L398.7 390.7L403.5 389.0L406.7 390.0L406.8 395.5L415.7 398.2L418.9 397.5L420.6 395.0L423.9 396.3L425.7 392.6L429.1 390.9L431.6 393.5L432.9 384.0L437.8 383.5L436.7 378.2L437.4 376.5L437.9 378.5L439.8 378.3L441.4 373.8L441.5 369.8L437.6 365.6L441.8 366.4L442.3 364.3L449.2 367.9L450.9 365.9L449.5 364.8L450.3 363.4Z", "Kumram Bheem Asifabad": "M239.9 100.2L239.7 100.1L239.7 86.3L233.1 83.5L234.8 83.3L239.5 74.1L244.2 74.4L247.0 70.0L250.4 71.8L257.3 67.4L253.6 65.8L252.6 63.9L253.8 60.8L251.6 58.3L257.3 58.4L258.4 56.6L260.8 59.8L267.9 58.5L275.2 60.9L289.1 72.3L294.0 70.7L291.0 66.9L296.4 60.5L295.9 57.2L298.3 51.6L296.1 49.6L297.3 48.0L301.2 50.7L306.1 51.1L307.2 55.7L307.9 54.1L314.8 54.2L320.6 60.5L322.8 61.4L324.7 60.2L330.3 65.9L337.3 62.9L337.3 59.3L340.1 57.6L342.3 62.2L348.4 64.9L351.3 56.8L353.5 54.5L365.2 52.9L370.2 49.2L375.8 50.8L381.0 54.5L382.8 59.3L388.1 64.3L395.4 66.6L399.9 70.6L400.2 73.7L404.2 79.6L405.0 83.2L401.9 91.5L403.0 96.2L398.6 102.4L396.9 108.3L399.9 117.3L397.8 119.1L396.8 117.6L386.6 116.4L378.5 119.7L376.2 118.1L376.7 114.7L374.5 113.8L372.1 115.1L368.9 114.4L365.3 111.1L360.4 112.4L360.8 108.3L358.4 109.5L357.3 106.0L358.3 103.0L352.6 103.7L351.3 100.5L343.1 103.2L341.8 102.4L343.7 99.5L337.0 99.1L336.9 98.1L335.2 101.7L339.1 103.4L338.0 104.3L341.6 111.9L331.7 112.0L330.2 114.2L331.3 114.8L329.0 116.6L321.0 112.1L311.1 109.0L310.9 110.6L312.6 110.6L312.2 115.8L307.7 117.9L309.0 120.7L307.5 128.9L301.8 125.1L300.3 137.9L297.0 138.5L294.3 138.0L289.8 130.4L283.2 128.8L276.5 116.9L271.4 114.2L269.6 110.9L260.9 109.1L259.9 107.0L256.9 107.3L254.4 104.8L252.5 104.2L245.5 98.4L244.3 101.0Z", "Mahabubabad": "M340.3 370.9L339.5 370.0L339.4 365.8L336.9 365.3L336.1 361.1L340.0 359.0L342.5 359.5L345.9 354.7L351.2 353.5L351.6 355.7L357.1 354.8L358.2 351.5L361.4 350.7L362.6 345.7L366.0 346.2L367.1 343.5L373.9 345.7L377.3 342.3L382.2 344.4L381.8 341.6L388.0 340.7L388.7 337.1L392.3 339.0L393.8 334.2L390.9 331.4L389.7 327.0L394.8 326.1L395.6 328.4L399.0 322.0L400.2 322.8L401.0 318.9L404.3 318.8L407.1 314.4L407.1 310.2L404.6 304.7L405.9 304.5L407.1 297.3L404.9 294.3L405.2 288.0L406.8 280.8L410.4 279.6L412.2 279.5L419.6 286.5L429.3 282.7L429.9 284.5L440.3 290.3L438.7 293.7L440.3 296.4L439.6 298.2L443.2 298.6L447.6 305.5L447.7 306.1L447.2 308.4L448.6 315.7L444.3 324.5L446.1 335.9L444.5 337.8L442.7 350.6L440.4 349.7L438.4 350.9L438.8 357.0L440.8 358.1L437.6 365.6L441.5 369.8L441.4 373.8L439.8 378.3L437.9 378.5L437.4 376.5L436.7 378.2L437.8 383.5L432.9 384.0L431.6 393.5L429.1 390.9L425.7 392.6L423.9 396.3L420.6 395.0L418.9 397.5L415.7 398.2L406.8 395.5L406.7 390.0L403.5 389.0L398.7 390.7L397.8 395.2L393.8 393.7L392.6 396.7L390.2 397.1L389.7 400.7L383.2 399.8L379.2 401.5L379.2 401.7L379.1 401.5L377.6 401.4L378.0 397.0L375.3 394.7L378.1 390.9L373.0 388.8L371.5 383.8L369.0 385.2L367.6 384.9L363.9 381.3L357.5 379.0L357.4 375.5L355.0 376.7L352.3 374.5L349.7 374.7L347.8 370.1L348.4 374.7L344.2 374.9L340.6 370.4Z", "Mahabubnagar": "M77.7 543.7L75.9 534.0L80.2 531.2L77.4 518.5L81.7 518.7L83.0 517.3L82.1 510.9L84.7 510.8L84.5 508.7L81.0 504.9L79.7 499.8L77.4 499.0L78.0 494.3L76.8 491.9L74.1 490.0L67.2 489.2L66.4 486.1L67.2 483.3L71.4 485.1L71.8 483.6L76.3 483.6L74.5 480.8L76.6 478.3L74.2 474.7L76.9 465.4L76.1 461.2L74.6 460.3L77.6 458.9L79.0 451.3L88.6 453.7L91.3 452.9L90.4 455.9L91.9 459.2L94.2 459.2L95.4 456.6L97.2 458.0L95.1 462.9L101.7 463.8L103.9 458.9L107.3 459.4L110.0 456.1L112.2 457.6L113.7 456.9L114.2 454.8L115.8 455.0L115.7 451.5L118.0 450.1L124.3 450.8L127.7 454.3L131.8 454.3L136.2 449.7L139.8 450.4L141.5 453.5L140.8 455.8L146.5 461.1L148.5 460.9L149.5 457.3L153.8 457.1L154.7 463.5L158.5 464.2L158.2 470.3L160.7 471.0L162.5 474.6L161.7 478.7L163.2 482.9L165.5 485.7L165.1 486.7L168.6 490.1L165.7 496.6L165.6 500.7L158.0 499.5L148.8 491.5L147.1 491.6L143.3 497.8L141.0 497.4L141.1 493.2L138.1 493.5L134.8 501.9L136.4 506.0L133.3 509.4L132.0 514.5L125.5 512.0L123.2 509.8L120.3 510.2L115.1 512.0L114.3 514.2L112.6 514.5L114.8 518.3L113.9 520.4L117.1 524.2L113.9 524.0L111.6 528.4L105.6 528.7L101.9 537.7L99.0 536.3L94.2 537.0L94.8 540.1L88.3 543.1L83.9 540.8L78.1 541.0L79.2 545.2L77.4 546.1Z", "Mancherial": "M305.4 171.4L303.2 170.6L302.4 170.4L302.0 170.1L300.9 169.6L296.0 165.1L287.9 163.4L277.7 152.4L273.7 139.5L270.8 135.5L264.4 131.5L253.4 131.9L250.9 124.8L248.4 125.2L249.5 126.7L246.8 128.7L243.5 125.6L244.7 122.8L243.1 118.4L249.5 114.8L249.0 112.0L254.2 104.7L256.9 107.3L259.9 107.0L260.9 109.1L269.6 110.9L271.4 114.2L276.5 116.9L283.2 128.8L289.8 130.4L294.3 138.0L297.0 138.5L300.3 137.9L301.8 125.1L307.5 128.9L309.0 120.7L307.7 117.9L312.2 115.8L312.6 110.6L310.9 110.6L311.1 109.0L321.0 112.1L329.0 116.6L331.3 114.8L330.2 114.2L331.7 112.0L341.6 111.9L338.0 104.3L339.1 103.4L335.2 101.7L336.9 98.1L337.0 99.1L343.7 99.5L341.8 102.4L343.1 103.2L351.3 100.5L352.6 103.7L358.3 103.0L357.3 106.0L358.4 109.5L360.8 108.3L360.4 112.4L365.3 111.1L368.9 114.4L372.1 115.1L374.5 113.8L376.7 114.7L376.2 118.1L378.5 119.7L386.6 116.4L396.8 117.6L397.8 119.1L389.4 124.0L387.2 128.3L389.1 136.8L396.6 135.4L398.9 136.8L402.3 164.0L395.3 170.0L391.4 169.9L388.4 168.4L386.2 163.9L385.3 163.5L383.8 163.6L383.4 164.1L382.3 169.6L385.5 174.9L381.2 180.5L382.2 185.7L379.6 188.6L380.0 188.9L379.0 189.2L378.2 190.0L360.9 193.6L354.0 184.8L339.3 176.1L334.6 175.5L331.7 171.3L324.3 166.6L321.1 165.7L317.6 165.6L316.5 165.9L311.6 171.4L309.6 171.2Z", "Medak": "M99.3 283.2L103.9 282.2L104.7 281.2L110.6 279.7L113.5 280.9L114.3 284.8L114.9 283.9L116.3 285.7L116.0 283.5L118.5 284.5L119.3 287.5L120.9 286.9L120.7 285.1L124.7 288.2L125.1 286.2L128.0 286.8L129.9 283.0L131.4 286.2L135.2 286.8L136.9 284.1L140.6 282.4L139.0 271.6L140.8 265.9L144.6 263.9L146.1 266.4L146.0 270.3L147.6 270.3L151.9 275.9L155.0 275.3L160.3 269.8L160.2 266.2L166.8 270.9L167.6 274.7L169.2 275.1L170.7 278.3L174.7 277.2L177.8 272.3L179.7 275.0L179.1 277.3L181.5 278.8L184.7 278.0L186.4 276.9L185.3 274.5L188.0 270.3L190.0 271.7L191.5 269.1L192.2 268.9L197.8 269.6L197.7 269.1L197.8 268.9L198.4 269.5L199.6 272.2L197.4 272.4L194.3 279.3L199.3 280.9L197.9 287.2L200.8 288.8L199.7 292.4L196.4 290.3L192.3 305.0L193.8 306.5L192.0 309.0L194.4 310.5L191.2 313.3L196.6 317.4L193.4 318.9L193.6 322.5L190.6 327.2L189.3 335.1L191.6 335.8L191.4 339.3L188.5 340.7L187.5 345.9L186.8 344.5L183.5 345.2L180.3 342.5L180.0 343.0L180.3 342.0L178.9 339.5L175.4 338.6L171.3 343.7L170.6 343.4L168.0 339.8L167.2 337.6L160.9 337.0L161.2 346.7L148.3 345.0L149.2 342.9L147.5 341.4L148.8 338.2L143.8 338.1L144.2 333.6L143.1 333.8L142.9 332.4L144.2 327.8L139.7 330.0L138.2 328.6L138.6 326.1L141.8 323.5L136.1 327.3L136.0 322.7L131.1 327.7L130.0 327.0L128.9 325.9L128.1 319.0L125.0 317.6L125.8 312.0L124.2 309.4L121.0 310.7L121.2 313.9L119.3 316.1L116.6 314.5L110.4 315.6L110.4 314.3L104.9 314.4L104.2 312.8L105.5 309.9L103.8 307.9L101.7 309.1L96.8 307.5L96.6 305.4L93.7 307.5L91.5 312.5L88.1 312.3L88.0 308.6L84.1 309.0L86.2 303.7L88.1 303.8L88.6 299.4L94.5 293.9L92.4 286.1L97.8 286.5Z", "Medchal-Malkajgiri": "M191.8 394.0L191.7 394.0L191.0 389.6L192.7 389.2L191.5 386.5L194.9 384.2L190.3 383.7L191.0 377.2L187.7 377.1L188.4 379.4L185.5 381.3L184.1 380.1L184.3 377.5L184.1 377.6L180.9 383.1L176.1 382.8L174.4 383.5L174.0 384.0L169.0 377.9L170.3 373.2L168.8 371.6L165.3 371.1L165.3 370.8L167.3 366.9L166.4 365.0L169.6 364.8L171.5 359.3L168.8 356.8L171.6 355.8L170.2 352.6L172.3 347.4L176.1 348.0L179.7 344.0L180.0 343.0L180.3 342.5L183.5 345.2L186.8 344.5L187.5 345.9L188.9 346.2L190.5 343.4L196.7 346.2L201.3 344.2L204.8 348.0L207.3 348.5L212.5 344.0L219.7 347.7L220.5 348.6L218.7 352.9L214.9 355.7L217.3 357.3L215.0 359.9L215.8 361.5L213.6 362.8L217.8 365.6L216.3 366.6L218.8 371.3L218.4 378.2L219.5 379.4L224.6 379.0L225.9 380.6L224.5 384.1L225.8 385.8L225.1 389.2L222.8 390.6L222.5 392.1L215.2 389.2L211.5 393.3L199.3 391.5L198.3 393.4L199.6 395.5L196.0 396.0L195.0 394.2Z", "Nagarkurnool": "M165.5 485.7L166.4 483.1L171.4 485.0L172.7 482.7L174.9 482.8L178.0 485.9L182.5 486.5L185.1 479.3L193.2 479.2L204.7 483.4L204.7 485.0L207.2 486.2L212.1 482.0L212.1 477.5L212.9 478.2L214.5 484.3L210.1 487.6L216.5 487.8L216.5 488.7L221.2 489.5L222.7 489.1L225.0 490.0L225.4 491.6L225.2 497.0L223.0 496.9L218.5 501.3L219.0 505.6L212.2 505.4L214.1 509.7L216.8 510.5L219.4 516.2L211.5 521.6L213.0 524.3L220.6 522.7L226.6 523.6L231.8 526.6L239.9 520.9L242.0 522.1L247.8 520.9L252.2 527.2L267.9 535.2L274.6 540.9L283.4 544.3L283.7 546.9L286.4 549.2L292.1 551.0L295.5 554.1L293.3 570.2L284.4 573.7L278.7 570.2L276.0 571.6L262.5 568.9L259.0 573.4L255.3 573.7L247.1 577.7L250.0 585.0L249.4 590.2L244.8 592.9L242.4 583.8L236.8 583.6L237.2 595.1L230.4 602.3L223.0 604.6L214.3 600.5L209.7 593.8L205.4 592.4L202.6 593.0L195.3 599.4L184.0 595.4L174.1 594.4L167.9 598.7L162.2 600.3L160.7 603.9L153.0 601.8L151.9 604.6L147.9 605.8L145.5 604.3L146.2 601.4L142.1 599.5L144.0 597.6L140.1 595.5L140.4 592.9L142.5 593.6L145.9 591.3L144.5 589.4L147.6 579.0L145.0 578.2L145.2 574.9L143.1 573.8L143.4 565.9L138.4 564.7L138.1 560.3L142.1 556.3L145.6 556.3L146.7 559.1L151.6 561.5L153.0 554.6L157.3 555.6L160.4 547.4L150.5 541.8L143.8 542.8L143.7 537.0L136.0 535.6L128.9 530.8L132.2 520.7L131.3 517.6L133.3 509.4L136.4 506.0L134.8 501.9L138.1 493.5L141.1 493.2L141.0 497.4L143.3 497.8L147.1 491.6L148.8 491.5L158.0 499.5L165.6 500.7L165.7 496.6L168.6 490.1L165.1 486.7Z", "Nalgonda": "M316.0 398.6L326.9 398.2L330.8 400.6L334.1 411.2L333.6 415.6L337.4 415.7L338.3 423.0L348.1 438.8L351.5 454.1L351.7 463.5L359.2 476.1L359.2 492.8L363.9 495.1L354.4 504.0L349.1 502.1L340.7 508.4L335.1 507.8L332.1 509.8L327.3 510.1L322.6 516.4L311.1 516.1L303.8 519.3L298.8 518.6L297.0 523.9L294.5 525.1L292.9 528.9L292.8 531.9L295.3 535.1L292.2 536.9L292.1 551.0L286.4 549.2L283.7 546.9L283.4 544.3L274.6 540.9L267.9 535.2L252.2 527.2L247.8 520.9L242.0 522.1L239.9 520.9L231.8 526.6L226.6 523.6L220.6 522.7L213.0 524.3L211.5 521.6L219.4 516.2L216.8 510.5L214.1 509.7L212.2 505.4L219.0 505.6L218.5 501.3L223.0 496.9L225.2 497.0L225.4 491.6L225.0 490.2L228.9 490.8L232.0 478.5L228.2 475.8L228.9 472.0L227.6 469.8L224.4 474.1L221.5 472.6L221.3 467.9L223.7 464.8L216.4 461.6L217.3 457.1L225.3 456.4L224.9 454.1L230.1 455.3L231.6 451.7L234.1 451.6L235.4 448.7L228.3 446.8L229.2 445.4L234.9 447.0L236.7 446.0L237.8 440.3L245.1 444.8L245.6 443.7L246.7 439.5L248.6 437.7L250.6 439.1L253.9 431.3L257.2 431.8L260.0 427.7L254.8 421.0L257.2 418.5L259.1 413.0L258.4 408.5L276.3 414.2L278.3 408.8L283.9 408.3L284.1 411.6L287.2 412.8L288.1 409.5L291.2 411.2L293.3 403.3L297.5 403.0L297.9 396.3L299.3 396.1L309.9 396.2Z", "Nirmal": "M142.9 94.6L143.2 95.4L148.0 95.5L153.4 99.2L154.7 102.1L158.2 103.1L160.8 109.8L167.5 112.3L168.5 115.0L171.3 116.0L180.1 115.5L181.3 108.1L189.1 110.0L190.8 104.5L198.0 98.9L200.6 98.7L204.6 102.8L213.4 94.3L220.3 92.7L220.0 97.4L225.7 100.2L231.7 110.1L233.5 108.9L234.6 105.0L238.9 102.6L239.0 101.8L239.6 100.2L239.9 100.2L244.3 101.0L245.5 98.4L252.5 104.2L254.2 104.7L249.0 112.0L249.5 114.8L243.1 118.4L244.7 122.8L243.5 125.6L246.8 128.7L249.5 126.7L248.4 125.2L250.9 124.8L253.4 131.9L248.5 138.4L238.3 132.3L234.8 135.5L228.6 137.3L226.2 141.4L216.2 138.2L214.9 139.0L207.7 146.5L203.3 145.3L200.7 142.3L196.0 146.6L194.5 151.5L192.8 151.2L188.9 147.4L181.3 150.0L176.8 146.7L174.5 142.5L168.7 143.7L160.3 150.6L156.1 152.0L154.9 150.4L155.3 144.8L149.7 140.6L138.8 143.5L136.2 148.1L130.9 149.1L127.4 152.3L121.9 152.4L119.8 162.0L115.7 161.0L110.0 162.8L109.6 163.1L106.7 167.3L104.7 167.0L103.9 164.9L100.0 163.7L100.1 161.4L98.3 161.4L97.4 157.9L91.2 157.2L93.4 151.0L87.7 151.5L88.1 146.4L80.7 146.4L81.2 143.0L79.2 138.0L79.7 133.4L84.9 135.2L84.4 131.9L86.3 126.9L89.5 129.8L92.3 129.5L91.9 125.2L89.9 122.4L93.7 115.3L91.9 113.9L95.3 103.8L100.0 103.5L100.6 101.7L100.0 100.2L94.5 99.3L94.2 96.2L98.7 93.7L101.3 94.3L106.0 90.3L116.2 97.6L116.4 100.0L120.5 101.4L119.5 104.5L122.4 106.6L125.8 103.8L127.3 106.2L131.4 104.8L135.5 107.7L140.0 106.4L140.2 100.2L142.6 94.2Z", "Nizamabad": "M192.8 151.2L193.1 151.5L191.7 152.4L189.7 159.7L193.0 161.0L194.0 164.7L193.8 171.6L195.1 171.9L197.0 177.2L195.4 182.8L198.1 183.5L199.7 185.9L204.5 184.8L208.2 186.3L207.0 192.9L212.6 201.2L210.3 205.4L204.4 206.4L202.4 208.8L202.0 212.5L196.5 212.2L197.9 213.5L195.5 215.5L195.3 219.6L192.4 224.7L192.1 225.6L186.5 229.9L183.1 228.6L179.6 222.8L176.6 224.1L172.8 223.0L170.4 227.4L162.6 225.4L159.4 227.3L152.4 227.6L150.9 222.3L142.4 218.9L137.7 223.7L129.8 221.5L129.4 219.6L125.4 218.0L124.5 219.0L120.0 217.5L119.8 225.7L117.5 230.1L110.5 228.5L111.5 226.5L110.5 224.8L105.1 221.6L98.0 221.4L94.4 219.0L83.3 220.7L81.7 219.4L78.5 219.9L79.2 216.3L75.6 210.4L77.6 206.5L74.5 194.5L79.1 188.3L83.0 192.1L90.7 173.2L100.5 169.9L105.9 170.1L110.0 162.8L115.7 161.0L119.8 162.0L121.9 152.4L127.4 152.3L130.9 149.1L136.2 148.1L138.8 143.5L149.7 140.6L155.3 144.8L154.9 150.4L156.1 152.0L160.3 150.6L168.7 143.7L174.5 142.5L176.8 146.7L181.3 150.0L188.9 147.4Z", "Peddapalli": "M277.3 195.5L279.5 191.9L277.6 187.8L280.2 188.0L283.2 185.5L285.0 180.8L294.9 181.8L300.8 177.2L300.9 176.6L302.6 174.6L304.6 173.8L305.4 171.4L309.6 171.2L311.6 171.4L316.5 165.9L317.6 165.6L321.1 165.7L324.3 166.6L331.7 171.3L334.6 175.5L339.3 176.1L354.0 184.8L360.9 193.6L378.2 190.0L379.0 189.2L380.0 188.9L383.1 192.4L383.1 196.3L379.2 201.5L377.3 209.0L367.6 208.9L365.7 210.9L364.8 217.1L359.5 223.3L355.4 224.0L352.6 222.3L351.0 225.8L349.6 224.2L347.4 226.1L347.8 227.6L347.5 228.3L344.4 232.0L342.7 233.3L341.4 234.5L332.4 237.8L315.9 230.2L306.1 223.3L302.5 223.3L295.9 228.3L292.8 221.5L292.7 214.9L294.8 209.9L291.3 208.3L291.1 205.6L288.3 203.2L286.9 196.5L282.8 200.5L277.4 201.4L277.8 199.7Z", "Rajanna Sircilla": "M212.6 201.2L217.8 198.5L225.0 200.1L225.9 201.9L230.5 201.6L239.2 206.6L245.4 205.3L246.8 212.6L248.5 209.2L250.6 210.0L252.1 207.3L254.8 208.4L253.6 211.9L255.3 214.7L254.3 218.3L249.7 224.0L253.4 228.9L259.2 226.1L259.9 229.3L257.9 229.2L257.3 231.4L260.6 235.7L263.8 235.7L261.9 237.7L264.7 240.9L262.8 244.1L263.9 248.5L263.5 249.1L262.8 249.6L259.8 251.0L259.5 257.3L248.6 258.0L244.9 260.5L239.9 261.2L235.9 258.3L227.2 256.9L224.4 263.3L221.3 264.2L221.1 264.2L220.7 263.4L221.0 262.4L219.7 261.6L215.6 261.9L208.5 257.8L206.4 259.4L200.7 259.0L197.5 263.0L195.5 257.6L190.8 254.4L193.7 251.1L193.1 248.4L194.9 245.5L192.6 241.8L192.3 237.6L197.2 237.1L193.8 233.7L195.6 230.9L194.0 226.5L192.1 225.6L192.4 224.7L195.3 219.6L195.5 215.5L197.9 213.5L196.5 212.2L202.0 212.5L202.4 208.8L204.4 206.4L210.3 205.4Z", "Rangareddy": "M146.2 384.0L150.5 385.6L156.5 385.1L158.5 380.6L158.0 376.0L160.9 375.4L159.4 373.0L163.7 374.0L165.3 371.1L168.8 371.6L170.3 373.2L169.0 377.9L174.4 384.6L172.2 386.4L173.6 388.8L171.9 389.7L172.2 392.1L168.5 393.4L177.1 394.2L176.9 396.1L179.2 397.8L177.0 397.5L176.4 399.1L180.6 401.7L181.0 402.9L182.4 405.0L184.3 402.7L188.7 402.5L188.5 397.8L192.4 398.3L193.6 394.3L192.0 394.3L191.8 394.0L195.0 394.2L196.0 396.0L199.6 395.5L198.3 393.4L199.3 391.5L211.5 393.3L215.2 389.2L222.5 392.1L221.8 397.0L219.4 396.3L218.1 398.2L220.0 401.0L224.9 400.9L226.2 404.8L223.1 406.0L224.9 411.4L234.5 415.9L234.1 418.9L231.4 420.4L225.7 418.7L230.1 426.2L228.1 428.3L236.6 434.3L236.6 435.7L234.5 434.8L234.0 436.8L237.8 440.7L236.7 446.0L234.9 447.0L229.2 445.4L228.3 446.8L235.4 448.7L234.1 451.6L231.6 451.7L230.1 455.3L224.9 454.1L225.3 456.4L217.3 457.1L216.4 461.6L223.7 464.8L221.3 467.9L221.5 472.6L224.4 474.1L227.6 469.8L228.9 472.0L228.2 475.8L232.0 478.5L228.9 490.8L225.0 490.2L225.0 490.0L222.7 489.1L221.2 489.5L216.5 488.7L216.5 487.8L210.1 487.6L214.5 484.3L212.9 478.2L212.1 477.5L212.1 482.0L207.2 486.2L204.7 485.0L204.7 483.4L193.2 479.2L185.1 479.3L182.5 486.5L178.0 485.9L174.9 482.8L172.7 482.7L171.4 485.0L166.4 483.1L165.5 485.7L163.2 482.9L161.7 478.7L162.5 474.6L160.7 471.0L158.2 470.3L158.5 464.2L154.7 463.5L153.8 457.1L149.5 457.3L148.5 460.9L146.5 461.1L140.8 455.8L141.5 453.5L139.8 450.4L136.2 449.7L131.8 454.3L127.7 454.3L124.3 450.8L118.0 450.1L115.7 451.5L115.8 455.0L114.2 454.8L111.0 450.1L104.7 447.3L102.9 441.9L106.2 439.6L104.5 438.5L107.5 436.3L112.8 435.7L113.0 431.9L116.6 426.1L120.7 425.6L121.1 419.5L123.6 419.1L124.4 416.1L121.7 415.4L122.9 412.9L120.6 409.2L121.2 406.1L116.4 403.5L115.0 401.1L121.8 388.1L124.7 387.9L123.4 382.2L124.6 381.3L121.5 378.3L124.7 375.1L122.8 373.2L124.7 371.7L126.3 372.0L126.5 375.9L129.7 376.1L130.5 377.7L135.6 377.0L135.5 379.5L138.4 380.3L142.1 378.3L142.3 376.5L145.6 376.7Z", "Sangareddy": "M99.3 283.2L97.8 286.5L92.4 286.1L94.5 293.9L88.6 299.4L88.1 303.8L86.2 303.7L84.1 309.0L88.0 308.6L88.1 312.3L91.5 312.5L93.7 307.5L96.6 305.4L96.8 307.5L101.7 309.1L103.8 307.9L105.5 309.9L104.2 312.8L104.9 314.4L110.4 314.3L110.4 315.6L116.6 314.5L119.3 316.1L121.2 313.9L121.0 310.7L124.2 309.4L125.8 312.0L125.0 317.6L128.1 319.0L128.9 325.9L130.0 327.0L131.1 327.7L136.0 322.7L136.1 327.3L141.8 323.5L138.6 326.1L138.2 328.6L139.7 330.0L144.2 327.8L142.9 332.4L143.1 333.8L144.2 333.6L143.8 338.1L148.8 338.2L147.5 341.4L149.2 342.9L148.3 345.0L161.2 346.7L160.9 337.0L167.2 337.6L168.0 339.8L170.6 343.4L171.3 343.7L175.4 338.6L178.9 339.5L180.3 342.0L179.7 344.0L176.1 348.0L172.3 347.4L170.2 352.6L171.6 355.8L168.8 356.8L171.5 359.3L169.6 364.8L166.4 365.0L167.3 366.9L163.7 374.0L159.4 373.0L160.9 375.4L158.0 376.0L158.5 380.6L156.5 385.1L150.5 385.6L146.2 384.0L145.6 376.7L142.3 376.5L142.1 378.3L138.4 380.3L135.5 379.5L135.6 377.0L130.5 377.7L129.7 376.1L126.5 375.9L126.3 372.0L124.7 371.7L122.8 373.2L124.7 375.1L121.5 378.3L124.6 381.3L123.4 382.2L123.4 382.5L120.2 381.1L120.1 379.0L117.5 379.9L114.8 378.4L115.4 375.1L112.9 373.5L111.4 377.0L109.0 376.9L110.4 371.8L109.1 369.8L104.9 368.5L103.9 363.8L95.6 361.8L94.8 356.1L92.6 357.8L88.2 354.2L84.8 355.2L82.4 353.1L81.4 355.0L77.0 355.4L81.1 359.0L79.2 365.6L71.6 370.6L68.8 370.5L67.7 373.3L64.6 371.0L55.0 369.2L54.6 364.6L48.2 366.5L46.3 362.9L45.0 362.9L41.8 368.0L39.9 364.0L32.5 361.6L34.3 354.1L33.2 351.2L33.8 344.5L44.0 339.6L47.5 339.5L50.8 336.2L51.0 333.4L48.8 333.8L46.3 331.4L41.7 330.4L45.0 326.3L44.9 323.9L48.7 325.1L52.0 316.6L55.4 317.0L53.4 311.6L58.3 312.2L58.2 306.7L60.2 305.6L59.1 303.6L60.3 302.4L61.0 304.7L62.7 305.1L63.7 302.3L62.6 297.6L59.6 297.9L56.4 294.3L53.8 295.5L52.6 292.5L48.7 291.9L47.8 288.7L50.5 285.5L55.0 284.0L55.7 281.1L55.0 273.3L52.7 272.4L50.1 267.3L53.3 263.5L51.3 259.7L55.6 254.8L61.6 253.3L65.0 253.6L68.3 257.3L73.5 257.5L74.3 261.4L76.6 262.8L76.3 265.8L78.7 265.8L80.4 268.4L84.3 265.8L88.8 267.5L92.8 265.4L94.9 268.2L100.1 267.7L98.7 273.2L99.9 275.1L101.7 275.6L103.7 273.4L104.8 274.4L102.3 276.3L103.0 277.6L100.9 278.2L103.9 279.5L103.5 281.3L100.4 281.1L100.2 281.3Z", "Siddipet": "M294.7 298.7L291.0 297.8L283.6 298.6L281.5 300.8L282.2 302.6L280.4 305.6L276.1 310.6L279.4 312.5L274.6 317.0L270.6 316.9L267.5 318.8L266.8 317.1L264.1 316.5L260.9 321.3L255.0 317.3L251.5 316.4L250.5 316.7L249.5 318.2L249.7 322.6L244.8 321.8L241.6 324.4L240.5 335.8L237.8 335.6L234.9 337.6L234.0 343.4L229.1 342.0L230.0 343.4L228.3 345.0L222.1 347.8L221.4 348.6L221.0 348.4L220.5 348.6L219.7 347.7L212.5 344.0L207.3 348.5L204.8 348.0L201.3 344.2L196.7 346.2L190.5 343.4L188.9 346.2L187.5 345.9L188.5 340.7L191.4 339.3L191.6 335.8L189.3 335.1L190.6 327.2L193.6 322.5L193.4 318.9L196.6 317.4L191.2 313.3L194.4 310.5L192.0 309.0L193.8 306.5L192.3 305.0L196.4 290.3L199.7 292.4L200.8 288.8L197.9 287.2L199.3 280.9L194.3 279.3L197.4 272.4L199.6 272.2L198.4 269.5L197.8 268.9L197.7 269.1L196.7 265.4L197.5 263.0L200.7 259.0L206.4 259.4L208.5 257.8L215.6 261.9L219.7 261.6L221.0 262.4L220.7 263.4L221.1 264.2L224.4 263.3L227.2 256.9L235.9 258.3L239.9 261.2L244.9 260.5L248.6 258.0L259.5 257.3L259.8 251.0L262.8 249.6L263.5 249.1L266.6 244.3L269.9 244.6L271.7 248.6L270.0 252.1L271.7 253.4L278.0 252.6L280.7 255.5L278.8 258.0L279.2 259.9L277.0 260.8L277.0 263.2L281.3 265.6L282.5 271.0L285.0 273.1L288.7 271.1L292.3 272.5L292.1 270.4L297.0 269.0L297.9 273.6L303.8 274.1L305.4 277.3L304.2 278.3L303.8 283.6L302.7 285.8L302.5 287.3L299.5 292.0L299.4 296.9L294.9 297.4Z", "Suryapet": "M315.4 377.2L314.9 376.7L314.4 374.4L317.4 372.7L321.7 374.8L324.3 372.0L330.5 372.3L337.7 375.4L340.6 370.4L344.2 374.9L348.4 374.7L347.8 370.1L349.7 374.7L352.3 374.5L355.0 376.7L357.4 375.5L357.5 379.0L363.9 381.3L367.6 384.9L369.0 385.2L371.5 383.8L373.0 388.8L378.1 390.9L375.3 394.7L378.0 397.0L377.6 401.4L379.1 401.5L378.8 403.5L383.1 410.0L384.5 408.6L393.4 412.5L393.5 419.0L391.3 419.4L389.9 421.8L390.5 424.9L395.1 428.7L396.0 431.7L400.1 430.9L407.5 440.0L413.8 443.8L413.4 447.9L417.1 450.2L415.4 461.5L413.8 464.5L410.5 464.8L407.8 472.4L414.8 474.3L415.1 477.4L418.7 479.9L416.1 491.0L412.4 495.7L407.6 497.6L404.7 503.7L400.6 507.8L394.6 508.0L392.4 505.6L390.1 498.5L386.1 497.1L381.1 499.2L376.3 493.3L370.5 495.0L367.3 499.4L360.8 499.0L363.9 495.1L359.2 492.8L359.2 476.1L351.7 463.5L351.5 454.1L348.1 438.8L338.3 423.0L337.4 415.7L333.6 415.6L334.1 411.2L330.8 400.6L327.3 398.4L327.7 398.4L326.0 396.3L323.1 393.6L321.7 390.1L323.5 387.5L322.7 385.0Z", "Vikarabad": "M39.9 364.0L40.7 366.5L39.9 364.0L37.5 364.2Z M114.2 454.8L114.2 454.8Z", "Wanaparthy": "M150.7 610.3L146.7 614.6L137.4 613.5L135.7 610.3L134.2 606.5L124.4 603.7L118.5 596.7L106.5 587.6L104.2 576.1L101.4 573.1L81.2 558.6L67.4 551.2L66.5 550.2L64.4 550.0L66.1 546.0L72.1 544.2L72.7 539.5L76.4 544.3L77.7 543.7L77.4 546.1L79.2 545.2L78.1 541.0L83.9 540.8L88.3 543.1L94.8 540.1L94.2 537.0L99.0 536.3L101.9 537.7L105.6 528.7L111.6 528.4L113.9 524.0L117.1 524.2L113.9 520.4L114.8 518.3L112.6 514.5L114.3 514.2L115.1 512.0L120.3 510.2L123.2 509.8L125.5 512.0L132.0 514.5L131.3 517.6L132.2 520.7L128.9 530.8L136.0 535.6L143.7 537.0L143.8 542.8L150.5 541.8L160.4 547.4L157.3 555.6L153.0 554.6L151.6 561.5L146.7 559.1L145.6 556.3L142.1 556.3L138.1 560.3L138.4 564.7L143.4 565.9L143.1 573.8L145.2 574.9L145.0 578.2L147.6 579.0L144.5 589.4L145.9 591.3L142.5 593.6L140.4 592.9L140.1 595.5L144.0 597.6L142.1 599.5L146.2 601.4L145.5 604.3L147.9 605.8L151.9 604.6L152.4 606.1Z", "Warangal": "M345.2 355.8L343.9 356.3L340.5 353.3L338.1 354.0L337.8 349.7L333.0 349.4L331.8 347.6L333.1 344.3L331.7 342.9L335.1 339.9L331.7 336.7L333.1 335.3L335.3 336.2L336.6 332.2L336.6 329.1L342.1 330.2L344.0 328.9L343.3 327.0L348.3 324.6L349.6 324.8L352.4 323.8L352.0 316.5L354.2 317.1L354.6 313.4L357.0 312.1L355.8 311.7L357.6 307.6L355.2 304.2L356.5 302.1L352.5 301.5L355.1 299.7L355.5 297.3L354.0 295.7L356.8 295.7L359.7 293.2L356.7 290.9L352.3 291.2L352.6 286.9L349.7 282.5L350.0 279.4L353.0 278.2L352.5 276.2L349.4 275.5L351.1 268.3L348.8 266.8L348.9 264.2L346.0 259.9L347.2 257.3L352.2 256.9L354.1 253.5L356.9 258.4L358.1 258.3L363.5 254.6L364.5 255.5L363.2 258.7L365.5 260.2L367.2 265.1L369.2 265.8L367.4 267.4L372.4 271.0L373.9 273.9L384.4 276.8L381.5 279.9L380.7 283.2L391.4 282.3L391.0 284.1L398.6 284.5L401.8 283.6L404.9 280.1L406.8 280.8L405.2 288.0L404.9 294.3L407.1 297.3L405.9 304.5L404.6 304.7L407.1 310.2L407.1 314.4L404.3 318.8L401.0 318.9L400.2 322.8L399.0 322.0L395.6 328.4L394.8 326.1L389.7 327.0L390.9 331.4L393.8 334.2L392.3 339.0L388.7 337.1L388.0 340.7L381.8 341.6L382.2 344.4L377.3 342.3L373.9 345.7L367.1 343.5L366.0 346.2L362.6 345.7L361.4 350.7L358.2 351.5L357.1 354.8L351.6 355.7L351.2 353.5L345.9 354.7Z", "Hanumakonda": "M336.6 329.1L336.6 325.3L333.2 325.0L335.0 318.3L331.8 314.0L331.3 314.7L328.5 316.7L327.0 316.0L326.2 311.1L322.8 313.5L319.0 311.6L318.2 312.7L311.4 309.5L308.7 306.0L300.4 304.7L300.9 300.7L299.8 299.9L294.7 298.7L294.9 297.4L299.4 296.9L299.5 292.0L302.5 287.3L302.7 285.8L303.8 283.6L304.2 278.3L309.2 274.5L314.8 275.8L316.8 273.2L319.4 274.6L319.7 271.8L326.8 272.8L328.9 272.0L330.7 261.9L339.2 261.0L339.6 261.1L341.9 259.2L342.1 256.7L342.4 256.2L346.6 257.8L346.0 259.9L348.9 264.2L348.8 266.8L351.1 268.3L349.4 275.5L352.5 276.2L353.0 278.2L350.0 279.4L349.7 282.5L352.6 286.9L352.3 291.2L356.7 290.9L359.7 293.2L356.8 295.7L354.0 295.7L355.5 297.3L355.1 299.7L352.5 301.5L356.5 302.1L355.2 304.2L357.6 307.6L355.8 311.7L357.0 312.1L354.6 313.4L354.2 317.1L352.0 316.5L352.4 323.8L349.6 324.8L348.3 324.6L343.3 327.0L344.0 328.9L342.1 330.2Z", "Yadadri Bhuvanagiri": "M241.6 324.4L241.5 326.7L246.3 327.5L247.5 326.3L253.5 330.1L259.7 329.2L261.3 332.8L260.5 335.8L264.8 341.7L266.6 342.2L267.9 339.6L271.2 340.7L275.7 347.1L280.2 348.0L280.9 352.5L284.2 355.7L283.3 361.1L285.7 362.9L286.4 368.0L288.3 368.2L288.1 369.9L290.1 371.3L295.2 370.2L296.7 374.3L294.8 375.0L298.4 378.7L298.6 378.9L301.4 374.9L304.2 376.6L303.0 379.3L309.3 382.1L313.8 377.2L315.4 377.2L322.7 385.0L323.5 387.5L321.7 390.1L323.1 393.6L326.0 396.3L327.7 398.4L327.3 398.4L326.9 398.2L316.0 398.6L309.9 396.2L299.3 396.1L297.9 396.3L297.5 403.0L293.3 403.3L291.2 411.2L288.1 409.5L287.2 412.8L284.1 411.6L283.9 408.3L278.3 408.8L276.3 414.2L258.4 408.5L259.1 413.0L257.2 418.5L254.8 421.0L260.0 427.7L257.2 431.8L253.9 431.3L250.6 439.1L248.6 437.7L246.7 439.5L245.6 443.7L245.1 444.8L237.8 440.3L237.8 440.7L234.0 436.8L234.5 434.8L236.6 435.7L236.6 434.3L228.1 428.3L230.1 426.2L225.7 418.7L231.4 420.4L234.1 418.9L234.5 415.9L224.9 411.4L223.1 406.0L226.2 404.8L224.9 400.9L220.0 401.0L218.1 398.2L219.4 396.3L221.8 397.0L222.8 390.6L225.1 389.2L225.8 385.8L224.5 384.1L225.9 380.6L224.6 379.0L219.5 379.4L218.4 378.2L218.8 371.3L216.3 366.6L217.8 365.6L213.6 362.8L215.8 361.5L215.0 359.9L217.3 357.3L214.9 355.7L218.7 352.9L220.5 348.6L221.0 348.4L221.4 348.6L222.1 347.8L228.3 345.0L230.0 343.4L229.1 342.0L234.0 343.4L234.9 337.6L237.8 335.6L240.5 335.8Z", "Bhadradri Kothagudem": "M519.0 271.2L525.3 270.9L529.0 267.4L529.0 260.4L531.9 261.0L535.2 261.4L536.1 264.4L533.3 265.7L535.3 275.8L542.3 275.1L548.6 270.1L551.8 269.8L551.7 273.6L548.3 276.9L547.4 284.1L550.4 290.0L549.6 291.0L554.6 310.2L554.3 320.7L556.1 328.5L561.7 331.0L567.4 328.6L570.1 332.5L563.4 338.6L560.8 336.3L553.5 336.0L550.9 331.3L538.0 338.1L539.4 343.2L538.1 346.6L540.9 347.2L539.9 348.5L542.0 350.2L541.8 353.3L534.5 353.8L532.8 355.7L533.6 358.8L550.4 359.4L557.7 371.4L566.6 372.2L569.2 373.9L573.6 370.5L575.2 372.0L575.7 376.3L578.3 376.9L576.6 380.1L580.6 380.1L580.1 382.4L583.2 384.4L584.6 384.7L585.0 382.3L594.3 387.1L600.4 388.4L602.0 391.8L599.7 398.3L595.1 402.7L582.8 401.6L580.8 407.3L582.4 412.4L580.4 416.1L566.5 418.4L562.9 417.0L559.4 422.3L554.0 422.2L546.2 417.8L535.0 415.3L536.7 410.8L534.2 395.4L530.1 395.6L527.3 399.7L522.4 399.6L521.9 404.1L519.7 403.2L517.9 406.7L514.1 404.6L509.7 407.1L508.3 405.9L507.8 399.6L502.8 398.2L502.9 396.1L501.1 395.7L500.3 399.4L498.3 398.8L497.5 396.7L498.9 394.3L497.0 392.7L495.0 392.7L493.5 396.6L489.7 399.0L489.6 394.9L487.3 396.0L486.5 392.4L481.6 395.1L476.4 394.5L478.0 392.3L473.5 388.3L467.6 386.7L463.2 387.4L471.3 374.9L466.3 370.2L461.0 374.4L460.9 376.7L458.9 376.8L457.9 371.1L458.4 369.1L460.3 369.7L462.1 364.1L455.5 365.1L450.3 363.4L449.5 364.8L450.9 365.9L449.2 367.9L442.3 364.3L441.8 366.4L437.6 365.6L440.8 358.1L438.8 357.0L438.4 350.9L440.4 349.7L442.7 350.6L444.5 337.8L446.1 335.9L444.3 324.5L448.6 315.7L447.2 308.4L448.4 302.6L451.2 302.9L453.5 301.2L454.4 298.0L458.1 295.2L458.9 291.7L465.5 284.8L471.3 288.1L473.3 287.0L475.0 288.1L476.3 283.4L479.4 286.0L487.6 279.5L490.8 288.7L491.8 288.9L494.1 287.0L496.4 284.6L498.5 279.1L501.2 280.5L502.4 278.1L499.5 277.4L500.8 275.4L505.1 277.2L508.1 271.8L510.2 273.0L508.2 274.6L510.6 277.8L512.9 277.9L518.8 286.0L518.8 271.2Z", "Jayashankar Bhupalpally": "M447.3 206.4L442.1 211.6L439.8 237.3L433.3 243.5L424.5 236.8L418.8 237.5L414.2 235.0L406.5 237.8L396.6 234.7L392.0 235.8L393.2 240.1L401.2 245.0L399.8 248.3L392.3 248.5L390.6 251.2L391.7 253.4L386.4 257.3L385.1 264.3L387.8 266.1L383.9 268.7L385.1 273.0L387.2 274.2L384.8 276.9L373.9 273.9L372.4 271.0L367.4 267.4L369.2 265.8L367.2 265.1L365.5 260.2L363.2 258.7L364.5 255.5L363.5 254.6L358.1 258.3L356.9 258.4L354.1 253.5L352.2 256.9L347.2 257.3L346.0 259.9L346.6 257.8L343.8 256.8L343.3 251.1L345.8 249.7L346.2 243.6L346.4 233.6L344.4 232.0L347.5 228.3L347.8 227.6L347.4 226.1L349.6 224.2L351.0 225.8L352.6 222.3L355.4 224.0L359.5 223.3L364.8 217.1L365.7 210.9L367.6 208.9L377.3 209.0L379.2 201.5L383.1 196.3L383.1 192.4L379.6 188.6L382.2 185.7L381.2 180.5L385.5 174.9L382.3 169.6L383.4 164.1L383.8 163.6L385.3 163.5L386.2 163.9L388.4 168.4L391.4 169.9L395.3 169.9L402.5 177.9L410.7 178.5L415.7 185.5L424.8 192.2L432.2 189.3L434.1 191.9L436.9 192.3L439.2 188.5L442.3 189.0L449.0 186.2L458.4 205.1Z", "Narayanpet": "M64.4 550.0L61.2 549.9L55.6 553.0L51.6 553.4L44.3 547.9L39.3 546.5L32.1 547.2L28.9 549.5L9.7 542.9L5.9 536.2L2.0 533.1L10.6 532.4L11.2 529.4L15.7 531.0L21.6 530.6L22.8 526.7L28.9 525.4L28.9 521.3L26.6 520.9L25.1 518.0L29.6 518.2L32.0 515.4L35.3 515.6L36.0 513.6L36.0 511.9L34.0 510.8L37.3 505.6L35.3 505.0L31.2 507.0L28.9 502.8L35.5 501.6L36.4 499.9L37.0 495.4L33.0 494.8L31.7 496.2L29.9 494.6L32.5 488.3L31.9 484.2L36.0 485.6L37.3 484.3L34.5 477.9L35.5 474.7L34.0 465.0L36.3 464.2L35.8 458.8L44.2 459.6L43.1 461.9L44.5 463.2L46.3 462.4L48.9 466.7L55.0 464.9L54.5 462.4L56.0 459.9L58.9 458.9L59.0 454.1L62.0 453.2L63.4 450.8L60.2 451.5L60.6 450.1L64.8 446.8L68.3 448.5L72.3 445.4L74.2 445.8L74.7 447.2L79.9 448.3L79.0 451.3L77.6 458.9L74.6 460.3L76.1 461.2L76.9 465.4L74.2 474.7L76.6 478.3L74.5 480.8L76.3 483.6L71.8 483.6L71.4 485.1L67.2 483.3L66.4 486.1L67.2 489.2L74.1 490.0L76.8 491.9L78.0 494.3L77.4 499.0L79.7 499.8L81.0 504.9L84.5 508.7L84.7 510.8L82.1 510.9L83.0 517.3L81.7 518.7L77.4 518.5L80.2 531.2L75.9 534.0L77.7 543.7L76.4 544.3L72.7 539.5L72.1 544.2L66.1 546.0Z"}};
+var GC = ["#c9ebdb", "#fae6c0", "#fbd0bf", "#f3c0c9"];
+
+function t(k) {
+  var d = I18N[LANG] || I18N.en;
+  if (d && d[k] !== undefined) return d[k];
+  if (I18N.en[k] !== undefined) return I18N.en[k];
+  return k;
+}
+function concerns(d) {
+  var n = 0;
+  if (yearsSince(d.constituted_iso) > 3) n++;
+  if (d.members < 5) n++;
+  if (CHAIR_GOV[d.district]) n++;
+  return n;
+}
+function concernPill(n) { return '<span class="cpill c' + n + '">' + n + ' / 3</span>'; }
+function districtByName(n) {
+  for (var i = 0; i < DATA.length; i++) { if (DATA[i].district === n) return DATA[i]; }
+  return null;
+}
+function chairLabel(d) {
+  if (CHAIR_GOV[d.district]) return t("badge.govt");
+  if (CHAIR_NONOFF[d.district]) return t("badge.nonofficial");
+  return t("badge.officeonly");
+}
+function initMap() {
+  var svg = document.getElementById("mapsvg");
+  if (!svg) return;
+  svg.setAttribute("viewBox", "0 0 " + MAPS.vb[0] + " " + MAPS.vb[1]);
+  var out = "";
+  Object.keys(MAPS.paths).sort().forEach(function (name) {
+    var d = districtByName(name);
+    var n = d ? concerns(d) : 0;
+    out += '<path d="' + MAPS.paths[name] + '" fill="' + GC[n] + '" data-d="' +
+      name.replace(/"/g, "&quot;") + '"><title>' + name + ' — ' + n + ' / 3</title></path>';
+  });
+  svg.innerHTML = out;
+  Array.prototype.forEach.call(svg.querySelectorAll("path"), function (p) {
+    p.addEventListener("click", function () { openDistrict(p.getAttribute("data-d")); });
+  });
+}
+var OPEN_D = null;
+function openDistrict(name, quiet) {
+  var d = districtByName(name);
+  if (!d) return;
+  OPEN_D = name;
+  try {
+    if (window.history && history.replaceState) {
+      history.replaceState(null, "", location.pathname + "?d=" + encodeURIComponent(name));
+    }
+  } catch (err) {}
+  setTitle();
+  if (!quiet) document.getElementById("q").value = name;
+  render(quiet ? "" : name);
+  var target = quiet
+    ? document.querySelector('#list .card[data-d="' + name.replace(/"/g, '&quot;') + '"]')
+    : document.querySelector("#list .card");
+  if (target) target.classList.add("open");
+  Array.prototype.forEach.call(document.querySelectorAll("#mapsvg path"), function (p) {
+    p.classList.toggle("sel", p.getAttribute("data-d") === name);
+  });
+  var info = document.getElementById("mapinfo");
+  info.setAttribute("data-picked", "1");
+  info.innerHTML = '<b>' + d.district + '</b>' +
+    '<div class="mrow">' + d.constituted + ' &middot; ' + d.members + ' ' + t("map.members") + ' &middot; ' +
+    chairLabel(d) + ' &middot; ' + t("map.concerns") + ' ' + concerns(d) + ' / 3</div>' +
+    '<div class="mrow">' + (d.phone || "") + (d.email ? ' &middot; ' + d.email : "") + '</div>';
+  if (quiet && target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+  else document.getElementById("list").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function applyLang() {
+  document.documentElement.setAttribute("data-lang", LANG);
+  document.documentElement.lang = LANG;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
+    el.textContent = t(el.getAttribute("data-i18n"));
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-html]"), function (el) {
+    el.innerHTML = t(el.getAttribute("data-i18n-html"));
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-ph]"), function (el) {
+    el.setAttribute("placeholder", t(el.getAttribute("data-i18n-ph")));
+  });
+  var btn = document.getElementById("lang");
+  if (btn) btn.textContent = LANG === "en" ? "తెలుగు" : LANG === "te" ? "हिन्दी" : "English";
+  if (btn) btn.setAttribute("title", "Language / भाषा / భాష");
+  refreshStats();
+  renderDash();
+  refreshDash();
+  setGuideDate();
+  render(document.getElementById("q").value || "");
+  var info = document.getElementById("mapinfo");
+  if (info && !info.getAttribute("data-picked")) info.textContent = t("map.pick");
+  msgs.innerHTML = "";
+  bubble("bot", t("intro"));
+  setChips(CHIPS[LANG] || CHIPS.en);
+}
+function setLang(l) { LANG = l; applyLang(); }
+document.getElementById("lang").addEventListener("click", function () {
+  setLang(nextLang(LANG));
+});
+
+function setGuideDate() {
+  var s;
+  try { s = new Date().toLocaleDateString(LANG === "te" ? "te-IN" : LANG === "hi" ? "hi-IN" : "en-GB", { day: "2-digit", month: "long", year: "numeric" }); }
+  catch (e) { s = new Date().toLocaleDateString("en-GB"); }
+  Array.prototype.forEach.call(document.querySelectorAll(".gdate"), function (e) { e.textContent = s; });
+}
+document.getElementById("openguide").addEventListener("click", function () {
+  var g = document.getElementById("guidewrap");
+  g.classList.add("show");
+  setGuideDate();
+  g.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+document.getElementById("closeguide").addEventListener("click", function () {
+  document.getElementById("guidewrap").classList.remove("show");
+  document.getElementById("dash").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+document.getElementById("printguide").addEventListener("click", function () {
+  setGuideDate();
+  window.print();
+});
+</script>
+<script>
+
+/* ENGINE-START */
+const DATA = [{"district": "Adilabad", "office": "District Collectorate premises, Adilabad", "constituted": "09.03.2023", "constituted_iso": "2023-03-09", "file_no": "Proc.No.A4/31/2019", "chair": "Smt.Saritha", "members": 5, "phone": "08732-231300 / 08732-223652", "email": "collector_adbd@telangana.gov.in"}, {"district": "Bhadradri Kothagudem", "office": "District Collectorate premises, Bhadradri Kothagudem", "constituted": "11.03.2023", "constituted_iso": "2023-03-11", "file_no": "Lr.No.A/125/2017", "chair": "Smt.Velpula.Vijetha", "members": 6, "phone": "08744-243035 / 08732-226203", "email": "collector-bdd@telangana.gov.in"}, {"district": "Hanumakonda", "office": "District Collectorate premises, Hanumakonda", "constituted": "12.07.2021", "constituted_iso": "2021-07-12", "file_no": "Proc.No.E.O/149/2021", "chair": "Smt.M.Neeraja", "members": 6, "phone": "0870-2511777", "email": "collector_wgl@telangana.gov.in"}, {"district": "Hyderabad", "office": "District Collectorate premises, Hyderabad", "constituted": "05.10.2021", "constituted_iso": "2021-10-05", "file_no": "Proc.No.465/MSK/2017", "chair": "Smt.Rohini", "members": 5, "phone": "040-23202813 / 040-23202833", "email": "collector_hyd@telangana.gov.in"}, {"district": "Jagtial", "office": "District Collectorate premises, Jagtial", "constituted": "06.12.2022", "constituted_iso": "2022-12-06", "file_no": "Proc.No.A/10/2020", "chair": "Smt.B. Satyamma", "members": 5, "phone": "08724-222204", "email": "collector-jgtl@telangana.gov.in"}, {"district": "Jangaon", "office": "District Collectorate premises, Jangaon", "constituted": "17.01.2023", "constituted_iso": "2023-01-17", "file_no": "Lr.No.72/CP/TSCW/2022", "chair": "Smt. K.Jayamani", "members": 7, "phone": "08716-221116", "email": "collector-jgn@telangana.gov.in"}, {"district": "Jayashankar Bhupalpally", "office": "District Collectorate premises, Jayashankar Bhupalpally", "constituted": "27.06.2023", "constituted_iso": "2023-06-27", "file_no": "Proc.No.336/MSK/2018", "chair": "Smt .Vijaya Laxmi", "members": 6, "phone": "08713-248040", "email": "collector-jsk@telangana.gov.in"}, {"district": "Jogulamba Gadwal", "office": "District Collectorate premises, Jogulamba Gadwal", "constituted": "22.09.2022", "constituted_iso": "2022-09-22", "file_no": "File.No.248/A1/2017", "chair": "Smt.T. Jaya Bharathi ,NGO", "members": 6, "phone": "08546-274000", "email": "collector-gdwl@telangana.gov.in"}, {"district": "Kamareddy", "office": "District Collectorate premises, Kamareddy", "constituted": "23.08.2022", "constituted_iso": "2022-08-23", "file_no": "Proc.No.A/235/2017", "chair": "Smt.Nikitha IFC", "members": 4, "phone": "08468-220252", "email": "collector-kmr@telangana.gov.in"}, {"district": "Karimnagar", "office": "District Collectorate premises, Karimnagar", "constituted": "12.01.2024", "constituted_iso": "2024-01-12", "file_no": "Procgs.No.132/Mission Shakti/2023", "chair": "Smt. Dr. G. Sujatha, DM&HO", "members": 6, "phone": "0878-2265206", "email": "collector_krmn@telangana.gov.in"}, {"district": "Khammam", "office": "District Collectorate premises, Khammam", "constituted": "23.10.2020", "constituted_iso": "2020-10-23", "file_no": "File.Rc.No.MSK/DLCW/203/2019", "chair": "Smt. M.Kumudini", "members": 5, "phone": "08742-224641", "email": "collector_kmm@telangana.gov.in"}, {"district": "Kumram Bheem Asifabad", "office": "District Collectorate premises, Kumram Bheem Asifabad", "constituted": "22.12.2022", "constituted_iso": "2022-12-22", "file_no": "Lr.No.109/DWO/HEW/ASF/2022", "chair": "(IAS) Sub Collector", "members": 7, "phone": "08733-279401", "email": "collector-kb@telangana.gov.in"}, {"district": "Mahabubabad", "office": "District Collectorate premises, Mahabubabad", "constituted": "12.01.2021", "constituted_iso": "2021-01-12", "file_no": "File No.WCD,SC/A4/4/0004/20210-DWO", "chair": "Smt. S. Nagavani", "members": 4, "phone": "08719-240400", "email": "collector-mbd@telangana.gov.in"}, {"district": "Mahabubnagar", "office": "District Collectorate premises, Mahabubnagar", "constituted": "12.06.2020", "constituted_iso": "2020-06-12", "file_no": "Procdgs.No.22/DLCW/2020", "chair": "Smt.Mushaida begum", "members": 6, "phone": "08542-242210", "email": "collector_mbnr@telangana.gov.in"}, {"district": "Mancherial", "office": "District Collectorate premises, Mancherial", "constituted": "24.03.2023", "constituted_iso": "2023-03-24", "file_no": "Proc.No.G/2/DWO/2017", "chair": "Smt.Shyamala Devi", "members": 5, "phone": "08736-250105", "email": "collector-mncl@telangana.gov.in"}, {"district": "Medak", "office": "District Collectorate premises, Medak", "constituted": "21.02.2022", "constituted_iso": "2022-02-21", "file_no": "Proc.No.340/MSK/2017", "chair": "Smt.G.vijayalaxmi", "members": 4, "phone": "08452-223111", "email": "collector_mdk@telangana.gov.in"}, {"district": "Medchal-Malkajgiri", "office": "District Collectorate premises, Medchal-Malkajgiri", "constituted": "09.03.2023", "constituted_iso": "2023-03-09", "file_no": "Lr.No.474/c/2023", "chair": "Smt.Sri. J L B Haripriya DRO", "members": 7, "phone": "040-29700821 / 040-29700820 / 040-29700826", "email": "collector-mdl@telangana.gov.in"}, {"district": "Mulugu", "office": "District Collectorate premises, Mulugu", "constituted": "12.07.2021", "constituted_iso": "2021-07-12", "file_no": "Lr.No.A/12/2017", "chair": "Smt.K. Ramadevi", "members": 6, "phone": "08715-223322", "email": "collector-mlg@telangana.gov.in"}, {"district": "Nagarkurnool", "office": "District Collectorate premises, Nagarkurnool", "constituted": "10.03.2023", "constituted_iso": "2023-03-10", "file_no": "Lr.No.105/C/20222", "chair": "Smt.Kotra Varalaxmi", "members": 4, "phone": "08540-230221  (district call centre 08540-230200/230201)", "email": "collector-ngkl@telangana.gov.in"}, {"district": "Nalgonda", "office": "District Collectorate premises, Nalgonda", "constituted": "23.12.2023", "constituted_iso": "2023-12-23", "file_no": "Lr.No.1284/2023", "chair": "Smt. T. Divya Teja", "members": 5, "phone": "08682-232302", "email": "collector_nlgd@telangana.gov.in"}, {"district": "Narayanpet", "office": "District Collectorate premises, Narayanpet", "constituted": "08.04.2022", "constituted_iso": "2022-04-08", "file_no": "Proc.No.13/A1/2022", "chair": "Dr.Sangeetha Motkar", "members": 5, "phone": "08506-282888 / 08506-282282", "email": "collector-nrpt@telangana.gov.in"}, {"district": "Nirmal", "office": "District Collectorate premises, Nirmal", "constituted": "16.03.2023", "constituted_iso": "2023-03-16", "file_no": "Proc.No.04/01/2023", "chair": "Sri.K.Varun Reddy IAS", "members": 7, "phone": "08734-240666", "email": "collector-nml@telangana.gov.in"}, {"district": "Nizamabad", "office": "District Collectorate premises, Nizamabad", "constituted": "10.06.2021", "constituted_iso": "2021-06-10", "file_no": "Proc.No.928/EO/2005", "chair": "Smt.M.Neeraja Reddy", "members": 5, "phone": "08462-221966", "email": "collector_nzbd@telangana.gov.in"}, {"district": "Peddapalli", "office": "District Collectorate premises, Peddapalli", "constituted": "17.03.2023", "constituted_iso": "2023-03-17", "file_no": "Lr.No.B/821/2018", "chair": "Smt.V.Sumalatha", "members": 5, "phone": "08728-223317", "email": "collector-pdpl@telangana.gov.in"}, {"district": "Rajanna Sircilla", "office": "District Collectorate premises, Rajanna Sircilla", "constituted": "30.01.2021", "constituted_iso": "2021-01-30", "file_no": "Proc.No.A/30/2017", "chair": "Smt.M. Jhansi Shukla", "members": 5, "phone": "08723-293344", "email": "collector-rsl@telangana.gov.in"}, {"district": "Rangareddy", "office": "District Collectorate premises, Rangareddy", "constituted": "09.06.2021", "constituted_iso": "2021-06-09", "file_no": "Proc.No.551/DLCW/2019", "chair": "Smt.Sangeetha", "members": 5, "phone": "040-23235642 / 040-23234774", "email": "collector_rr@telangana.gov.in"}, {"district": "Sangareddy", "office": "District Collectorate premises, Sangareddy", "constituted": "02.08.2022", "constituted_iso": "2022-08-02", "file_no": "Proc.No.A1/06/2014", "chair": "Smt. C Shailaja", "members": 5, "phone": "08455-276505 / 08455-276555", "email": "collector-srd@telangana.gov.in"}, {"district": "Siddipet", "office": "District Collectorate premises, Siddipet", "constituted": "31.03.2023", "constituted_iso": "2023-03-31", "file_no": "Proc.No.121/A/2018", "chair": "Additional collector( local bodies)", "members": 5, "phone": "08457-230224", "email": "collector-sdpt@telangana.gov.in"}, {"district": "Suryapet", "office": "District Collectorate premises, Suryapet", "constituted": "20.09.2022", "constituted_iso": "2022-09-20", "file_no": "Proc.No.349/DWO/2022", "chair": "Smt.Shireesha", "members": 6, "phone": "08684-222666", "email": "collector-srpt@telangana.gov.in"}, {"district": "Vikarabad", "office": "District Collectorate premises, Vikarabad", "constituted": "01.07.2020", "constituted_iso": "2020-07-01", "file_no": "(none printed)", "chair": "Smt Alaveni", "members": 4, "phone": "08416-256990 / 08416-256999", "email": "collector-vkb@telangana.gov.in"}, {"district": "Wanaparthy", "office": "District Collectorate premises, Wanaparthy", "constituted": "02.03.2023", "constituted_iso": "2023-03-02", "file_no": "Lr.No.06/EO/2017", "chair": "Smt.Kali Kanthi", "members": 4, "phone": "08545-233550", "email": "collector-wnp@telangana.gov.in"}, {"district": "Warangal", "office": "District Collectorate premises, Warangal", "constituted": "28.07.2022", "constituted_iso": "2022-07-28", "file_no": "Proc.No.A1/34/2017", "chair": "Smt.B.Gopi", "members": 6, "phone": "0870-2540022 / 0870-2511777", "email": "collector-wglr@telangana.gov.in"}, {"district": "Yadadri Bhuvanagiri", "office": "District Collectorate premises, Yadadri Bhuvanagiri", "constituted": "09.01.2023", "constituted_iso": "2023-01-09", "file_no": "Proc.No.260/A/2017", "chair": "Smt.Dr.B.prameela", "members": 6, "phone": "08685-234020", "email": "collector-ydr@telangana.gov.in"}];
+const ALIASES = {
+  "warangal urban":"Hanumakonda", "warangal rural":"Warangal",
+  "kumuram":"Kumram Bheem Asifabad", "kumram":"Kumram Bheem Asifabad", "asifabad":"Kumram Bheem Asifabad",
+  "kothagudem":"Bhadradri Kothagudem", "bhadradri":"Bhadradri Kothagudem",
+  "medchal":"Medchal-Malkajgiri", "malkajgiri":"Medchal-Malkajgiri",
+  "sircilla":"Rajanna Sircilla", "siricilla":"Rajanna Sircilla",
+  "bhupalpally":"Jayashankar Bhupalpally", "bhupalapally":"Jayashankar Bhupalpally",
+  "gadwal":"Jogulamba Gadwal", "bhuvanagiri":"Yadadri Bhuvanagiri", "yadadri":"Yadadri Bhuvanagiri",
+  "peddapalli":"Peddapalli", "pedapally":"Peddapalli", "narsampet":"Warangal"
+};
+const TELUGU = {
+  "ఆదిలాబాద్":"Adilabad",
+  "కొమరంభీం":"Kumram Bheem Asifabad", "కొమురం భీం":"Kumram Bheem Asifabad", "ఆసిఫాబాద్":"Kumram Bheem Asifabad", "కొమరంభీం ఆసిఫాబాద్":"Kumram Bheem Asifabad", "కొమురం భీం ఆసిఫాబాద్":"Kumram Bheem Asifabad",
+  "మంచిర్యాల":"Mancherial",
+  "నిర్మల్":"Nirmal",
+  "నిజామాబాద్":"Nizamabad",
+  "జగిత్యాల":"Jagtial",
+  "పెద్దపల్లి":"Peddapalli",
+  "జయశంకర్":"Jayashankar Bhupalpally", "భూపాలపల్లి":"Jayashankar Bhupalpally", "జయశంకర్ భూపాలపల్లి":"Jayashankar Bhupalpally",
+  "భద్రాద్రి":"Bhadradri Kothagudem", "కొత్తగూడెం":"Bhadradri Kothagudem", "భద్రాద్రి కొత్తగూడెం":"Bhadradri Kothagudem",
+  "మహబూబాబాద్":"Mahabubabad",
+  "వరంగల్":"Warangal",
+  "హనుమకొండ":"Hanumakonda", "హన్మకొండ":"Hanumakonda",
+  "కరీంనగర్":"Karimnagar",
+  "రాజన్న":"Rajanna Sircilla", "సిరిసిల్ల":"Rajanna Sircilla", "రాజన్న సిరిసిల్ల":"Rajanna Sircilla",
+  "కామారెడ్డి":"Kamareddy",
+  "సంగారెడ్డి":"Sangareddy",
+  "మెదక్":"Medak",
+  "సిద్దిపేట":"Siddipet",
+  "జనగామ":"Jangaon", "జనగాం":"Jangaon",
+  "యాదాద్రి":"Yadadri Bhuvanagiri", "భువనగిరి":"Yadadri Bhuvanagiri", "యాదాద్రి భువనగిరి":"Yadadri Bhuvanagiri",
+  "మేడ్చల్":"Medchal-Malkajgiri", "మల్కాజ్‌గిరి":"Medchal-Malkajgiri", "మేడ్చల్ మల్కాజ్‌గిరి":"Medchal-Malkajgiri", "మేడ్చల్-మల్కాజ్‌గిరి":"Medchal-Malkajgiri",
+  "హైదరాబాద్":"Hyderabad",
+  "రంగారెడ్డి":"Rangareddy",
+  "వికారాబాద్":"Vikarabad", "వికారాబాదు":"Vikarabad",
+  "మహబూబ్ నగర్":"Mahabubnagar", "మహబూబ్‌నగర్":"Mahabubnagar", "మహబూబ్నగర్":"Mahabubnagar",
+  "జోగులాంబ":"Jogulamba Gadwal", "గద్వాల":"Jogulamba Gadwal", "జోగులాంబ గద్వాల":"Jogulamba Gadwal",
+  "వనపర్తి":"Wanaparthy",
+  "నాగర్‌కర్నూల్":"Nagarkurnool", "నాగర్కర్నూల్":"Nagarkurnool",
+  "నల్గొండ":"Nalgonda",
+  "సూర్యాపేట":"Suryapet",
+  "ఖమ్మం":"Khammam",
+  "ములుగు":"Mulugu",
+  "నారాయణపేట":"Narayanpet"
+};
+const HI_NAME = { "Adilabad": "आदिलाबाद", "Bhadradri Kothagudem": "भद्राद्री कोठागुडेम", "Hanumakonda": "हनुमाकोंडा", "Hyderabad": "हैदराबाद", "Jagtial": "जगतियाल", "Jangaon": "जनगाँव", "Jayashankar Bhupalpally": "जयशंकर भूपालपल्ली", "Jogulamba Gadwal": "जोगुलम्बा गदवाल", "Kamareddy": "कामारेड्डी", "Karimnagar": "करीमनगर", "Khammam": "खम्मम", "Kumram Bheem Asifabad": "कुम्रम भीम आसिफ़ाबाद", "Mahabubabad": "महबूबाबाद", "Mahabubnagar": "महबूबनगर", "Mancherial": "मंचेरियल", "Medak": "मेडक", "Medchal-Malkajgiri": "मेडचल-मल्काजगिरी", "Mulugu": "मुलुगु", "Nagarkurnool": "नागरकर्नूल", "Nalgonda": "नलगोंडा", "Narayanpet": "नारायणपेट", "Nirmal": "निर्मल", "Nizamabad": "निज़ामाबाद", "Peddapalli": "पेद्दपल्ली", "Rajanna Sircilla": "राजन्ना सिरसिल्ला", "Rangareddy": "रंगारेड्डी", "Sangareddy": "संगारेड्डी", "Siddipet": "सिद्दिपेट", "Suryapet": "सूर्यापेट", "Vikarabad": "विकाराबाद", "Wanaparthy": "वनपर्ती", "Warangal": "वरंगल", "Yadadri Bhuvanagiri": "यादाद्री भुवनगिरी" };
+const HINDI = { "आदिलाबाद": "Adilabad", "भद्राद्री कोठागुडेम": "Bhadradri Kothagudem", "हनुमाकोंडा": "Hanumakonda", "हैदराबाद": "Hyderabad", "जगतियाल": "Jagtial", "जनगाँव": "Jangaon", "जयशंकर भूपालपल्ली": "Jayashankar Bhupalpally", "जोगुलम्बा गदवाल": "Jogulamba Gadwal", "कामारेड्डी": "Kamareddy", "करीमनगर": "Karimnagar", "खम्मम": "Khammam", "कुम्रम भीम आसिफ़ाबाद": "Kumram Bheem Asifabad", "महबूबाबाद": "Mahabubabad", "महबूबनगर": "Mahabubnagar", "मंचेरियल": "Mancherial", "मेडक": "Medak", "मेडचल-मल्काजगिरी": "Medchal-Malkajgiri", "मुलुगु": "Mulugu", "नागरकर्नूल": "Nagarkurnool", "नलगोंडा": "Nalgonda", "नारायणपेट": "Narayanpet", "निर्मल": "Nirmal", "निज़ामाबाद": "Nizamabad", "पेद्दपल्ली": "Peddapalli", "राजन्ना सिरसिल्ला": "Rajanna Sircilla", "रंगारेड्डी": "Rangareddy", "संगारेड्डी": "Sangareddy", "सिद्दिपेट": "Siddipet", "सूर्यापेट": "Suryapet", "विकाराबाद": "Vikarabad", "वनपर्ती": "Wanaparthy", "वरंगल": "Warangal", "यादाद्री भुवनगिरी": "Yadadri Bhuvanagiri", "कोठागुडेम": "Bhadradri Kothagudem", "आसिफाबाद": "Kumram Bheem Asifabad", "मल्काजगिरी": "Medchal-Malkajgiri", "सिरसिल्ला": "Rajanna Sircilla", "गदवाल": "Jogulamba Gadwal", "भुवनगिरी": "Yadadri Bhuvanagiri", "भूपालपल्ली": "Jayashankar Bhupalpally", "हनुमकोंडा": "Hanumakonda", "जनगांव": "Jangaon", "निजामाबाद": "Nizamabad", "आसिफाबाद ज़िला": "Kumram Bheem Asifabad" };
+const REACHED = ["answered", "email reply"];
+const CALL_DATE = "1.12.2026";
+const CALL_SAY = {
+  wrong: "it did not connect, or the office said the committee is not theirs",
+  unconfirmed: "the office answered but could not confirm the committee",
+  noanswer: "it rang with no answer",
+  answered: "the office confirmed the committee"
+};
+function callSay(d) { return CALL_SAY[CALLS[d.district]] || null; }
+/* What each published number did when it was telephoned, 1 December 2026.
+   Taken from POSH-Pulse_Contact_Test_Log.csv; one entry per district. */
+const CALLS = {"Hanumakonda": "wrong", "Adilabad": "wrong", "Hyderabad": "wrong", "Jagtial": "wrong", "Jangaon": "wrong", "Jayashankar Bhupalpally": "wrong", "Jogulamba Gadwal": "wrong", "Bhadradri Kothagudem": "answered", "Kamareddy": "wrong", "Karimnagar": "wrong", "Khammam": "unconfirmed", "Kumram Bheem Asifabad": "wrong", "Mahabubabad": "wrong", "Mahabubnagar": "wrong", "Mancherial": "wrong", "Medak": "unconfirmed", "Medchal-Malkajgiri": "unconfirmed", "Mulugu": "wrong", "Nagarkurnool": "unconfirmed", "Nalgonda": "noanswer", "Narayanpet": "noanswer", "Nirmal": "wrong", "Nizamabad": "noanswer", "Peddapalli": "wrong", "Rangareddy": "unconfirmed", "Sangareddy": "noanswer", "Siddipet": "wrong", "Suryapet": "wrong", "Vikarabad": "wrong", "Wanaparthy": "wrong", "Warangal": "wrong", "Yadadri Bhuvanagiri": "wrong"};
+const TE_NAME = {
+  "Adilabad":"ఆదిలాబాద్", "Bhadradri Kothagudem":"భద్రాద్రి కొత్తగూడెం", "Hanumakonda":"హనుమకొండ",
+  "Hyderabad":"హైదరాబాద్", "Jagtial":"జగిత్యాల", "Jangaon":"జనగామ",
+  "Jayashankar Bhupalpally":"జయశంకర్ భూపాలపల్లి", "Jogulamba Gadwal":"జోగులాంబ గద్వాల",
+  "Kamareddy":"కామారెడ్డి", "Karimnagar":"కరీంనగర్", "Khammam":"ఖమ్మం",
+  "Kumram Bheem Asifabad":"కుమ్రం భీం ఆసిఫాబాద్", "Mahabubabad":"మహబూబాబాద్",
+  "Mahabubnagar":"మహబూబ్‌నగర్", "Mancherial":"మంచిర్యాల", "Medak":"మెదక్",
+  "Medchal-Malkajgiri":"మేడ్చల్-మల్కాజ్‌గిరి", "Mulugu":"ములుగు", "Nagarkurnool":"నాగర్‌కర్నూల్",
+  "Nalgonda":"నల్గొండ", "Narayanpet":"నారాయణపేట", "Nirmal":"నిర్మల్",
+  "Nizamabad":"నిజామాబాద్", "Peddapalli":"పెద్దపల్లి", "Rajanna Sircilla":"రాజన్న సిరిసిల్ల",
+  "Rangareddy":"రంగారెడ్డి", "Sangareddy":"సంగారెడ్డి", "Siddipet":"సిద్ధిపేట",
+  "Suryapet":"సూర్యాపేట", "Vikarabad":"వికారాబాద్", "Wanaparthy":"వనపర్తి",
+  "Warangal":"వరంగల్", "Yadadri Bhuvanagiri":"యాదాద్రి భువనగిరి"
+};
+
+function norm(s) { return (s || "").toLowerCase().replace(/[^a-z0-9\u0900-\u097F\u0C00-\u0C7F ]/g, " ").replace(/\s+/g, " ").trim(); }
+function isTelugu(text) { return /[\u0C00-\u0C7F]/.test(text || ""); }
+function isHindi(text) { return /[\u0900-\u097F]/.test(text || ""); }
+function scriptLang(text) { return isTelugu(text) ? "te" : isHindi(text) ? "hi" : null; }
+function nextLang(l) { return l === "en" ? "te" : l === "te" ? "hi" : "en"; }
+function ofWord() { return LANG === "te" ? "లో" : LANG === "hi" ? "में" : "of"; }
+function teDist(d) { return TE_NAME[d.district] || d.district; }
+function hiDist(d) { return HI_NAME[d.district] || d.district; }
+
+function editDistance(a, b) {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  const v0 = Array.from({length: b.length + 1}, (_, i) => i);
+  const v1 = new Array(b.length + 1);
+  for (let i = 0; i < a.length; i++) {
+    v1[0] = i + 1;
+    for (let j = 0; j < b.length; j++) {
+      const cost = a[i] === b[j] ? 0 : 1;
+      v1[j + 1] = Math.min(v1[j] + 1, v0[j + 1] + 1, v0[j] + cost);
+    }
+    for (let j = 0; j <= b.length; j++) v0[j] = v1[j];
+  }
+  return v1[b.length];
+}
+function closeEnough(token, term) {
+  if (!token || !term) return false;
+  if (token === term) return true;
+  if (Math.abs(token.length - term.length) > 2) return false;
+  const d = editDistance(token, term);
+  const m = Math.max(token.length, term.length);
+  return d <= 1 || (d <= 2 && m >= 8);
+}
+function fuzzyDistrict(text) {
+  const t = norm(text);
+  const tokens = t.split(" ").filter(w => w.length >= 4 && /[a-z]/.test(w));
+  if (!tokens.length) return null;
+  let best = null, bestD = 99, bestT = 0;
+  const tryTerm = (term, district) => {
+    const nt = norm(term);
+    if (!nt || !/[a-z]/.test(nt) || nt.indexOf(" ") !== -1) return;
+    for (const tok of tokens) {
+      if (Math.abs(tok.length - nt.length) > 2) continue;
+      const d = editDistance(tok, nt);
+      const m = Math.max(tok.length, nt.length);
+      if (d <= 1 || (d <= 2 && m >= 8)) {
+        if (d < bestD || (d === bestD && nt.length > bestT)) { best = district; bestD = d; bestT = nt.length; }
+      }
+    }
+  };
+  for (const d of DATA) tryTerm(d.district, d);
+  for (const k of Object.keys(ALIASES)) tryTerm(k, DATA.find(d => d.district === ALIASES[k]));
+  return best;
+}
+
+function findDistrict(text, log) {
+  const t = norm(text);
+  let best = null, bestLen = 0;
+  for (const d of DATA) {
+    const n = norm(d.district);
+    if (t.includes(n) && n.length > bestLen) { best = d; bestLen = n.length; }
+  }
+  for (const k of Object.keys(ALIASES)) {
+    if (t.includes(k) && k.length > bestLen) {
+      best = DATA.find(d => d.district === ALIASES[k]) || best; bestLen = k.length;
+    }
+  }
+  for (const k of Object.keys(TELUGU)) {
+    const nk = norm(k);
+    if (nk && t.includes(nk) && nk.length > bestLen) {
+      best = DATA.find(d => d.district === TELUGU[k]) || best; bestLen = nk.length;
+    }
+  }
+  for (const k of Object.keys(HINDI)) {
+    const nk = norm(k);
+    if (nk && t.includes(nk) && nk.length > bestLen) {
+      best = DATA.find(d => d.district === HINDI[k]) || best; bestLen = nk.length;
+    }
+  }
+  if (!best) best = fuzzyDistrict(text);
+  return best;
+}
+
+/* A district name on its own is a fair question ("Khammam"), but a district name
+   inside an unrelated sentence ("hr in hyderabad") is not. After the district name
+   and a short list of filler words are removed, what is left must either be empty
+   or talk about the committee itself. */
+const LC_TOPIC = /(local committee|local committees|committee|committees|\blc\b|\bposh\b|office|offices|contact|contacts|phone|mobile|number|email|address|where|chair|chairperson|chairman|chairwoman|president|member|members|constitut|formed|establish|set up|setup|notif|reach|visit|locate|filing|complaint|complaints|harass|jurisdiction|official|details|info|information|status|verified|tested|progress|respond|response|కమిటీ|కార్యాలయ|ఫోన్|ఇమెయిల్|చిరునామా|ఎక్కడ|అధ్యక్ష|సభ్య|ఏర్పాటు|ఫిర్యాదు|సంప్రదించ|ధృవీకర|समिति|दफ़्तर|दफ्तर|कार्यालय|फ़ोन|फोन|ईमेल|पता|कहाँ|अध्यक्ष|सदस्य|गठन|स्थापित|शिकायत|संपर्क|सत्यापित|चिंता)/;
+const FILLER = new Set(["in","at","of","the","for","about","please","pls","tell","me","us","show","give","is","are","was","were","a","an","to","on","from","and","or","my","i","we","want","need","know","district","details","detail","info","information","number","numbers","sir","madam","ok","okay","thanks","thank","you","hey","hi","hello","which","where","how","who","what","can","could","would","will","do","does","did","there"]);
+
+const NAME_TOKENS = new Set();
+(function () {
+  const add = s => norm(s).split(" ").forEach(w => { if (w && w.length > 2 && !FILLER.has(w)) NAME_TOKENS.add(w); });
+  for (const d of DATA) add(d.district);
+  for (const k of Object.keys(ALIASES)) add(k);
+  for (const k of Object.keys(TELUGU)) add(k);
+  for (const k of Object.keys(HINDI)) add(k);
+})();
+
+function districtStem(text) {
+  let t = " " + norm(text) + " ";
+  const names = [];
+  for (const d of DATA) names.push(norm(d.district));
+  for (const k of Object.keys(ALIASES)) names.push(norm(k));
+  for (const k of Object.keys(TELUGU)) names.push(norm(k));
+  for (const k of Object.keys(HINDI)) names.push(norm(k));
+  names.filter(Boolean).sort((a, b) => b.length - a.length).forEach(n => {
+    t = t.split(" " + n + " ").join(" ");
+  });
+  return t.replace(/\s+/g, " ").trim();
+}
+
+function districtIntent(text) {
+  const rest = districtStem(text);
+  if (!rest) return true;
+  if (LC_TOPIC.test(rest)) return true;
+  const words = rest.split(" ").filter(w => w && !FILLER.has(w) && w.length > 1);
+  if (!words.length) return true;
+  return words.every(w => NAME_TOKENS.has(w));
+}
+
+function verifiedDate(d, log) {
+  const hits = (log || []).filter(e => e.district === d.district && REACHED.includes(e.outcome)).map(e => e.date).sort();
+  return hits.length ? hits[hits.length - 1] : null;
+}
+function lastAttempt(d, log) {
+  const ds = (log || []).filter(e => e.district === d.district).map(e => e.date).sort();
+  return ds.length ? ds[ds.length - 1] : null;
+}
+
+function districtAnswer(d, log, te) {
+  const v = verifiedDate(d, log), a = lastAttempt(d, log);
+  if (te) {
+    const contact = (d.phone ? "ఈ కలెక్టరేట్ కార్యాలయానికి ప్రచురించిన ఫోన్ నంబర్ " + d.phone : "ఈ కలెక్టరేట్ కార్యాలయానికి ఫోన్ నంబర్ ప్రచురించబడలేదు")
+      + (d.email ? ", ప్రభుత్వ ఇమెయిల్ " + d.email : "")
+      + " (రెండూ 25 నవంబర్ 2026న తనిఖీ చేయబడ్డాయి). కమిటీ తన సొంత ఫోన్ నంబర్ లేదా ఇమెయిల్‌ను ప్రచురించలేదు: రెండు ప్రభుత్వ జాబితాలలో వ్యక్తుల వ్యక్తిగత నంబర్లే ఉన్నాయి, కాబట్టి ఈ పరికరం వాటిని ప్రచురించదు. ఇవి ప్రచురించిన నంబర్లు; 1 డిసెంబర్ 2026న ఈ నంబర్‌కు ఒకసారి కాల్ చేయబడింది, ఫలితం జిల్లా కార్డులో ఉంది.";
+    return {
+      reply:
+        teDist(d) + " స్థానిక కమిటీ కార్యాలయం: " + d.office + ". ఇది " + d.constituted +
+        "న ఏర్పాటు చేయబడింది (ఫైల్ " + d.file_no + "). శాఖ జాబితాలో ముద్రించిన అధ్యక్షురాలు/అధ్యక్షుడు: " + d.chair +
+        "; " + d.members + " మంది సభ్యులు జాబితాలో ఉన్నారు" + (d.members === 4 ? ", ఇది చట్టం నిర్దేశించిన ఐదుగురు సభ్యుల కంటే ఒకరు తక్కువ" : "") + ". " + contact,
+      source: "WDCW 33 జిల్లాల జాబితా; మహిళా భద్రతా విభాగం LC పట్టిక (2024). సంకలనం 14 Nov 2026.",
+      chips: ["కమిటీ స్పందించకపోతే ఏం చేయాలి?", teDist(d) + "లో ఫిర్యాదును ఎవరు చూస్తారు?"]
+    };
+  }
+  const contact = (d.phone ? "The office phone published for this Collectorate is " + d.phone : "No office landline is published for this Collectorate")
+    + (d.email ? ", and its government email is " + d.email : "")
+    + " (both checked on 25 November 2026). The committee itself publishes no telephone number or email: both government lists print individuals' personal numbers, which this tool does not reproduce. " + (callSay(d) ? "This number was called on 1 December 2026: " + callSay(d) + "." : "This number has not been called, and the card says so rather than assuming it works.");
+  return {
+    reply:
+      d.district + " Local Committee sits at " + d.office + ". It was constituted on " + d.constituted +
+      " (file " + d.file_no + "). The chairperson printed in the department's list is " + d.chair +
+      "; " + d.members + " members are listed" + (d.members === 4 ? ", which is one short of the five the Act requires" : "") + ". " + contact,
+    source: "WDCW 33-district list; Women Safety Wing LC table (2024). Compiled 14 Nov 2026.",
+    chips: ["What if the committee does not respond?", "Who handles a complaint in " + d.district + "?"]
+  };
+}
+
+/* Hindi answers. The page's Telugu path lives inside answer(); this mirrors the same
+   fixed branches for Devanagari input or when the page is set to Hindi. */
+function hiAnswer(text, log) {
+  const t = norm(text);
+  const d = findDistrict(text, log);
+
+  if (!t) return {
+    reply: "तेलंगाना के 33 ज़िलों में से कोई ज़िला पूछें, या पूछें कि स्थानीय समिति क्या है।",
+    source: null,
+    chips: ["खम्मम", "हैदराबाद", "स्थानीय समिति क्या है?"]
+  };
+
+  if (/उत्पीड़न|छेड़छाड़|शोषण|शिकायत|शिकायत करना|दुर्व्यवहार|हिंसा|यौन/.test(t) && !d) {
+    return {
+      reply: "मैं शिकायतें नहीं लेता और आपके बारे में, आपके दफ़्तर के बारे में या क्या हुआ इसकी कोई जानकारी नहीं माँगता — यह उपकरण केवल दफ़्तरों के पते जानता है। " +
+             "दस से कम कर्मचारियों वाले दफ़्तरों की शिकायतें, और वे मामले जिनमें शिकायत नियोक्ता के ख़िलाफ़ हो, स्थानीय समिति सुनती है। " +
+             "आप अपने ज़िले के ज़िला अधिकारी (ज़िला कलेक्टर) से संपर्क कर सकते हैं, हेल्पलाइन 181 पर कॉल कर सकते हैं, या ज़िला विधिक सेवा प्राधिकरण से मिल सकते हैं। " +
+             "अगर सुरक्षित लगे, तो यूनियन या श्रमिक समूह के साथ जाना अकेले जाने से आम तौर पर अधिक सुरक्षित है।",
+      source: "POSH अधिनियम 2013, धारा 6; तेलंगाना WCDW। यह सामान्य जानकारी है, कानूनी सलाह नहीं।",
+      chips: ["खम्मम", "स्थानीय समिति क्या है?", "अगर समिति जवाब न दे तो क्या करें?"]
+    };
+  }
+
+  if (/जवाब नहीं|जवाब न दे|जवाब देने|कोई जवाब|देरी|लंबित|लटक|अनदेखा|एस्केलेट/.test(t)) {
+    return {
+      reply: "नोडल अधिकारी को शिकायत सात दिनों के भीतर स्थानीय समिति को भेजनी होती है — यह अधिनियम की धारा 6(2) का कर्तव्य है। " +
+             "समिति को जवाब देने की कोई समय-सीमा अधिनियम में नहीं है, और कोई वैधानिक एस्केलेशन रास्ता भी नहीं है। " +
+             "तारीख़ डालकर ज़िला अधिकारी को अनुवर्ती पत्र भेजना, और राज्य महिला आयोग या हेल्पलाइन 181 को प्रति भेजना, एक उचित कदम है, पर यह कानूनी अधिकार नहीं, व्यावहारिक चुनाव है।",
+      source: "POSH अधिनियम 2013, धारा 6(2)।",
+      chips: ["ज़िला अधिकारी कौन है?", "कौन से ज़िले सत्यापित हैं?"]
+    };
+  }
+
+  if (/ज़िला अधिकारी|जिला अधिकारी|कलेक्टर|ज़िलाधिकारी/.test(t) && !d) {
+    return {
+      reply: "ज़िला अधिकारी उस ज़िले के ज़िला कलेक्टर या ज़िला मजिस्ट्रेट होते हैं; धारा 5 के तहत राज्य उन्हें नामित करता है, और धारा 6 के तहत वे स्थानीय समिति का गठन करते हैं। वे हर ब्लॉक, तहसील और वार्ड में शिकायतें लेने के लिए एक नोडल अधिकारी भी नामित करते हैं।",
+      source: "POSH अधिनियम 2013, धाराएँ 5–6।",
+      chips: ["खम्मम", "अगर समिति जवाब न दे तो क्या करें?"]
+    };
+  }
+
+  if (/क्या है|क्या होती|मतलब|समझाएँ|समझाइए|परिभाषा/.test(t) &&
+      /समिति|स्थानीय समिति|\blc\b|\bposh\b/.test(t) && !d) {
+    return {
+      reply: "स्थानीय समिति POSH अधिनियम, 2013 के तहत ज़िला स्तर की संस्था है। यह दस से कम कर्मचारियों वाले दफ़्तरों की यौन उत्पीड़न शिकायतें सुनती है, और वे मामले भी जिनमें शिकायत नियोक्ता के ख़िलाफ़ हो — यानी उन महिलाओं के लिए रास्ता जिनके पास आंतरिक समिति नहीं है। " +
+             "धारा 7 के अनुसार: सामाजिक कार्य में प्रतिष्ठित महिला अध्यक्ष, महिलाओं के मुद्दों पर काम करने वाले संगठनों से दो सदस्य, ब्लॉक या वार्ड स्तर से एक महिला, और ज़िला महिला एवं बाल विकास अधिकारी पदेन सदस्य।",
+      source: "POSH अधिनियम 2013, धाराएँ 6–7. 6 मई 2016 तक इसे स्थानीय शिकायत समिति कहा जाता था।",
+      chips: ["खम्मम", "कौन से ज़िले सत्यापित हैं?", "अगर समिति जवाब न दे तो क्या करें?"]
+    };
+  }
+
+  if (/सत्यापित|जाँचा|कितने ज़िले|कितनी प्रगति|स्थिति/.test(t) && !d) {
+    const n = DATA.filter(x => x.phone && x.email).length;
+    return {
+      reply: "33 में से " + n + " ज़िलों के पास कलेक्ट्रेट दफ़्तर का सरकारी फ़ोन नंबर और सरकारी ईमेल है; हर एक सरकारी पेज से लिया गया और 25 नवंबर 2026 को जाँचा गया। समितियाँ ख़ुद अपना कोई फ़ोन नंबर या ईमेल प्रकाशित नहीं करतीं। ये प्रकाशित रास्ते हैं, जाँचे गए नहीं: इस परियोजना ने किसी दफ़्तर को कॉल या ईमेल नहीं किया।",
+      source: "ज़िला कार्डों पर संपर्क रजिस्टर; सरकारी पेज 25 नवंबर 2026 को जाँचे गए।",
+      chips: ["खम्मम", "स्थानीय समिति क्या है?"]
+    };
+  }
+
+  if (d && districtIntent(text)) {
+    const contact = (d.phone ? "इस कलेक्ट्रेट दफ़्तर के लिए प्रकाशित फ़ोन नंबर " + d.phone : "इस कलेक्ट्रेट दफ़्तर का कोई फ़ोन नंबर प्रकाशित नहीं")
+      + (d.email ? ", सरकारी ईमेल " + d.email : "")
+      + " (दोनों 25 नवंबर 2026 को जाँचे गए)। समिति ने अपना कोई फ़ोन या ईमेल प्रकाशित नहीं किया: दोनों सरकारी सूचियों में व्यक्तियों के निजी नंबर छपे हैं, इसलिए यह उपकरण उन्हें नहीं दिखाता। ये प्रकाशित नंबर हैं, इस उपकरण से जाँचे गए नहीं।";
+    return {
+      reply:
+        hiDist(d) + " स्थानीय समिति का दफ़्तर: " + d.office + "। इसका गठन " + d.constituted +
+        " को हुआ (फ़ाइल " + d.file_no + ")। विभाग की सूची में छपे अध्यक्ष: " + d.chair +
+        "; " + d.members + " सदस्य सूची में हैं" + (d.members === 4 ? ", यानी अधिनियम के पाँच से एक कम" : "") + ". " + contact,
+      source: "WDCW 33 ज़िलों की सूची; महिला सुरक्षा विंग LC तालिका (2024)। संकलन 14 Nov 2026.",
+      chips: ["अगर समिति जवाब न दे तो क्या करें?", hiDist(d) + " में शिकायत कौन देखता है?"]
+    };
+  }
+
+  if (d) {
+    return {
+      reply: hiDist(d) + " मेरी सूची में है, पर मेरे पास केवल स्थानीय समिति का रिकॉर्ड है: दफ़्तर का पता, गठन की तारीख़, विभाग की सूची में छपा अध्यक्ष, सदस्यों की संख्या, और क्या कोई उस दफ़्तर तक पहुँचा। " +
+             "इसके बाहर किसी बात का मेरे पास सत्यापित जवाब नहीं है, इसलिए मैं अनुमान नहीं लगाऊँगा। " +
+             hiDist(d) + " की स्थानीय समिति के बारे में पूछें, मैं वह रिकॉर्ड दिखाऊँगा।",
+      source: null,
+      chips: ["खम्मम", "स्थानीय समिति क्या है?", "अगर समिति जवाब न दे तो क्या करें?"]
+    };
+  }
+
+  return {
+    reply: "उसका मेरे पास सत्यापित जवाब नहीं है। मेरे पास तेलंगाना के 33 ज़िलों का रिकॉर्ड ही है, इसलिए मैं अनुमान नहीं लगाऊँगा। " +
+           "किसी ज़िले का नाम बताएँ — मैं उसका समिति दफ़्तर, गठन की तारीख़ और क्या कोई वहाँ पहुँचा, दिखाऊँगा। अगर आपका ज़िला सूची में नहीं है, तो समिति बनाने वाले अधिकारी ज़िला अधिकारी (ज़िला कलेक्टर) हैं।",
+    source: null,
+    chips: ["खम्मम", "हैदराबाद", "स्थानीय समिति क्या है?"]
+  };
+}
+
+function answer(text, log) {
+  const t = norm(text);
+  const lang = scriptLang(text) || LANG;
+  if (lang === "hi") return hiAnswer(text, log);
+  const d = findDistrict(text, log);
+  const te = lang === "te";
+
+  if (!t) return te
+    ? { reply: "తెలంగాణలోని 33 జిల్లాల్లో ఏదైనా జిల్లా పేరు అడగండి, లేదా స్థానిక కమిటీ అంటే ఏమిటో అడగండి.", source: null, chips: ["ఖమ్మం","హైదరాబాద్","స్థానిక కమిటీ అంటే ఏమిటి?"] }
+    : { reply: "Ask me about any of the 33 districts, or ask what a Local Committee is.", source: null, chips: ["Khammam","Hyderabad","What is a Local Committee?"] };
+
+  if (/harass|harassment|abuse|molest|touched|complaint about|file a complaint|filing a complaint|make a complaint|register a complaint|how to complain|report harassment|వేధింపు|వేధిస్త|హింస|లైంగిక|ఫిర్యాదు/.test(t) && !d) {
+    return te ? {
+      reply: "నేను ఫిర్యాదులు స్వీకరించను, మీ గురించి, మీ కార్యాలయం గురించి లేదా ఏమి జరిగిందో వివరాలు అడగను — ఈ పరికరానికి కార్యాలయాల చిరునామాలు మాత్రమే తెలుసు. " +
+             "పది మందికంటే తక్కువ ఉద్యోగులు ఉన్న కార్యాలయాల్లో, లేదా యజమాని మీదే ఫిర్యాదు అయిన సందర్భాల్లో, స్థానిక కమిటీ ఫిర్యాదును విచారిస్తుంది. " +
+             "మీరు మీ జిల్లా జిల్లా అధికారిని (జిల్లా కలెక్టర్) సంప్రదించవచ్చు, హెల్ప్‌లైన్ 181కు కాల్ చేయవచ్చు, లేదా జిల్లా న్యాయ సేవల ప్రాధికార సంస్థను సంప్రదించవచ్చు. " +
+             "సాధ్యమైతే, యూనియన్ లేదా కార్మిక సంఘం వారితో కలిసి వెళ్లడం ఒంటరిగా వెళ్లడంకంటే సాధారణంగా సురక్షితం.",
+      source: "POSH చట్టం 2013, సెక్షన్ 6; తెలంగాణ WCDW. ఇది సాధారణ సమాచారం మాత్రమే, చట్టపరమైన సలహా కాదు.",
+      chips: ["ఖమ్మం","స్థానిక కమిటీ అంటే ఏమిటి?","కమిటీ స్పందించకపోతే ఏం చేయాలి?"]
+    } : {
+      reply: "I do not take complaints and I do not ask for any details about you, your workplace or what happened — this tool only knows where the offices are. " +
+             "A Local Committee hears complaints from workplaces with fewer than ten employees, and from cases where the complaint is against the employer. " +
+             "You can reach the District Officer (the District Collector) for your district, call Helpline 181, or approach the District Legal Services Authority. " +
+             "If it is safe to do so, a union or a workers' collective can accompany you, which is usually safer than going alone.",
+      source: "POSH Act 2013, s.6; Telangana WCDW. This is general information, not legal advice.",
+      chips: ["Khammam","What is a Local Committee?","What if the committee does not respond?"]
+    };
+  }
+
+  if (/not respond|no response|ignore|nothing happen|waiting|delay|escalat|స్పందించక|సమాధానం రావడం లేదు|ఆలస్యం/.test(t)) {
+    return te ? {
+      reply: "నోడల్ అధికారి ఫిర్యాదును ఏడు రోజుల లోపు స్థానిక కమిటీకి పంపాలి — ఇది చట్టంలోని సెక్షన్ 6(2) ప్రకారం విధి. " +
+             "కమిటీ ఎంత సమయంలో స్పందించాలనే గడువును చట్టం నిర్దేశించలేదు, చట్టబద్ధమైన పైఅధికార మార్గమూ లేదు. " +
+             "తేదీతో కూడిన తదుపరి విజ్ఞాపనను జిల్లా అధికారికి పంపడం, మరియు రాష్ట్ర మహిళా కమిషన్ లేదా హెల్ప్‌లైన్ 181కు నకలు ఇవ్వడం సహేతుకమైన చర్య, కానీ ఇది చట్టపరమైన హక్కు కాదు.",
+      source: "POSH చట్టం 2013, సెక్షన్ 6(2).",
+      chips: ["జిల్లా అధికారి ఎవరు?", "ఎన్ని జిల్లాలు ధృవీకరించబడ్డాయి?"]
+    } : {
+      reply: "The nodal officer must forward a complaint to the Local Committee within seven days — that duty is in Section 6(2) of the Act. " +
+             "The Act sets no deadline for the committee itself to reply, and there is no statutory escalation route. " +
+             "Sending a dated follow-up to the District Officer, and copying the State Commission for Women or Helpline 181, is a reasonable step, but it is a practical choice, not a legal entitlement.",
+      source: "POSH Act 2013, s.6(2).",
+      chips: ["Who is the District Officer?", "Which districts are verified?"]
+    };
+  }
+
+  if (/district officer|collector|జిల్లా అధికారి|కలెక్టర్/.test(t) && !d) {
+    return te ? {
+      reply: "జిల్లా అధికారి అంటే ఆ జిల్లా జిల్లా కలెక్టర్ లేదా జిల్లా మేజిస్ట్రేట్. సెక్షన్ 5 ప్రకారం రాష్ట్రం వారిని నియమిస్తుంది, సెక్షన్ 6 ప్రకారం వారు స్థానిక కమిటీని ఏర్పాటు చేస్తారు. ప్రతి బ్లాక్, తాలూకా, వార్డులో ఫిర్యాదులు స్వీకరించడానికి ఒక నోడల్ అధికారిని కూడా వారు నియమిస్తారు.",
+      source: "POSH చట్టం 2013, సెక్షన్లు 5–6.",
+      chips: ["ఖమ్మం","కమిటీ స్పందించకపోతే ఏం చేయాలి?"]
+    } : {
+      reply: "The District Officer is the District Collector or District Magistrate of that district; under Section 5 the state notifies them, and under Section 6 they constitute the Local Committee. They also nominate one nodal officer in every block, taluka and ward to receive complaints.",
+      source: "POSH Act 2013, ss.5-6.",
+      chips: ["Khammam","What if the committee does not respond?"]
+    };
+  }
+
+  if (/what is|what are|whats|what's|meaning|define|explain|స్థానిక కమిటీ అంటే|స్థానిక ఫిర్యాదుల కమిటీ|వివరించ/.test(t) &&
+      /local committee|local committees|local complaints committee|\blc\b|\bposh\b|స్థానిక కమిటీ|స్థానిక ఫిర్యాదుల కమిటీ/.test(t) && !d) {
+    return te ? {
+      reply: "స్థానిక కమిటీ అనేది POSH చట్టం, 2013 ప్రకారం జిల్లా స్థాయిలో ఉన్న సంస్థ. పది మందికంటే తక్కువ ఉద్యోగులు ఉన్న కార్యాలయాల్లో లైంగిక వేధింపుల ఫిర్యాదులను, మరియు యజమాని మీదే ఫిర్యాదు అయిన సందర్భాలను ఇది విచారిస్తుంది — అంతర్గత కమిటీ లేని మహిళలకు ఇది మార్గం. " +
+             "సెక్షన్ 7 ప్రకారం: సామాజిక సేవలో పేరొందిన మహిళ అధ్యక్షురాలిగా, మహిళా సమస్యలపై పనిచేసే స్వచ్ఛంద సంస్థల నుంచి ఇద్దరు సభ్యులు, బ్లాక్ లేదా వార్డు స్థాయి నుండి ఒక మహిళ, మరియు జిల్లా మహిళా శిశు అభివృద్ధి అధికారి పదవీరీత్యా సభ్యురాలిగా ఉండాలి.",
+      source: "POSH చట్టం 2013, సెక్షన్లు 6–7. 6 మే 2016 వరకు దీనిని స్థానిక ఫిర్యాదుల కమిటీ అని పిలిచేవారు.",
+      chips: ["ఖమ్మం","ఎన్ని జిల్లాలు ధృవీకరించబడ్డాయి?","కమిటీ స్పందించకపోతే ఏం చేయాలి?"]
+    } : {
+      reply: "A Local Committee is the district-level body under the POSH Act, 2013. It hears complaints of sexual harassment from workplaces with fewer than ten employees, and from cases where the complaint is against the employer — the women who have no Internal Committee to go to. " +
+             "Section 7 requires a chairperson who is an eminent woman in social work, two members from NGOs or associations working on women's issues, one woman from the block or ward level, and the district women and child development officer as an ex-officio member.",
+      source: "POSH Act 2013, ss.6-7. The body was called the Local Complaints Committee until the renaming of 6 May 2016.",
+      chips: ["Khammam","Which districts are verified?","What if the committee does not respond?"]
+    };
+  }
+
+  if (/verified|tested|how many|status|progress|ఎన్ని జిల్లాలు|ధృవీకర/.test(t) && !d) {
+    const n = DATA.filter(x => x.phone && x.email).length;
+    return te ? {
+      reply: "33 జిల్లాల్లో " + n + " జిల్లాలకు కలెక్టరేట్ కార్యాలయం యొక్క అధికారిక ఫోన్ నంబర్ మరియు ప్రభుత్వ ఇమెయిల్ ఉన్నాయి; ప్రతి ఒక్కటి ప్రభుత్వ పేజీ నుంచి తీసుకోబడి 25 నవంబర్ 2026న తనిఖీ చేయబడింది. కమిటీలు తమ సొంత ఫోన్ నంబర్ లేదా ఇమెయిల్‌ను ప్రచురించవు. 1 డిసెంబర్ 2026న ప్రతి జిల్లా మార్గానికి ఒకసారి కాల్ చేయబడింది: 22 కాల్స్ తప్పు నంబర్ లేదా తప్పు కార్యాలయానికి చేరాయి, 6 కార్యాలయాలు కమిటీని నిర్ధారించలేకపోయాయి, 4 రింగ్ అయి ఎవరూ ఎత్తలేదు, 1 నిర్ధారించింది.",
+      source: "జిల్లా కార్డులపై ఉన్న సంప్రదింపు నమోదు; ప్రభుత్వ పేజీలు 25 నవంబర్ 2026న తనిఖీ చేయబడ్డాయి.",
+      chips: ["ఖమ్మం","స్థానిక కమిటీ అంటే ఏమిటి?"]
+    } : {
+      reply: n + " of 33 districts have an official Collectorate landline and a government email, each traced to a government page and checked on 25 November 2026. The committees themselves publish no telephone number or email. Every district route was called once on 1 December 2026: 22 calls reached a wrong number or the wrong office, 6 reached an office that could not confirm the committee, 4 rang with no answer, and 1 confirmed it.",
+      source: "Contact register on the district cards; government pages checked 25 Nov 2026.",
+      chips: ["Khammam","What is a Local Committee?"]
+    };
+  }
+
+  if (d && districtIntent(text)) {
+    return districtAnswer(d, log, te);
+  }
+
+  if (d) {
+    return te ? {
+      reply: teDist(d) + " నా జాబితాలో ఉంది, కానీ నా వద్ద స్థానిక కమిటీ వివరాలు మాత్రమే ఉన్నాయి: కార్యాలయ చిరునామా, ఏర్పాటు తేదీ, శాఖ జాబితాలో ముద్రించిన అధ్యక్షురాలు/అధ్యక్షుడు, సభ్యుల సంఖ్య, మరియు ఆ కార్యాలయాన్ని ఎవరైనా చేరుకున్నారో లేదో. వీటికి బయటి విషయాలకు నా వద్ద ధృవీకరించిన సమాధానం లేదు, కాబట్టి ఊహించను. " +
+             teDist(d) + " స్థానిక కమిటీ గురించి అడగండి, ఆ వివరాలు చూపిస్తాను.",
+      source: null,
+      chips: ["ఖమ్మం","స్థానిక కమిటీ అంటే ఏమిటి?","కమిటీ స్పందించకపోతే ఏం చేయాలి?"]
+    } : {
+      reply: d.district + " is in my list, but I only hold Local Committee records for the 33 districts: the office address, the date it was constituted, the chairperson and member count as printed in the department's list, and whether anyone has reached that office. I do not have a verified answer to anything outside that, so I will not guess. " +
+             "Ask me about the Local Committee in " + d.district + " and I will show you those records.",
+      source: null,
+      chips: ["Khammam","What is a Local Committee?","What if the committee does not respond?"]
+    };
+  }
+
+  return te ? {
+    reply: "దానికి నా వద్ద ధృవీకరించిన సమాధానం లేదు. తెలంగాణలోని 33 జిల్లాలకు సంబంధించిన వివరాలు మాత్రమే నా వద్ద ఉన్నాయి, కాబట్టి ఊహించను. " +
+           "ఒక జిల్లా పేరు చెప్పండి — దాని కమిటీ కార్యాలయం, ఏర్పాటు తేదీ, మరియు ఎవరైనా దాన్ని చేరుకున్నారో నేను చూపిస్తాను. మీ జిల్లా ఈ జాబితాలో లేకపోతే, కమిటీని ఏర్పాటు చేసేది జిల్లా అధికారి (జిల్లా కలెక్టర్).",
+    source: null,
+    chips: ["ఖమ్మం","హైదరాబాద్","స్థానిక కమిటీ అంటే ఏమిటి?"]
+  } : {
+    reply: "I do not have a verified answer for that. I hold records for the 33 districts of Telangana and nothing else, so I will not guess. " +
+           "Name a district and I will show its committee office, the date it was constituted and whether anyone has reached it. If your district is not listed, the District Officer (District Collector) is the authority who constitutes the committee.",
+    source: null,
+    chips: ["Khammam","Hyderabad","What is a Local Committee?"]
+  };
+}
+/* ENGINE-END */
+
+/* Compliance dashboard. The chairperson basis is taken from the dataset workbook's
+   District Summary sheet, which records whether the list names a government officer,
+   a non-official woman, or only an office address. */
+const CHAIR_GOV = {"Hyderabad":1,"Jangaon":1,"Jayashankar Bhupalpally":1,"Kamareddy":1,"Karimnagar":1,"Kumram Bheem Asifabad":1,"Mahabubnagar":1,"Medchal-Malkajgiri":1,"Nirmal":1,"Nizamabad":1,"Siddipet":1,"Suryapet":1};
+const CHAIR_NONOFF = {"Adilabad":1,"Jogulamba Gadwal":1,"Khammam":1,"Nagarkurnool":1};
+const DASH = { key: "district", dir: 1 };
+
+function dashRows() {
+  return DATA.map(d => {
+    const yrs = yearsSince(d.constituted_iso);
+    return { d: d, yrs: yrs, over: yrs > 3, short: d.members < 5, gov: !!CHAIR_GOV[d.district], n: concerns(d) };
+  });
+}
+function dashVal(r, key) {
+  if (key === "district") return r.d.district.toLowerCase();
+  if (key === "constituted") return r.d.constituted_iso;
+  if (key === "years") return r.yrs;
+  if (key === "members") return r.d.members;
+  if (key === "chair") return r.gov ? 2 : (CHAIR_NONOFF[r.d.district] ? 0 : 1);
+  if (key === "grade") return r.n;
+  return 0;
+}
+function renderDash() {
+  const rows = dashRows().sort((a, b) => {
+    const va = dashVal(a, DASH.key), vb = dashVal(b, DASH.key);
+    if (va < vb) return -1 * DASH.dir;
+    if (va > vb) return 1 * DASH.dir;
+    return a.d.district.localeCompare(b.d.district);
+  });
+  const tb = document.getElementById("dashrows");
+  tb.innerHTML = rows.map(r => {
+    const chair = r.gov ? '<span class="badge no">' + t("badge.govt") + '</span>'
+      : CHAIR_NONOFF[r.d.district] ? '<span class="badge ok">' + t("badge.nonofficial") + '</span>'
+      : '<span class="badge none">' + t("badge.officeonly") + '</span>';
+    return '<tr class="' + (r.over ? 'over' : '') + '" data-d="' + r.d.district.replace(/"/g, '&quot;') + '">' +
+      '<td class="dcol">' + r.d.district + '</td>' +
+      '<td>' + r.d.constituted + '</td>' +
+      '<td class="num">' + r.yrs.toFixed(1) + '</td>' +
+      '<td class="num">' + r.d.members + (r.short ? ' <span class="badge flag">' + t("badge.short") + '</span>' : '') + '</td>' +
+      '<td>' + chair + '</td>' +
+      '<td class="num">' + concernPill(r.n) + '</td>' +
+      '<td>' + (r.d.phone || '<span class="np">' + t("th.nophone") + '</span>') + '</td>' +
+      '<td>' + (r.d.email || '<span class="np">' + t("th.noemail") + '</span>') + '</td>' +
+      '</tr>';
+  }).join("");
+  Array.prototype.forEach.call(tb.querySelectorAll("tr"), tr => {
+    tr.onclick = () => {
+      const name = tr.getAttribute("data-d");
+      OPEN_D = name;
+      document.getElementById("q").value = name;
+      render(name);
+      const first = document.getElementById("list").querySelector(".card");
+      if (first) first.classList.add("open");
+      document.getElementById("list").scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("#dashtable thead th[data-sort]"), th => {
+    const on = th.getAttribute("data-sort") === DASH.key;
+    th.classList.toggle("sorted", on);
+    const old = th.querySelector(".ar");
+    if (old) old.parentNode.removeChild(old);
+    if (on) th.insertAdjacentHTML("beforeend", '<span class="ar">' + (DASH.dir === 1 ? '\u25B2' : '\u25BC') + '</span>');
+  });
+}
+function refreshDash() {
+  const n = DATA.length;
+  const past = DATA.filter(d => yearsSince(d.constituted_iso) > 3).length;
+  const short = DATA.filter(d => d.members < 5).length;
+  const gov = DATA.filter(d => CHAIR_GOV[d.district]).length;
+  const phone = 0; /* neither source prints an office telephone number for any of the 33 */
+  document.getElementById("k-tenure").innerHTML = past + '<small> ' + ofWord() + ' ' + n + '</small>';
+  document.getElementById("k-short").innerHTML = short + '<small> ' + ofWord() + ' ' + n + '</small>';
+  document.getElementById("k-chair").innerHTML = gov + '<small> ' + ofWord() + ' ' + n + '</small>';
+  document.getElementById("k-phone").innerHTML = phone + '<small> ' + ofWord() + ' ' + n + '</small>';
+}
+function dashInit() {
+  Array.prototype.forEach.call(document.querySelectorAll("#dashtable thead th[data-sort]"), th => {
+    th.onclick = () => {
+      const k = th.getAttribute("data-sort");
+      if (DASH.key === k) { DASH.dir = -DASH.dir; } else { DASH.key = k; DASH.dir = 1; }
+      renderDash();
+    };
+  });
+  refreshDash();
+  renderDash();
+}
+
+const TARGETS = ["Hyderabad", "Rangareddy", "Medchal-Malkajgiri", "Warangal", "Khammam"];
+const KEY = "lc_test_log_v1";
+let log = [];
+try { log = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { log = []; }
+const save = () => localStorage.setItem(KEY, JSON.stringify(log));
+
+const $ = id => document.getElementById(id);
+const msgs = $("msgs"), chips = $("chips"), ask = $("ask"), list = $("list");
+
+function bubble(kind, text, src) {
+  const wrap = document.createElement("div");
+  wrap.className = "msg " + kind;
+  const span = document.createElement("span");
+  span.textContent = text;
+  wrap.appendChild(span);
+  if (src) { const s = document.createElement("div"); s.className = "src"; s.textContent = (/[\u0C00-\u0C7F]/.test(text || "") ? "మూలం: " : "Source: ") + src; wrap.appendChild(s); }
+  msgs.appendChild(wrap);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function setChips(items) {
+  chips.innerHTML = "";
+  (items || []).forEach(c => {
+    const b = document.createElement("button");
+    b.textContent = c;
+    b.onclick = () => run(c);
+    chips.appendChild(b);
+  });
+}
+
+function run(text) {
+  if (!text.trim()) return;
+  bubble("user", text);
+  const a = answer(text, log);
+  setTimeout(() => { bubble("bot", a.reply, a.source); setChips(a.chips); }, 120);
+}
+
+$("send").onclick = () => { run(ask.value); ask.value = ""; };
+ask.addEventListener("keydown", e => { if (e.key === "Enter") { run(ask.value); ask.value = ""; } });
+
+
+/* ---- contact test tracker, CSV export, shareable district links ---- */
+var METHODS = [["call", "method.call"], ["email", "method.email"], ["visit", "method.visit"]];
+var OUTCOMES = [["answered", "out.answered"], ["email reply", "out.email reply"], ["noanswer", "out.noanswer"],
+  ["wrong", "out.wrong"], ["bounced", "out.bounced"], ["unconfirmed", "out.unconfirmed"]];
+function options(list) {
+  return list.map(function (x) { return '<option value="' + x[0] + '">' + t(x[1]) + '</option>'; }).join("");
+}
+function esc(v) {
+  return String(v).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function today() {
+  var d = new Date();
+  var m = String(d.getMonth() + 1); if (m.length < 2) m = "0" + m;
+  var day = String(d.getDate()); if (day.length < 2) day = "0" + day;
+  return d.getFullYear() + "-" + m + "-" + day;
+}
+function logEntriesHTML(d) {
+  var mine = [];
+  log.forEach(function (e, i) { if (e.district === d.district) mine.push({ e: e, i: i }); });
+  if (!mine.length) return '<p class="loghint" style="margin:10px 0 0">' + t("log.none") + '</p>';
+  mine.sort(function (a, b) { return a.e.date < b.e.date ? 1 : -1; });
+  return mine.map(function (x) {
+    return '<div class="entry"><span><span class="edate">' + esc(x.e.date) + '</span> &middot; <span class="eout">' +
+      t("out." + x.e.outcome) + '</span>' + (x.e.note ? ' <span class="enote">&mdash; ' + esc(x.e.note) + '</span>' : '') +
+      '</span><button type="button" class="del" data-i="' + x.i + '">' + t("log.remove") + '</button></div>';
+  }).join("");
+}
+function wireTracker(el, d) {
+  var add = el.querySelector(".addlog");
+  if (add) add.onclick = function (e) {
+    e.stopPropagation();
+    var date = el.querySelector(".ld").value || today();
+    var method = el.querySelector(".lm").value;
+    var outcome = el.querySelector(".lo").value;
+    var note = (el.querySelector(".ln").value || "").replace(/\s+/g, " ").trim().slice(0, 120);
+    log.push({ district: d.district, date: date, method: method, outcome: outcome, note: note });
+    save(); refreshStats(); render();
+  };
+  var copy = el.querySelector(".copylink");
+  if (copy) copy.onclick = function (e) { e.stopPropagation(); copyDistrictLink(d.district, copy); };
+  Array.prototype.forEach.call(el.querySelectorAll(".entry .del"), function (b) {
+    b.onclick = function (e) {
+      e.stopPropagation();
+      var i = parseInt(b.getAttribute("data-i"), 10);
+      if (!isNaN(i)) { log.splice(i, 1); save(); refreshStats(); render(); }
+    };
+  });
+}
+function copyDistrictLink(name, btn) {
+  var d = districtByName(name);
+  var url = location.href.split("?")[0].split("#")[0] + "?d=" + encodeURIComponent(name);
+  var msg = (d ? d.district + " Local Committee: " + d.office + (d.phone ? ", " + d.phone : "") + ". " : "") + url;
+  var old = btn.textContent;
+  var done = function () { btn.textContent = t("log.copied"); setTimeout(function () { btn.textContent = t("log.copy"); }, 2200); };
+  var fallback = function () {
+    var ta = document.createElement("textarea");
+    ta.value = msg; ta.setAttribute("readonly", "");
+    ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch (err) {}
+    document.body.removeChild(ta);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(msg).then(done, function () { fallback(); done(); });
+  } else { fallback(); done(); }
+}
+function csvCell(v) { return '"' + String(v === null || v === undefined ? "" : v).replace(/"/g, '""') + '"'; }
+function csvText(rows) {
+  return "\ufeff" + rows.map(function (r) { return r.map(csvCell).join(","); }).join("\r\n") + "\r\n";
+}
+function downloadAllCSV() {
+  var head = ["District", "Committee office", "Date constituted", "File number", "Chairperson as printed",
+    "Members listed", "Published checks failed (of 3)", "Chairperson status",
+    "Collectorate phone (official)", "Government email (official)", "Contact test", "Last contact test date"];
+  var rows = [head].concat(DATA.map(function (d) {
+    var vd = verifiedDate(d, log), la = lastAttempt(d, log);
+    return [d.district, d.office, d.constituted, d.file_no, d.chair, d.members, concerns(d),
+      CHAIR_GOV[d.district] ? "Government post" : CHAIR_NONOFF[d.district] ? "Non-official" : "Not clear from the list",
+      d.phone || "", d.email || "",
+      vd ? "Reached " + vd : la ? "Attempted " + la + ", not reached" : "Not tested",
+      la || ""];
+  }));
+  download("POSH-Pulse_Telangana_LC_33_Districts.csv", csvText(rows), "text/csv;charset=utf-8");
+}
+function downloadLogCSV() {
+  var head = ["District", "Date", "How tried", "Outcome", "Outcome label", "Note"];
+  var rows = [head].concat(log.map(function (e) {
+    return [e.district, e.date, (METHODS.filter(function (m) { return m[0] === e.method; })[0] || ["", e.method])[1],
+      e.outcome, t("out." + e.outcome), e.note || ""];
+  }));
+  download("POSH-Pulse_Contact_Test_Log.csv", csvText(rows), "text/csv;charset=utf-8");
+}
+function setTitle() {
+  var base = "Local Committee Finder & Tracker — Telangana";
+  document.title = OPEN_D ? OPEN_D + " — " + base : base;
+}
+function districtFromURL() {
+  try {
+    var p = new URLSearchParams(location.search).get("d");
+    if (!p) return null;
+    var d = districtByName(p);
+    if (!d) {
+      var hit = DATA.filter(function (x) { return matchesSearch(x, p); });
+      d = hit.length === 1 ? hit[0] : null;
+    }
+    return d ? d.district : null;
+  } catch (e) { return null; }
+}
+
+function officialCall(d) {
+  const c = CALLS[d.district];
+  if (!c) return '<span class="pending">' + t("call.none") + '</span>';
+  const cls = c === "answered" ? "verified" : "pending";
+  return '<span class="' + cls + '">' + CALL_DATE + ' &middot; ' + t("call." + c) + '</span>';
+}
+
+function card(d) {
+  const el = document.createElement("div");
+  el.className = "card";
+  el.setAttribute("data-d", d.district);
+  const n = concerns(d);
+  const vd = verifiedDate(d, log), la = lastAttempt(d, log);
+  const cbadge = vd
+    ? '<span class="badge ok">' + t("card.reached").replace("{d}", vd) + '</span>'
+    : la
+      ? '<span class="badge no">' + t("card.attempted").replace("{d}", la) + '</span>'
+      : '<span class="badge ok">' + t("card.contactbadge") + '</span>';
+  const flag = d.members === 4 ? '<span class="badge flag">' + t("card.shortflag") + '</span>' : '';
+  el.innerHTML =
+    '<div class="head"><span class="dname">' + d.district + flag + '</span><span class="dmeta">' + d.constituted + '</span></div>' +
+    '<div class="body">' +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 4px">' +
+        cbadge +
+        '<span class="cpill c' + n + '">' + t("card.concerns") + ' ' + n + ' / 3</span>' +
+      '</div>' +
+      '<dl>' +
+        '<dt>' + t("card.office") + '</dt><dd>' + d.office + '</dd>' +
+        '<dt>' + t("card.date") + '</dt><dd>' + d.constituted + '</dd>' +
+        '<dt>' + t("card.file") + '</dt><dd>' + d.file_no + '</dd>' +
+        '<dt>' + t("card.chair") + '</dt><dd>' + d.chair + '</dd>' +
+        '<dt>' + t("card.members") + '</dt><dd>' + d.members + '</dd>' +
+        '<dt>' + t("card.phone") + '</dt><dd>' + (d.phone || '<span class="pending">' + t("th.nophone") + '</span>') + '</dd>' +
+        '<dt>' + t("card.email") + '</dt><dd>' + (d.email || '<span class="pending">' + t("th.noemail") + '</span>') + '</dd>' +
+        '<dt>' + t("card.checked") + '</dt><dd>' + officialCall(d) + (vd ? ' <span class="verified">&middot; ' + t("card.reached").replace("{d}", vd) + '</span>' : '') + '</dd>' +
+      '</dl>' +
+      '<div class="cardtools"><button type="button" class="copylink">' + t("log.copy") + '</button></div>' +
+      '<div class="logbox">' +
+        '<h3>' + t("log.h") + '</h3>' +
+        '<p class="loghint">' + t("log.hint") + '</p>' +
+        '<div class="row">' +
+          '<select class="lm" aria-label="' + t("log.method") + '">' + options(METHODS) + '</select>' +
+          '<input class="ld" type="date" value="' + today() + '" aria-label="' + t("log.date") + '">' +
+          '<select class="lo" aria-label="' + t("log.outcome") + '">' + options(OUTCOMES) + '</select>' +
+        '</div>' +
+        '<input class="ln" type="text" maxlength="120" placeholder="' + t("log.note") + '" aria-label="' + t("log.note") + '">' +
+        '<p style="margin:8px 0 0"><button type="button" class="primary addlog">' + t("log.add") + '</button></p>' +
+        '<div class="entries">' + logEntriesHTML(d) + '</div>' +
+      '</div>' +
+    '</div>';
+  wireTracker(el, d);
+  el.querySelector(".head").onclick = () => {
+    el.classList.toggle("open");
+    if (el.classList.contains("open")) OPEN_D = d.district;
+    else if (OPEN_D === d.district) OPEN_D = null;
+  };
+  return el;
+}
+
+function searchTerms(d) {
+  const terms = [d.district];
+  for (const k of Object.keys(ALIASES)) { if (ALIASES[k] === d.district) terms.push(k); }
+  for (const k of Object.keys(TELUGU)) { if (TELUGU[k] === d.district) terms.push(k); }
+  for (const k of Object.keys(HINDI)) { if (HINDI[k] === d.district) terms.push(k); }
+  return terms;
+}
+function matchScore(d, q) {
+  const f = norm(q);
+  if (!f) return 1;
+  let best = 0;
+  for (const t of searchTerms(d)) {
+    const nt = norm(t);
+    if (nt.includes(f) || f.includes(nt)) best = Math.max(best, nt.length);
+  }
+  if (best === 0) {
+    const tokens = f.split(" ").filter(w => w.length >= 4 && /[a-z]/.test(w));
+    for (const t of searchTerms(d)) {
+      const nt = norm(t);
+      if (!/[a-z]/.test(nt) || nt.indexOf(" ") !== -1) continue;
+      for (const tok of tokens) {
+        if (Math.abs(tok.length - nt.length) > 2) continue;
+        const dist = editDistance(tok, nt);
+        const m = Math.max(tok.length, nt.length);
+        if (dist <= 1 || (dist <= 2 && m >= 8)) best = Math.max(best, nt.length - dist);
+      }
+    }
+  }
+  return best;
+}
+function matchesSearch(d, q) { return matchScore(d, q) > 0; }
+function render(filter = "") {
+  const f = norm(filter);
+  let shown = DATA.filter(d => matchesSearch(d, filter));
+  if (f && shown.length > 1) {
+    const scores = shown.map(d => matchScore(d, filter));
+    const top = Math.max(...scores);
+    shown = shown.filter((d, i) => scores[i] === top);
+  }
+  list.innerHTML = "";
+  shown.forEach(d => list.appendChild(card(d)));
+  if (OPEN_D) {
+    const keep = Array.prototype.find.call(list.children, c => c.getAttribute("data-d") === OPEN_D);
+    if (keep) keep.classList.add("open");
+  }
+  $("stat-count").textContent = t("pill.count").replace("{n}", shown.length).replace("{m}", DATA.length);
+}
+
+const REF_DATE = new Date("2026-11-14T00:00:00Z");
+function yearsSince(iso) { return (REF_DATE - new Date(iso)) / (365.25 * 24 * 3600 * 1000); }
+
+function refreshStats() {
+  const past = DATA.filter(d => yearsSince(d.constituted_iso) > 3).length;
+  const short = DATA.filter(d => d.members < 5).length;
+  const gov = DATA.filter(d => CHAIR_GOV[d.district]).length;
+  $("au-office").textContent = t("pill.office").replace("{n}", DATA.filter(d => d.office).length).replace("{t}", DATA.length);
+  $("au-tenure").textContent = t("pill.tenure").replace("{n}", past).replace("{t}", DATA.length);
+  $("au-tenure").title = t("pill.tenure.title");
+  $("au-short").textContent = t("pill.short").replace("{n}", short);
+  $("au-chair").textContent = t("pill.chair").replace("{n}", gov);
+  $("stat-districts").textContent = t("pill.districts").replace("{n}", DATA.filter(d => d.phone && d.email).length);
+  const reached = DATA.filter(d => verifiedDate(d, log)).length;
+  $("stat-attempts").textContent = log.length
+    ? t("stat.tested").replace("{v}", reached).replace("{n}", log.length)
+    : t("pill.checked");
+}
+
+function download(name, text, type) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); URL.revokeObjectURL(a.href);
+}
+$("q").addEventListener("input", e => render(e.target.value));
+$("q").addEventListener("keydown", e => {
+  if (e.key !== "Enter") return;
+  const text = e.target.value;
+  const f = norm(text);
+  if (!f) return;
+  let shown = DATA.filter(d => matchesSearch(d, text));
+  if (!shown.length) return;
+  if (shown.length > 1) {
+    const scores = shown.map(d => matchScore(d, text));
+    const top = Math.max(...scores);
+    shown = shown.filter((d, i) => scores[i] === top);
+  }
+  e.preventDefault();
+  openDistrict(shown[0].district);
+});
+
+bubble("bot", "Ask me about any district — Khammam, Hyderabad, Adilabad — or ask what a Local Committee is. You can type the district name in English, Telugu (ఖమ్మం) or Hindi (हैदराबाद). I answer only from the two government lists behind this page, and I will say when something is not verified.");
+setChips(["Khammam", "What is a Local Committee?", "What if the committee does not respond?", "Which districts are verified?"]);
+render(); refreshStats(); dashInit();
+initMap(); applyLang();
+["dl-all", "dl-all2"].forEach(function (id) { var b = $(id); if (b) b.onclick = downloadAllCSV; });
+["dl-log", "dl-log2"].forEach(function (id) { var b = $(id); if (b) b.onclick = downloadLogCSV; });
+var DEEP = districtFromURL();
+if (DEEP) openDistrict(DEEP, true);
+</script>
+<script>document.getElementById("q") || 0;</script>
+</body>
+</html>

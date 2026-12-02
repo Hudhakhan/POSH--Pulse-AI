@@ -1,0 +1,34 @@
+#,District,Collectorate landline (office),Government email,Source key,Confirm on first call
+1,Adilabad,08732-231300 / 08732-223652,collector_adbd@telangana.gov.in,S1,no
+2,Bhadradri Kothagudem,08744-243035 / 08732-226203,collector-bdd@telangana.gov.in,S1,no
+3,Hanumakonda,0870-2511777,collector_wgl@telangana.gov.in,S1,no
+4,Hyderabad,040-23202813 / 040-23202833,collector_hyd@telangana.gov.in,S2,no
+5,Jagtial,08724-222204,collector-jgtl@telangana.gov.in,S1,no
+6,Jangaon,08716-221116,collector-jgn@telangana.gov.in,S3,yes
+7,Jayashankar Bhupalpally,08713-248040,collector-jsk@telangana.gov.in,S3,yes
+8,Jogulamba Gadwal,08546-274000,collector-gdwl@telangana.gov.in,S3,yes
+9,Kamareddy,08468-220252,collector-kmr@telangana.gov.in,"S3, S4",no
+10,Karimnagar,0878-2265206,collector_krmn@telangana.gov.in,S1,no
+11,Khammam,08742-224641,collector_kmm@telangana.gov.in,"S1, S5",no
+12,Kumram Bheem Asifabad,08733-279401,collector-kb@telangana.gov.in,S1,no
+13,Mahabubabad,08719-240400,collector-mbd@telangana.gov.in,S6,no
+14,Mahabubnagar,08542-242210,collector_mbnr@telangana.gov.in,S1,no
+15,Mancherial,08736-250105,collector-mncl@telangana.gov.in,S3,yes
+16,Medak,08452-223111,collector_mdk@telangana.gov.in,S1,no
+17,Medchal–Malkajgiri,040-29700821 / 040-29700820 / 040-29700826,collector-mdl@telangana.gov.in,S7,no
+18,Mulugu,08715-223322,collector-mlg@telangana.gov.in,S1,no
+19,Nagarkurnool,08540-230221  (district call centre 08540-230200/230201),collector-ngkl@telangana.gov.in,"S3, S8",yes
+20,Nalgonda,08682-232302,collector_nlgd@telangana.gov.in,S3,yes
+21,Narayanpet,08506-282888 / 08506-282282,collector-nrpt@telangana.gov.in,S9,no
+22,Nirmal,08734-240666,collector-nml@telangana.gov.in,S3,yes
+23,Nizamabad,08462-221966,collector_nzbd@telangana.gov.in,S1,no
+24,Peddapalli,08728-223317,collector-pdpl@telangana.gov.in,S10,no
+25,Rajanna Sircilla,08723-293344,collector-rsl@telangana.gov.in,S11,no
+26,Rangareddy,040-23235642 / 040-23234774,collector_rr@telangana.gov.in,S1,no
+27,Sangareddy,08455-276505 / 08455-276555,collector-srd@telangana.gov.in,S1,no
+28,Siddipet,08457-230224,collector-sdpt@telangana.gov.in,S12,no
+29,Suryapet,08684-222666,collector-srpt@telangana.gov.in,S13,no
+30,Vikarabad,08416-256990 / 08416-256999,collector-vkb@telangana.gov.in,S3,yes
+31,Wanaparthy,08545-233550,collector-wnp@telangana.gov.in,S1,no
+32,Warangal,0870-2540022 / 0870-2511777,collector-wglr@telangana.gov.in,S14,no
+33,Yadadri Bhuvanagiri,08685-234020,collector-ydr@telangana.gov.in,S15,no

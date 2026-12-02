@@ -22,7 +22,7 @@ committee, and publishes the result district by district.
 |---|---|
 | Districts with a published committee | **33 of 33** |
 | People named across those committees | **177** |
-| Constituted more than three years before 14 Nov 2026, no reconstitution published | **31 of 33** |
+| Committees constituted more than three years before 14 Nov 2026, no reconstitution published | **31 of 33** |
 | Districts listing only 4 members, where the Act requires 5 | **6** |
 | Chairpersons who also hold a government post | **12** |
 | Committees publishing their own office phone or email | **0 of 33** |
@@ -43,11 +43,11 @@ request — above the district list.
 |---|---|
 | `01_Project_Report/` | The full detailed project report (20 sections, Word) |
 | `02_Project_Synopsis/` | The project synopsis (Word) |
-| `03_Presentation/` | The 14-slide project presentation (PowerPoint) |
-| `04_Implementation_Video/` | Recording script and shot list for the 3-minute demonstration |
-| `05_Screenshots/` | Eleven screenshots of the live prototype, numbered, with captions |
-| `06_Source_Code/` | The prototype (`index.html`, `worker.js`), build scripts and automated tests |
-| `07_Data/` | The open dataset: 33 districts, 177 members, 33 constitution dates, comparison workbook |
+| `03_Presentation/` | The project presentation, filled into the official Cohort-2 AICW deck (PowerPoint) |
+| `04_Implementation_Video/` | The recorded demonstration video, plus the recording script, shot list and demo script |
+| `05_Screenshots/` | Eleven screenshots of the live prototype, numbered, with `README.md` captions |
+| `06_Source_Code/` | The prototype (`index.html`, `worker.js`), the build scripts and the automated tests |
+| `07_Data/` | The open dataset: 33 districts, 177 members, 33 constitution dates, the comparison workbook |
 | `08_Evidence/` | Contact test log, office contact register, calling script, email template, verification table, sources |
 
 Open the prototype by double-clicking `06_Source_Code/prototype/index.html`. It needs no server, no
@@ -62,7 +62,7 @@ installation and no internet connection.
 | Project PPT | `03_Presentation/POSH_Pulse_AI_Project_PPT.pptx` |
 | Detailed Project Report | `01_Project_Report/POSH_Pulse_Project_Report.docx` |
 | Project Synopsis | `02_Project_Synopsis/POSH_Pulse_Project_Synopsis.docx` |
-| Project Implementation Video | `04_Implementation_Video/` — script, shot list and demo plan |
+| Project Implementation Video | `04_Implementation_Video/POSH_Pulse_Implementation_Video.mp4` — 4 min 52 s, recorded on the live prototype (12.8 MB compressed copy; the full-quality original is 190 MB) |
 | Project Snapshots / Screenshots | `05_Screenshots/` — 11 numbered PNGs |
 | Source code, including AI-generated code | `06_Source_Code/` — prototype, build scripts, tests |
 
@@ -84,14 +84,15 @@ One static page, three languages (English, Telugu, Hindi), no server, no databas
 - **Contact log** — kept in the reader's own browser; nothing is sent anywhere.
 
 **Privacy by design:** no personal mobile numbers, no personal email addresses, no complaint intake,
-no survivor interviews, no question logging.
+no survivor interviews, no question logging. The published member list carries a mobile for 172 people
+and 156 personal-domain emails; this repository records the *type* of contact, never the value.
 
 ---
 
 ## Data and sources
 
-Every figure comes from a government publication or from the project's own fieldwork. Full list with
-dates in `08_Evidence/SOURCES.md`.
+Every figure comes from a government publication or from the project's own fieldwork. Nothing is
+estimated and nothing is taken from a press report. Full list with dates in `08_Evidence/SOURCES.md`.
 
 - Women Development and Child Welfare Department, Telangana — *LCC list of 33 districts* (177 members)
 - Telangana Women Safety Wing, SAHAS portal — constitution dates and file numbers for all 33
