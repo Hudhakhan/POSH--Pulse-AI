@@ -8,6 +8,23 @@ Hudha Sultana · AICW Fellowship 2.0 · Final Submission · December 2026
 
 ---
 
+## Download the files
+
+GitHub cannot show PowerPoint, Word or video files in the browser. It says so on the file page. That message is normal, and the file is intact. Use one of these links to download a file straight away:
+
+| File | Download |
+|---|---|
+| Deck, 13 slides (.pptx, 6.5 MB) | [Download](https://github.com/Hudhakhan/POSH--Pulse-AI/raw/main/03_Presentation/POSH_Pulse_AI_Project_PPT.pptx) |
+| Demo video, 4:52 (.mp4, 13 MB) | [Download](https://github.com/Hudhakhan/POSH--Pulse-AI/raw/main/04_Implementation_Video/POSH_Pulse_Implementation_Video.mp4) |
+| Project report (.docx, 8.3 MB) | [Download](https://github.com/Hudhakhan/POSH--Pulse-AI/raw/main/01_Project_Report/POSH_Pulse_Project_Report.docx) |
+| Project synopsis (.docx, 1.2 MB) | [Download](https://github.com/Hudhakhan/POSH--Pulse-AI/raw/main/02_Project_Synopsis/POSH_Pulse_Project_Synopsis.docx) |
+
+Every file in one ZIP: use the green **Code** button at the top of the repository, then **Download ZIP**. That ZIP is about 30 MB and holds the whole folder as submitted.
+
+To open the prototype without a server, download `06_Source_Code/prototype/index.html` and `worker.js` into one folder, then open `index.html` in a browser.
+
+---
+
 ## What this project is
 
 Every district in India must have a Local Committee for women who face sexual harassment at work and
